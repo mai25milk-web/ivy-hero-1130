@@ -49,7 +49,7 @@ TORI = { '<div class="classes__head">' => 'どっちのクラスにする？',
   TORI.each_with_index do |(anchor, msg), k|
     next if s.include?("tori--#{k}")
     side = k.even? ? 'r' : 'l'
-    s.sub!(anchor){ anchor.sub(/>\z/, ' data-tori>') + "<div class=\"tori tori--#{side} tori--#{k}\" aria-hidden=\"true\"><p>#{msg}</p><img src=\"assets/img/tori.webp\" alt=\"\" width=\"240\" height=\"160\"></div>" } or raise "tori #{anchor}"
+    s.sub!(anchor){ anchor.sub(/>\z/, ' data-tori>') + "<div class=\"tori tori--#{side} tori--#{k}\" aria-hidden=\"true\"><img src=\"assets/img/tori.webp\" alt=\"\" width=\"240\" height=\"160\"></div>" } or raise "tori #{anchor}"
   end
   if d == 'b'
     s.sub!('<h1 class="hero__catch"><span>子どもと大人のための</span>', '<h1 class="hero__catch"><span><i class="sl" aria-hidden="true">＼</i><b>壁画アーティスト</b>に習う<i class="sl" aria-hidden="true">／</i></span>') or raise 'b catch'
