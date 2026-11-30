@@ -15,8 +15,8 @@ A = '<section class="hero sc">' +
   frame('f4',[['ph-tote','色をにじませて描いたトートバッグ'],['ph-whale','']]) +
   frame('f5',[['ph-clay','粘土でつくった作品']]) + frame('f6',[['ph-watercolor','水彩の絵の具とスケッチブック']]) +
   '<i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i>' +
-  '<div class="hero__copy">' + PIN + '<h1 class="hero__catch"><span>子どもと大人のための</span><span><em>絵画・造形教室</em></span></h1>' + SUB + CTA + '</div>' + SCROLL + ARC + '</section>'
-B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' + PIN +
+  '<div class="hero__copy"><h1 class="hero__catch"><span><b>子ども</b>と<b>大人</b>のための</span><span>絵画・造形教室</span></h1>' + SUB + CTA + '</div>' + SCROLL + ARC + '</section>'
+B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
   '<h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
   '<div class="hero__ils"><img src="assets/img/ic-brushes.webp" alt="" width="84" height="110"><img src="assets/img/il-clay.webp" alt="" width="180" height="177"></div></div>' +
   '<div class="hero__strip" aria-label="教室の写真">' +
@@ -26,7 +26,7 @@ B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" sr
 {'a'=>A,'b'=>B}.each do |d,html|
   f = "#{R}/#{d}/index.html"; s = File.read(f, encoding:'utf-8')
   n = s.sub!(/<section class="hero">.*?<\/section>/m){ html } or raise "hero not found #{d}"
-  font = d=='a' ? '&family=Zen+Kaku+Gothic+New:wght@500;700' : ''
+  font = ''
   s.sub!('family=Zen+Maru+Gothic:wght@500;700&display=swap', "family=Zen+Maru+Gothic:wght@500;700#{font}&display=swap") or raise 'font'
   s.sub!(/(<link rel="stylesheet" href="assets\/css\/style.css\?v=\w+">)/){ $1 + '<link rel="stylesheet" href="assets/css/hero.css?v=1">' } or raise 'css'
   File.write(f, s)
