@@ -15,3 +15,11 @@
 .tab{background:var(--green-dk)}
 .fm em{color:var(--ink)}
 .sched dd b,.flow b{color:var(--green-dk)}.fm__choice input{accent-color:var(--green-dk)}.fm .is-bad,.fm .is-bad .fm__choice label{border-color:#C2410C!important}.fm__err{color:#C2410C}
+/* 緑を主役に（白70：緑25：黄5）。ボタンは緑、黄は矢印・点・小さな飾りだけ */
+:root{--btn:#2A8459;--btn-dk:#22704B}
+.hd__cta,.btn--green,.insta__btn{background:var(--btn);color:#fff}
+.hd__cta:hover,.btn--green:hover,.insta__btn:hover{background:var(--btn-dk)}
+.btn--green{--arrow-fg:var(--btn)}.btn--green svg{color:var(--accent)}
+.spbar{color:#fff}.spbar::before{background:var(--btn)}.spbar svg{color:var(--accent)}.spbar{--arrow-fg:var(--btn)}
+.tag--accent,.faq details>p i{background:var(--main-dk);color:var(--ink)}
+.fm em{background:var(--main-dk)}

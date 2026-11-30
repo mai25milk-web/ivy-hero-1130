@@ -11,9 +11,9 @@ ARC = '<svg class="hero__arc" viewBox="0 0 1440 280" preserveAspectRatio="none" 
 A = '<section class="hero sc">' +
   frame('f1',[['ph-lesson','教室の机で、子どもたちがトートバッグに絵を描いている様子'],['ph-room','']]) +
   frame('f2',[['ph-kids-scratch','スクラッチ画を描いている手元'],['ph-scratch','']]) +
-  frame('f3',[['ph-oil','教室に並んだ油絵の作品'],['ph-paintings','']]) +
+  frame('f3 wv',[['ph-oil','教室に並んだ油絵の作品'],['ph-paintings','']]) +
   frame('f4',[['ph-tote','色をにじませて描いたトートバッグ'],['ph-whale','']]) +
-  frame('f5',[['ph-clay','粘土でつくった作品']]) + frame('f6',[['ph-watercolor','水彩の絵の具とスケッチブック']]) +
+  frame('f5 wv',[['ph-clay','粘土でつくった作品']]) + frame('f6',[['ph-watercolor','水彩の絵の具とスケッチブック']]) +
   '<i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i>' +
   '<div class="hero__copy"><h1 class="hero__catch"><span><b>子ども</b>と<b>大人</b>のための</span><span>絵画・造形教室</span></h1>' + SUB + CTA + '</div>' + SCROLL + ARC + '</section>'
 B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
