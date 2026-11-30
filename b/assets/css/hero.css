@@ -1,0 +1,18 @@
+/* 案2：先方が気に入った四角3枚の形 */
+:root{--accent:#4E6B40;--accent-dk:#3E5633}
+.area{display:inline-flex;align-items:center;gap:8px;height:40px;margin-top:96px;padding:0 24px;border-radius:99px;background:var(--main);color:var(--green-dk);font-size:16px;font-weight:700;letter-spacing:.08em}
+.area svg{width:16px;height:16px;fill:var(--green-dk)}
+.hero__catch{margin-top:24px}
+.hero__catch span{border-bottom-color:var(--line)}
+@media (min-width:1024px){
+.hero__copy{width:520px}
+.hero__strip{left:clamp(576px,calc(576px + (100vw - 1024px) * .1154),624px);right:var(--s-5);top:120px;aspect-ratio:810/640}
+.frame--a{left:0;top:0;width:72%;aspect-ratio:3/2;border-radius:32px}
+.frame--b{left:38%;top:56%;width:52%;aspect-ratio:3/2}
+.frame--c{left:75%;top:0;width:25%;aspect-ratio:2/3}
+}
+@media (max-width:1023px){
+  .area{margin-top:0;height:32px;padding:0 16px;font-size:14px}
+  .frame--a{grid-column:1/-1;aspect-ratio:3/2;border-radius:24px}
+  .frame--b{aspect-ratio:1}.frame--c{aspect-ratio:auto;align-self:stretch}
+}
