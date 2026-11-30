@@ -1,0 +1,18 @@
+:root{--main:#DDEFCB;--main-dk:#CFE8B6;--pale:#FBFAF4;--pale2:#EEF6E4;--green:#4E6B40;--accent:#B5563D;--ink:#3D3A33}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Zen Maru Gothic",sans-serif;font-weight:500;color:var(--ink);background:#fff;overflow-x:hidden}
+img{display:block;max-width:100%}
+.hd{position:absolute;z-index:5;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:16px 24px 0 40px}
+.logo{display:flex;align-items:center;gap:8px}.logo img{height:56px;width:auto}
+.logo b{display:block;font-family:Quicksand;font-size:32px;line-height:1}.logo small{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;white-space:nowrap}
+.hd__r{display:flex;gap:16px}.hd__cta{display:flex;align-items:center;height:56px;padding:0 32px;border-radius:8px;background:var(--accent);color:#fff;font-weight:700}
+.hd__menu{width:56px;height:56px;border-radius:8px;background:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:16px;height:56px;padding:0 48px;border-radius:8px;background:var(--accent);color:#fff;font-weight:700;font-size:16px;letter-spacing:.06em;text-decoration:none}
+.btn i{width:24px;height:24px;border-radius:50%;background:#fff;color:var(--accent);font:700 14px/24px sans-serif;text-align:center;font-style:normal}
+.tag{display:inline-block;font-size:16px;font-weight:700;letter-spacing:.12em}
+.en{font-family:Quicksand;font-weight:700;letter-spacing:.16em;color:var(--green)}
+.ph{object-fit:cover}
+@media (max-width:767px){.hd{padding:12px 16px 0}.logo img{height:44px}.logo b{font-size:26px}.hd__cta{height:48px;padding:0 16px;font-size:14px}.hd__menu{width:48px;height:48px}.btn{width:100%}}
+.catch{font-feature-settings:"palt"}
+.hd__cta{white-space:nowrap}.sp{display:none}
+@media (max-width:767px){.logo small{display:none}.sp{display:inline}}
