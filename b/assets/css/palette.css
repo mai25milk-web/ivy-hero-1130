@@ -32,3 +32,7 @@
 :root{--y-pale:#FFF1B8}
 .tab i{background:var(--accent)}
 .tag--accent,.faq details>p i{background:var(--y-pale);color:var(--ink)}
+/* 申し込みの入口は2つまで：PCは上の「体験を申し込む」＋本文のボタン（右下の受付中タブは出さない）。
+   スマホは下に固定のボタン＋本文のボタン（上の「体験申込」は出さない） */
+.tab{display:none!important}
+@media (max-width:1023px){.hd__cta{display:none}}
