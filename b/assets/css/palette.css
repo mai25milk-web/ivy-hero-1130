@@ -44,3 +44,6 @@
 .works__grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;border:4px solid #fff}
 .works .go{margin-top:var(--s-4)}
 @media (max-width:1023px){.works{margin-top:var(--s-5)}.works__grid{grid-template-columns:repeat(3,1fr);gap:var(--s-1)}.works__grid img{border-radius:12px;border-width:2px}}
+/* ヘッダーは下へスクロール中は隠す（_hd.js） */
+.hd{transition:transform .4s var(--ease),opacity 1.2s ease}
+.hd.is-hide{transform:translateY(-110%)}

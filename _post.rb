@@ -19,4 +19,4 @@ WORKS = [['w01','海の中を描いた壁画'],['w03','森の中のねこと、�
     File.write(f, s)
   end
 end
-puts 'ok'
+puts "ok（hd.js の読み込みは各HTMLの </body> 前。作り直したら付け直す）"
