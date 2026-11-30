@@ -9,7 +9,7 @@ WORKS = [['w45','犬と猫が建物の上から顔を出す動物病院の壁画
     s = File.read(f, encoding: 'utf-8')
     next unless s =~ /<nav class="nav" id="nav" hidden>/
     pre = s[/<li><a href="((?:\.\.\/)*)trial\/">/, 1] or raise "prefix #{f}"
-    menu = [['kids/','子どもクラス'],['adult/','大人クラス'],['#teacher','講師紹介'],['trial/','体験レッスン'],['#faq','よくある質問']].map{|h,t| "    <li><a href=\"#{pre}#{h}\">#{t}</a></li>"}.join("\n")
+    menu = [['','ホーム'],['kids/','子どもクラス'],['adult/','大人クラス'],['#teacher','講師紹介'],['trial/','体験レッスン'],['#faq','よくある質問']].map{|h,t| href = (h.empty? && pre.empty?) ? "#top" : "#{pre}#{h}"; "    <li><a href=\"#{href}\">#{t}</a></li>"}.join("\n")
     s.sub!(/(<nav class="nav" id="nav" hidden>\s*<ul>).*?(<\/ul>)/m){ "#{$1}\n#{menu}\n  #{$2}" }
     if f.end_with?("#{d}/index.html") && !s.include?('class="tworks"')
       items = WORKS.map{|n,alt| "<li><img src=\"assets/img/works/#{n}.webp\" alt=\"#{alt}\" width=\"720\" height=\"720\" loading=\"lazy\"></li>"}.join
