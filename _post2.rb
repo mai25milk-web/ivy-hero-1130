@@ -20,3 +20,11 @@ SW = [['0619','透明水彩で描いた海と空','透明水彩の海と空'],['
   end
 end
 puts 'ok'
+# 2つのクラスの写真：子ども＝子どもたちが描いている教室、大人＝透明水彩のパレットとスケッチブック
+%w[a b].each do |d|
+  f = "#{R}/#{d}/index.html"; s = File.read(f, encoding: 'utf-8')
+  s.sub!('<img src="assets/img/ph-bubble.webp" alt="ストローで泡の絵の具を吹いて描いている子どもの手元"', '<img src="assets/img/ph-lesson.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子"')
+  s.sub!('<img src="assets/img/ph-scratch.webp" alt="黒く塗ったクレヨンを竹串でけずって描いている手元"', '<img src="assets/img/ph-watercolor.webp" alt="透明水彩のパレットと、色を散らしたスケッチブック"')
+  File.write(f, s)
+end
+puts 'ok2'

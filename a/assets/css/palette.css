@@ -50,3 +50,8 @@
 /* 大人ページの作品は3列 */
 .works--3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:880px;margin-left:auto;margin-right:auto}
 @media (max-width:767px){.works--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 2つのクラス：カード全体（写真も）を押すとクラスのページへ */
+.class{position:relative}
+.class .go::after{content:"";position:absolute;inset:0;z-index:1}
+.class .pl img{transition:transform .6s var(--ease)}
+.class:hover .pl img{transform:scale(1.04)}
