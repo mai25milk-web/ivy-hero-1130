@@ -50,3 +50,6 @@
 .sc .d4{right:calc(var(--k) * 24);top:calc(var(--k) * 440);width:20px;height:20px}
 .sc .d5{left:calc(var(--k) * 600);top:calc(var(--k) * 200);width:12px;height:12px;background:var(--accent)}
 @media (max-width:1023px){.sc .dot{display:none}}
+/* ＼ ／ で囲む */
+.sc .hero__catch .sl{font-style:normal;color:var(--g);font-weight:500;margin:0 .3em}
+@media (max-width:1023px){.sc .hero__catch .sl{margin:0 .15em}}

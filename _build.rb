@@ -16,7 +16,7 @@ A = '<section class="hero sc">' +
   frame('f4',[['ph-tote','色をにじませて描いたトートバッグ'],['ph-whale','']]) +
   frame('f5 wv',[['ph-clay','粘土でつくった作品']]) + frame('f6',[['ph-watercolor','水彩の絵の具とスケッチブック']]) +
   '<i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><i class="dot d4"></i><i class="dot d5"></i>' +
-  '<div class="hero__copy"><h1 class="hero__catch"><span><b>子ども</b>と<b>大人</b>のための</span><span>絵画・造形教室</span></h1>' + SUB + CTA + '</div>' + SCROLL + ARC + '</section>'
+  '<div class="hero__copy"><h1 class="hero__catch"><span><i class="sl" aria-hidden="true">＼</i><b>子ども</b>も<b>大人</b>も手ぶらでOK！<i class="sl" aria-hidden="true">／</i></span><span>絵画・造形教室</span></h1>' + SUB + CTA + '</div>' + SCROLL + ARC + '</section>'
 B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
   '<h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
   '<div class="hero__ils"><img src="assets/img/ic-brushes.webp" alt="" width="84" height="110"><img src="assets/img/il-clay.webp" alt="" width="180" height="177"></div></div>' +
