@@ -3,6 +3,7 @@
 set -e; cd "$(dirname "$0")"
 for d in a b; do cp ../ivy-art-top/index.html $d/index.html; done
 ruby -Eutf-8 _build.rb; ruby -Eutf-8 _post.rb; ruby -Eutf-8 _post2.rb
+ruby -Eutf-8 _labels.rb
 V=$(cat _ver 2>/dev/null || echo 1)
 for d in a b; do
   perl -pi -e "s#<link rel=\"stylesheet\" href=\"assets/css/hero.css\\?v=1\">#<link rel=\"stylesheet\" href=\"assets/css/palette.css?v=$V\"><link rel=\"stylesheet\" href=\"assets/css/hero.css?v=$V\">#" $d/index.html
