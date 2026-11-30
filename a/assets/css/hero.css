@@ -53,3 +53,5 @@
 /* ＼ ／ で囲む */
 .sc .hero__catch .sl{font-style:normal;color:var(--g);font-weight:500;margin:0 .3em}
 @media (max-width:1023px){.sc .hero__catch .sl{margin:0 .15em}}
+/* 壁画アーティスト：緑の文字だけ（点は付けない） */
+.sc .hero__catch b{background:none;padding-top:0;font-size:1.15em}
