@@ -23,3 +23,8 @@
 .spbar{color:#fff}.spbar::before{background:var(--btn)}.spbar svg{color:var(--accent)}.spbar{--arrow-fg:var(--btn)}
 .tag--accent,.faq details>p i{background:var(--main-dk);color:var(--ink)}
 .fm em{background:var(--main-dk)}
+/* 申し込みボタンは白地＋緑の線と文字 */
+.hd__cta,.btn--green{background:#fff;color:var(--btn);box-shadow:inset 0 0 0 2px var(--btn)}
+.hd__cta:hover,.btn--green:hover{background:var(--main-pale2)}
+.btn--green{--arrow-fg:#fff}.btn--green svg{color:var(--btn)}
+.spbar{color:var(--btn)}.spbar::before{background:#fff;box-shadow:inset 0 0 0 2px var(--btn)}.spbar{--arrow-fg:#fff}.spbar svg{color:var(--btn)}
