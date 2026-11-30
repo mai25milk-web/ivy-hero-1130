@@ -1,0 +1,17 @@
+/* 色：ロゴの小鳥（緑）と頭の花（黄）の2色だけから作る。
+   淡い色は面に、はっきりした色は小さく。文字は白地で読める濃さ（4.5:1以上）を守る */
+:root{
+  --g:#4BB085;                 /* 小鳥の緑そのもの（飾り・メニュー） */
+  --main:#DDF2E6;--main-dk:#C6E9D5;--main-pale:#F5FBF7;--main-pale2:#EAF6EF;--line:#A8DBBE;
+  --green-dk:#2A8459;          /* 緑の文字用。白地で4.6:1 */
+  --accent:#F7D24F;--accent-dk:#F2C530;   /* 花の黄。ボタンの面に使い、文字は濃い色 */
+  --peach:#FBE7A1;--peach-pale:#FFF8E1
+}
+.hd__cta,.btn--green,.insta__btn,.tag--accent,.faq details>p i{color:var(--ink)}
+.btn--green{--arrow-fg:var(--accent)}.btn--green svg{color:var(--ink)}
+.spbar{color:var(--ink)}.spbar svg{color:var(--ink)}
+.go,.price__yen b,.contact__label svg,.ft__cols a:hover,.has-h .steps li.is-on,.btn--white svg{color:var(--green-dk)}
+.hd__menu{background:var(--g)}
+.tab{background:var(--green-dk)}
+.fm em{color:var(--ink)}
+.sched dd b,.flow b{color:var(--green-dk)}.fm__choice input{accent-color:var(--green-dk)}.fm .is-bad,.fm .is-bad .fm__choice label{border-color:#C2410C!important}.fm__err{color:#C2410C}

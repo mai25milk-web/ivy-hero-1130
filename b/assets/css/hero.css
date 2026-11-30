@@ -1,5 +1,4 @@
 /* 案2：先方が気に入った四角3枚の形 */
-:root{--accent:#4E6B40;--accent-dk:#3E5633}
 .hero__catch span{border-bottom-color:var(--line)}
 @media (min-width:1024px){
 .hero__copy{width:520px}
