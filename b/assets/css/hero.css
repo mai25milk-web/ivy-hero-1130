@@ -23,3 +23,5 @@
 .hero__catch b{color:var(--green-dk)}
 .hero__catch .sl{font-style:normal;color:var(--g);font-weight:500;margin:0 .2em}
 .hero__catch span:first-child .sl:first-child{margin-left:0}
+@media (max-width:767px){.hero__copy{padding-left:24px;padding-right:24px}.hero__strip{padding-left:24px;padding-right:24px}}
+.hero__catch b{line-height:inherit}

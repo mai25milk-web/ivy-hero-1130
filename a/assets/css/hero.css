@@ -73,3 +73,11 @@
 
 @media (max-width:767px){.hero.sc{padding-bottom:88px}.sc .hero__arc{height:56px}}
 @media (max-width:767px){.sc .hero__cta{margin-top:20px;width:100%}}
+/* 監査：H1 PC48〜72／SP28〜36、サイズ表にない値をなくす */
+.sc .hero__catch{font-size:clamp(48px,calc(var(--k) * 72),72px)}
+.sc .hero__catch span:first-child{font-size:32px;margin-bottom:8px}
+.sc .hero__catch b{font-size:1em}
+@media (max-width:1279px) and (min-width:1024px){.sc .hero__catch span:first-child{font-size:24px}}
+@media (max-width:767px){.sc .hero__catch{font-size:36px}.sc .hero__catch span:first-child{font-size:20px}.sc .hero__sub{font-size:16px;line-height:1.75}.hero.sc{padding-left:24px;padding-right:24px}}
+.sc .hero__catch b{line-height:inherit;display:inline;padding-top:0}
+@media (max-width:767px){.sc .hero__catch{margin-bottom:16px}}

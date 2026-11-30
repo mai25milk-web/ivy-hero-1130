@@ -92,3 +92,39 @@
 .classes__head .tori{order:9}
 .sec[data-tori]>.tori,.contact[data-tori]>.tori{margin-bottom:-8px}
 .classes__head{display:flex;flex-direction:column;align-items:center}
+
+/* ===== LPの基本ルール（design-rules.md）監査の直し 2026-12-01 ===== */
+/* 見出し：H2 PC32〜40/SP24〜28、H3 PC20〜24/SP18〜20 */
+.hello h2,.contact h2,.cta-b h2{font-size:32px}
+.class h3,.card h3,.tworks__head h3{font-size:24px}
+@media (max-width:767px){.hello h2,.contact h2,.cta-b h2{font-size:24px}.class h3,.card h3,.tworks__head h3{font-size:20px}}
+/* 本文は16px（注釈・英字ラベル・コピーライトだけ12〜14） */
+.classes__head p:not(.en),.insta__head p:not(.en),.price__time,.ft__main p,.contact p:not(.en),.contact__label,.fm dd,.insta__btn{font-size:16px}
+.insta__btn{height:48px}
+/* 1行は全角35〜40字まで（16pxで640px） */
+.faq{max-width:720px}
+.teacher__card p,.price__note,.lead-c,.note-c,.cta-b p,.fm__note{max-width:640px;margin-left:auto;margin-right:auto}
+.teacher__card p{margin-left:0}
+/* ヘッダーの高さ PC80／SP64 */
+.hd{height:80px}
+@media (max-width:1023px){.hd{height:64px}}
+/* セクションの上下 PC120以上／SP64以上 */
+.sec{padding-top:120px;padding-bottom:120px}
+.sec--tight{padding-top:64px;padding-bottom:120px}
+@media (max-width:767px){.sec{padding-top:64px;padding-bottom:64px}.sec--tight{padding-top:40px;padding-bottom:64px}}
+/* スマホの画面の端は24px */
+@media (max-width:767px){
+  .sec,.ft__main{width:calc(100% - 48px)}
+  .hello{width:calc(100% - 48px)}
+  .insta{padding-left:24px;padding-right:24px}
+  .ft__c{padding:0 24px}
+}
+.price-mini dd{font-size:16px}
+.faq{max-width:640px}
+.sec .price__note{max-width:640px;margin-left:auto;margin-right:auto}
+.hello{padding-top:120px}
+.contact{padding-top:120px}
+.cta-b{padding-top:120px;padding-bottom:120px}
+@media (max-width:767px){.hello{padding-top:64px}.contact{padding-top:64px}.cta-b{padding-top:64px;padding-bottom:64px}}
+.band--faq .sec{padding-top:120px;padding-bottom:120px}
+@media (max-width:767px){.band--faq .sec{padding-top:64px;padding-bottom:64px}}
