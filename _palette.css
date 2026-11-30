@@ -28,3 +28,7 @@
 .hd__cta:hover,.btn--green:hover{background:var(--main-pale2)}
 .btn--green{--arrow-fg:#fff}.btn--green svg{color:var(--btn)}
 .spbar{color:var(--btn)}.spbar::before{background:#fff;box-shadow:inset 0 0 0 2px var(--btn)}.spbar{--arrow-fg:#fff}.spbar svg{color:var(--btn)}
+/* 黄を少し足す（小さい面だけ。文字には使わない） */
+:root{--y-pale:#FFF1B8}
+.tab i{background:var(--accent)}
+.tag--accent,.faq details>p i{background:var(--y-pale);color:var(--ink)}
