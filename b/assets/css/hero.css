@@ -11,3 +11,11 @@
   .frame--a{grid-column:1/-1;aspect-ratio:3/2;border-radius:24px}
   .frame--b{aspect-ratio:1}.frame--c{aspect-ratio:auto;align-self:stretch}
 }
+/* スマホ：写真を上に、申し込みボタンは下の固定ボタンだけ */
+@media (max-width:767px){
+  .hero{padding-top:80px}
+  .hero__strip{order:-1;margin:0 0 var(--s-3)}
+  .hero__catch{margin-top:0}
+}
+@media (max-width:1023px){.hero__cta{display:none}}
+@media (max-width:767px){.frame--b,.frame--c{display:none}.hero__strip{grid-template-columns:1fr}}

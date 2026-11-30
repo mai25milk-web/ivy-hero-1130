@@ -55,3 +55,20 @@
 @media (max-width:1023px){.sc .hero__catch .sl{margin:0 .15em}}
 /* 壁画アーティスト：緑の文字だけ（点は付けない） */
 .sc .hero__catch b{background:none;padding-top:0;font-size:1.15em}
+/* スマホ：写真を最初の画面の上に大きく。申し込みボタンは下の固定ボタンだけ */
+@media (max-width:767px){
+  .hero.sc{display:block;padding:calc(88px + 64vw) 16px 64px}
+  .sc .frame{position:absolute}
+  .sc .f1{left:16px;top:80px;width:64vw;height:auto;aspect-ratio:1;border-radius:58% 42% 52% 48% / 46% 56% 44% 54%}
+  .sc .f4{right:16px;top:calc(80px + 26vw);width:38vw;height:auto;aspect-ratio:1;border-radius:24px;z-index:2;border-width:4px;border-color:#fff}
+  .sc .f5{right:28px;top:72px;width:24vw;height:auto;aspect-ratio:1;display:block}
+  .sc .f2,.sc .f3,.sc .f6{display:none}
+  .sc .dot{display:block}.sc .d1,.sc .d2,.sc .d4,.sc .d5{display:none}
+  .sc .d3{right:auto;left:calc(16px + 62vw);top:calc(80px + 58vw);width:14px;height:14px}
+  .sc .hero__copy{margin:0}
+  .sc .hero__catch{margin:0 0 12px}
+  .sc .hero__sub{font-size:14px;line-height:1.9}
+  .sc .hero__sub br.only-pc{display:inline}
+}
+@media (max-width:1023px){.sc .hero__cta{display:none}}
+@media (max-width:767px){.hero.sc{padding-bottom:88px}.sc .hero__arc{height:56px}}
