@@ -36,3 +36,11 @@
    スマホは下に固定のボタン＋本文のボタン（上の「体験申込」は出さない） */
 .tab{display:none!important}
 @media (max-width:1023px){.hd__cta{display:none}}
+/* 講師の制作実績 */
+.works{max-width:1040px;margin:var(--s-6) auto 0;text-align:center}
+.works__head h3{font-size:var(--h-3);letter-spacing:.08em}
+.works__head .en{margin-top:var(--s-xs)}
+.works__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s-2);margin-top:var(--s-4);padding:0;list-style:none}
+.works__grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;border:4px solid #fff}
+.works .go{margin-top:var(--s-4)}
+@media (max-width:1023px){.works{margin-top:var(--s-5)}.works__grid{grid-template-columns:repeat(3,1fr);gap:var(--s-1)}.works__grid img{border-radius:12px;border-width:2px}}

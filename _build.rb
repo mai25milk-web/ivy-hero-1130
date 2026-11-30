@@ -1,4 +1,5 @@
 # encoding: utf-8
+# このあと必ず ruby -Eutf-8 _post.rb（メニュー5項目と制作実績）を実行する
 R = File.dirname(File.expand_path(__FILE__))
 PIN = '<p class="area"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a6 6 0 0 0-6 6c0 4.5 6 10 6 10s6-5.5 6-10a6 6 0 0 0-6-6zm0 8.5A2.5 2.5 0 1 1 8 3.5a2.5 2.5 0 0 1 0 5z"/></svg>横浜市旭区</p>'
 SUB = '<p class="hero__sub">油絵・水彩・パステルから、粘土・紙・木工まで。<br class="only-pc">いろいろな材料で、描いて、<span class="nw">つくれる教室です</span></p>'
