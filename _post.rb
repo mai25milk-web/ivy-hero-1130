@@ -11,9 +11,9 @@ WORKS = [['w01','海の中を描いた壁画'],['w03','森の中のねこと、�
     pre = s[/<li><a href="((?:\.\.\/)*)trial\/">/, 1] or raise "prefix #{f}"
     menu = [['kids/','子どもクラス'],['adult/','大人クラス'],['#teacher','講師紹介'],['trial/','体験レッスン'],['#faq','よくある質問']].map{|h,t| "    <li><a href=\"#{pre}#{h}\">#{t}</a></li>"}.join("\n")
     s.sub!(/(<nav class="nav" id="nav" hidden>\s*<ul>).*?(<\/ul>)/m){ "#{$1}\n#{menu}\n  #{$2}" }
-    if f.end_with?("#{d}/index.html") && !s.include?('class="works"')
+    if f.end_with?("#{d}/index.html") && !s.include?('class="tworks"')
       items = WORKS.map{|n,alt| "<li><img src=\"assets/img/works/#{n}.webp\" alt=\"#{alt}\" width=\"720\" height=\"720\" loading=\"lazy\"></li>"}.join
-      block = "<div class=\"works\"><div class=\"works__head\"><h3>制作実績</h3><p class=\"en\">WORKS</p></div><ul class=\"works__grid\">#{items}</ul><a class=\"go\" href=\"https://artewald.com/photogallery/\" target=\"_blank\" rel=\"noopener\">ほかの作品を見る<svg><use href=\"#arrow\"/></svg></a></div>"
+      block = "<div class=\"tworks\"><div class=\"tworks__head\"><h3>制作実績</h3><p class=\"en\">WORKS</p></div><ul class=\"tworks__grid\">#{items}</ul><a class=\"go\" href=\"https://artewald.com/photogallery/\" target=\"_blank\" rel=\"noopener\">ほかの作品を見る<svg><use href=\"#arrow\"/></svg></a></div>"
       s.sub!(/(<div class="teacher__body">\s*<div class="teacher__card">.*?<\/div>\s*<\/div>)/m){ $1 + "\n    " + block } or raise "teacher #{f}"
     end
     File.write(f, s)

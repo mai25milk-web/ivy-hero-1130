@@ -37,13 +37,16 @@
 .tab{display:none!important}
 @media (max-width:1023px){.hd__cta{display:none}}
 /* 講師の制作実績 */
-.works{max-width:1040px;margin:var(--s-6) auto 0;text-align:center}
-.works__head h3{font-size:var(--h-3);letter-spacing:.08em}
-.works__head .en{margin-top:var(--s-xs)}
-.works__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s-2);margin-top:var(--s-4);padding:0;list-style:none}
-.works__grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;border:4px solid #fff}
-.works .go{margin-top:var(--s-4)}
-@media (max-width:1023px){.works{margin-top:var(--s-5)}.works__grid{grid-template-columns:repeat(3,1fr);gap:var(--s-1)}.works__grid img{border-radius:12px;border-width:2px}}
+.tworks{max-width:1040px;margin:var(--s-6) auto 0;text-align:center}
+.tworks__head h3{font-size:var(--h-3);letter-spacing:.08em}
+.tworks__head .en{margin-top:var(--s-xs)}
+.tworks__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s-2);margin-top:var(--s-4);padding:0;list-style:none}
+.tworks__grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;border:4px solid #fff}
+.tworks .go{margin-top:var(--s-4)}
+@media (max-width:1023px){.tworks{margin-top:var(--s-5)}.tworks__grid{grid-template-columns:repeat(3,1fr);gap:var(--s-1)}.tworks__grid img{border-radius:12px;border-width:2px}}
 /* ヘッダーは下へスクロール中は隠す（_hd.js） */
 .hd{transition:transform .4s var(--ease),opacity 1.2s ease}
 .hd.is-hide{transform:translateY(-110%)}
+/* 大人ページの作品は3列 */
+.works--3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:880px;margin-left:auto;margin-right:auto}
+@media (max-width:767px){.works--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
