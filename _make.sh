@@ -10,5 +10,6 @@ for d in a b; do
   perl -0pi -e "s#</body>#<script src=\"assets/js/hd.js?v=$V\" defer></script>\n</body>#" $d/index.html
   cp _palette.css $d/assets/css/palette.css; cp _hd.js $d/assets/js/hd.js
 done
+for d in a b; do perl -pi -e "s/main\.js\?v=\d+/main.js?v=$V/" $d/index.html; done
 for f in */trial/index.html */adult/index.html */kids/index.html */trial/thanks/index.html; do perl -pi -e "s/palette\.css\?v=\d+/palette.css?v=$V/;s/hd\.js\?v=\d+/hd.js?v=$V/" $f; done
 echo "built v$V"

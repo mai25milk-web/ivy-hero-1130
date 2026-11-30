@@ -3,7 +3,7 @@
 R = File.dirname(File.expand_path(__FILE__))
 Dir.glob("#{R}/{a,b}/**/*.html").each do |f|
   s = File.read(f, encoding: 'utf-8'); o = s.dup
-  s.gsub!(/(<a class="hd__cta"[^>]*>)体験を申し込む</){ "#{$1}体験してみる<" }
+  s.gsub!(/(<a class="hd__cta"[^>]*>).*?(<\/a>)/m){ "#{$1}手ぶらで体験してみる#{$2}" }
   s.gsub!('>体験を申し込む<', '>手ぶらで体験してみる<')
   s.gsub!('>体験レッスンを申し込む<svg', '>手ぶらで体験してみる<svg')
   File.write(f, s) if s != o

@@ -36,3 +36,24 @@ puts 'ok2'
   File.write(f, s)
 end
 puts 'ok3'
+# 幕の鳥を「体＋羽」に分ける／ところどころで小鳥が話しかける／案2のキャッチも案1と同じ言葉に
+TORI = { '<div class="classes__head">' => 'どっちのクラスにする？',
+         '<div class="insta__head">' => '教室の様子、のぞいてみてね',
+         '<div class="tworks"><div class="tworks__head">' => '先生がつくった作品だよ',
+         '<section class="sec" id="faq">' => '気になることは、ここで確認してね',
+         '<section class="contact" id="contact">' => '体験は手ぶらでOKだよ' }
+%w[a b].each do |d|
+  f = "#{R}/#{d}/index.html"; s = File.read(f, encoding: 'utf-8')
+  s.sub!('<img class="curtain__bird" src="assets/img/logo.webp" alt="" width="283" height="240">',
+    '<div class="curtain__bird"><img src="assets/img/logo-body.webp" alt="" width="600" height="510"><img class="curtain__wing" src="assets/img/logo-wing.webp" alt="" width="600" height="510"></div>') or raise "curtain #{d}"
+  TORI.each_with_index do |(anchor, msg), k|
+    next if s.include?("tori--#{k}")
+    side = k.even? ? 'r' : 'l'
+    s.sub!(anchor){ anchor.sub(/>\z/, ' data-tori>') + "<div class=\"tori tori--#{side} tori--#{k}\" aria-hidden=\"true\"><p>#{msg}</p><img src=\"assets/img/tori.webp\" alt=\"\" width=\"240\" height=\"160\"></div>" } or raise "tori #{anchor}"
+  end
+  if d == 'b'
+    s.sub!('<h1 class="hero__catch"><span>子どもと大人のための</span>', '<h1 class="hero__catch"><span><i class="sl" aria-hidden="true">＼</i><b>壁画アーティスト</b>に習う<i class="sl" aria-hidden="true">／</i></span>') or raise 'b catch'
+  end
+  File.write(f, s)
+end
+puts 'ok4'

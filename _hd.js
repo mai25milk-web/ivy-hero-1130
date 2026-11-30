@@ -14,3 +14,11 @@
   addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });
   upd();
 })();
+/* 小鳥：見えたら話しかける */
+(function () {
+  var els = document.querySelectorAll('.tori');
+  if (!els.length) return;
+  if (!('IntersectionObserver' in window)) { els.forEach(function (e) { e.classList.add('is-talk'); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-talk'); io.unobserve(en.target); } }); }, { rootMargin: '0px 0px -15% 0px' });
+  els.forEach(function (e) { io.observe(e); });
+})();

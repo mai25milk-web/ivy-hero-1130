@@ -46,7 +46,7 @@
       var t = Math.min((now - t0) / FLY, 1), e = Math.sin(t * Math.PI / 2);
       var r = R * Math.pow(1 - t, 1.4), th = Math.PI + Math.PI * 3 * e;
       var x = r * Math.cos(th), y = r * Math.sin(th) * .5;
-      var tilt = -18 * Math.sin(th) * (1 - e), flap = 1 + .1 * Math.sin(t * Math.PI * 16) * (1 - e);
+      var tilt = -18 * Math.sin(th) * (1 - e), flap = 1;
       bird.style.transform = 'translate(' + x + 'px,' + y + 'px) rotate(' + tilt + 'deg) scale(' + (.5 + .5 * e) + ',' + ((.5 + .5 * e) * flap) + ')';
       if (t < 1) requestAnimationFrame(fly); else bird.style.transform = '';
     })(performance.now());

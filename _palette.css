@@ -61,3 +61,34 @@
 .tworks__grid li:nth-child(-n+2){grid-column:span 2;grid-row:span 2}
 .tworks__grid li:nth-child(-n+2) img{height:100%}
 @media (max-width:1023px){.tworks__grid li:nth-child(2){grid-column:auto;grid-row:auto}}
+/* ロゴのまわりの白い四角はなし（背景は透ける） */
+.logo,.hd.is-scrolled .logo{background:transparent!important}
+/* 幕の鳥：羽だけをぱたぱた（降りたら止める） */
+.curtain__bird{position:relative}
+.curtain__bird img{display:block;width:100%;height:auto}
+.curtain__wing{position:absolute;left:0;top:0;transform-origin:33% 56%;animation:flap .17s ease-in-out infinite alternate}
+.curtain.is-text .curtain__wing{animation:none;transform:none;transition:transform .3s var(--ease)}
+@keyframes flap{from{transform:rotate(10deg)}to{transform:rotate(-40deg)}}
+/* ところどころで話しかける小鳥 */
+[data-tori]{position:relative}
+.tori{position:absolute;z-index:3;top:-48px;display:flex;align-items:flex-end;gap:4px;pointer-events:none;opacity:0;translate:0 16px;transition:opacity .6s ease,translate .6s var(--ease)}
+.tori--r{right:0;flex-direction:row}.tori--l{left:0;flex-direction:row-reverse}
+.tori img{width:72px;height:auto;flex:none}
+.tori--l img{transform:scaleX(-1)}
+.tori p{position:relative;margin:0 0 40px;padding:8px 16px;background:#fff;border:2px solid var(--line);border-radius:16px;font-size:14px;font-weight:700;color:var(--green-dk);white-space:nowrap;scale:.6;opacity:0;transform-origin:100% 100%;transition:scale .4s cubic-bezier(.3,1.6,.5,1) .5s,opacity .3s ease .5s}
+.tori--l p{transform-origin:0 100%}
+.tori.is-talk{opacity:1;translate:0 0}
+.tori.is-talk p{scale:1;opacity:1}
+.tori.is-talk img{animation:tori-hop 3.2s ease-in-out .6s infinite}
+.tori--l.is-talk img{animation-name:tori-hop-l}
+@keyframes tori-hop{0%,70%,100%{transform:none}76%{transform:translateY(-8px) rotate(-6deg)}82%{transform:none}88%{transform:translateY(-4px)}}
+@keyframes tori-hop-l{0%,70%,100%{transform:scaleX(-1)}76%{transform:scaleX(-1) translateY(-8px) rotate(-6deg)}82%{transform:scaleX(-1)}88%{transform:scaleX(-1) translateY(-4px)}}
+.classes__head .tori{top:auto;bottom:-120px;right:auto;left:0}
+@media (max-width:767px){.tori{top:-40px}.tori img{width:56px}.tori p{font-size:12px;padding:6px 12px;margin-bottom:32px}.classes__head .tori{bottom:-96px}}
+@media (prefers-reduced-motion:reduce){.curtain__wing,.tori img{animation:none!important}}
+/* 小鳥は見出しのそばに置く（重ならないよう、流れの中に） */
+.tori{position:relative;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;width:max-content;max-width:100%;margin:0 auto 16px}
+.classes__head .tori,.insta__head .tori{margin:24px auto 0}
+.classes__head .tori{order:9}
+.sec[data-tori]>.tori,.contact[data-tori]>.tori{margin-bottom:-8px}
+.classes__head{display:flex;flex-direction:column;align-items:center}

@@ -19,3 +19,7 @@
 }
 
 @media (max-width:767px){.frame--b,.frame--c{display:none}.hero__strip{grid-template-columns:1fr}}
+/* キャッチ上の行：＼壁画アーティストに習う／ */
+.hero__catch b{color:var(--green-dk)}
+.hero__catch .sl{font-style:normal;color:var(--g);font-weight:500;margin:0 .2em}
+.hero__catch span:first-child .sl:first-child{margin-left:0}
