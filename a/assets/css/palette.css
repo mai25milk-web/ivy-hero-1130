@@ -57,3 +57,7 @@
 .class:hover .pl img{transform:scale(1.04)}
 /* スマホの下の固定ボタンは、最初の画面を過ぎてから出す（_hd.js が .is-show を付ける） */
 @media (max-width:1023px){.spbar{transform:translateY(110%);transition:transform .4s var(--ease),opacity 1.2s ease}.spbar.is-show{transform:none}}
+/* 目を引く2点（動物病院・壁から出るねこ）は大きく */
+.tworks__grid li:nth-child(-n+2){grid-column:span 2;grid-row:span 2}
+.tworks__grid li:nth-child(-n+2) img{height:100%}
+@media (max-width:1023px){.tworks__grid li:nth-child(2){grid-column:auto;grid-row:auto}}
