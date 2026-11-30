@@ -81,3 +81,12 @@
 @media (max-width:767px){.sc .hero__catch{font-size:36px}.sc .hero__catch span:first-child{font-size:20px}.sc .hero__sub{font-size:16px;line-height:1.75}.hero.sc{padding-left:24px;padding-right:24px}}
 .sc .hero__catch b{line-height:inherit;display:inline;padding-top:0}
 @media (max-width:767px){.sc .hero__catch{margin-bottom:16px}}
+/* スマホのファーストビューを少し控えめに */
+@media (max-width:767px){
+  .hero.sc{padding-top:calc(80px + 54vw)}
+  .sc .f1{width:54vw;top:72px}
+  .sc .f4{width:32vw;top:calc(72px + 22vw)}
+  .sc .f5{width:20vw;top:68px;right:40px}
+  .sc .d3{left:calc(24px + 52vw);top:calc(72px + 48vw)}
+  .sc .hero__catch{font-size:32px}
+}

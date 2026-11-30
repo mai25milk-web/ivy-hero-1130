@@ -128,3 +128,28 @@
 @media (max-width:767px){.hello{padding-top:64px}.contact{padding-top:64px}.cta-b{padding-top:64px;padding-bottom:64px}}
 .band--faq .sec{padding-top:120px;padding-bottom:120px}
 @media (max-width:767px){.band--faq .sec{padding-top:64px;padding-bottom:64px}}
+
+/* ===== スマホを短く・軽く（2026-12-01） ===== */
+@media (max-width:767px){
+  /* クラス：2枚を横に並べ、写真＋名前＋リンクだけ */
+  .classes__list{grid-template-columns:1fr 1fr;gap:16px}
+  .class>p:not(.tag){display:none}
+  .class h3{font-size:18px;margin-top:4px}
+  .class .tag{margin-top:12px}
+  .class .go{font-size:14px;margin-top:8px}
+  /* 「描く」も「つくる」も：写真の重なりを出さない */
+  .hello__photos{display:none}
+  /* 3つの特徴：横にめくるカードに */
+  .cards{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 16px;scrollbar-width:none}
+  .cards::-webkit-scrollbar{display:none}
+  .card{flex:0 0 84%;scroll-snap-align:center}
+  .card__ph{aspect-ratio:16/9}
+  /* 制作実績：6点だけ（ほかは「ほかの作品を見る」から） */
+  .tworks__grid li:nth-child(n+7){display:none}
+  /* 地図・フッターの一覧 */
+  .access iframe{height:200px}
+  .ft__cols{display:none}
+  /* 教室の様子：Instagramは1件 */
+  .ig-embeds>*:nth-child(n+2){display:none}
+}
+@media (max-width:767px){.ig-embeds{grid-template-columns:1fr}.ig-embeds iframe~iframe,.ig-embeds iframe~blockquote,.ig-embeds blockquote~blockquote{display:none!important}}
