@@ -1,0 +1,13 @@
+#!/bin/zsh
+# TOP（a/b）を ivy-art-top から作り直す一式
+set -e; cd "$(dirname "$0")"
+for d in a b; do cp ../ivy-art-top/index.html $d/index.html; done
+ruby -Eutf-8 _build.rb; ruby -Eutf-8 _post.rb; ruby -Eutf-8 _post2.rb
+V=$(cat _ver 2>/dev/null || echo 1)
+for d in a b; do
+  perl -pi -e "s#<link rel=\"stylesheet\" href=\"assets/css/hero.css\\?v=1\">#<link rel=\"stylesheet\" href=\"assets/css/palette.css?v=$V\"><link rel=\"stylesheet\" href=\"assets/css/hero.css?v=$V\">#" $d/index.html
+  perl -0pi -e "s#</body>#<script src=\"assets/js/hd.js?v=$V\" defer></script>\n</body>#" $d/index.html
+  cp _palette.css $d/assets/css/palette.css; cp _hd.js $d/assets/js/hd.js
+done
+for f in */trial/index.html */adult/index.html */kids/index.html */trial/thanks/index.html; do perl -pi -e "s/palette\.css\?v=\d+/palette.css?v=$V/;s/hd\.js\?v=\d+/hd.js?v=$V/" $f; done
+echo "built v$V"

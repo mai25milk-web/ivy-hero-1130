@@ -28,3 +28,11 @@ puts 'ok'
   File.write(f, s)
 end
 puts 'ok2'
+# 大人クラスのカード写真＝透明水彩の作品／TOPの「子どもに育てたい力」は外す（子どもクラスのページにある）
+%w[a b].each do |d|
+  f = "#{R}/#{d}/index.html"; s = File.read(f, encoding: 'utf-8')
+  s.sub!('<img src="assets/img/ph-watercolor.webp" alt="透明水彩のパレットと、色を散らしたスケッチブック"', '<img src="assets/img/ph-adult.webp" alt="透明水彩で描いた海と空の作品"')
+  s.sub!(/\n  <section class="sec sec--tight" id="grow">.*?<\/section>/m, '')
+  File.write(f, s)
+end
+puts 'ok3'

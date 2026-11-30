@@ -8,7 +8,7 @@
       if (open || y < 120 || y < last - 4) hd.classList.remove('is-hide');
       else if (y > last + 4) hd.classList.add('is-hide');
     }
-    if (bar) bar.classList.toggle('is-show', y > (hero ? hero.offsetHeight * 0.6 : 300));
+    if (bar) { var c = document.querySelector(".hero__cta"); var past = c && c.offsetParent ? c.getBoundingClientRect().bottom < 0 : y > (hero ? hero.offsetHeight * 0.6 : 300); bar.classList.toggle("is-show", past); }
     last = y; ticking = false;
   }
   addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(upd); } }, { passive: true });

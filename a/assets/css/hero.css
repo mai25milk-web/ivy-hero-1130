@@ -70,5 +70,6 @@
   .sc .hero__sub{font-size:14px;line-height:1.9}
   .sc .hero__sub br.only-pc{display:inline}
 }
-@media (max-width:1023px){.sc .hero__cta{display:none}}
+
 @media (max-width:767px){.hero.sc{padding-bottom:88px}.sc .hero__arc{height:56px}}
+@media (max-width:767px){.sc .hero__cta{margin-top:20px;width:100%}}

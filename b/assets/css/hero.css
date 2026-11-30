@@ -17,5 +17,5 @@
   .hero__strip{order:-1;margin:0 0 var(--s-3)}
   .hero__catch{margin-top:0}
 }
-@media (max-width:1023px){.hero__cta{display:none}}
+
 @media (max-width:767px){.frame--b,.frame--c{display:none}.hero__strip{grid-template-columns:1fr}}
