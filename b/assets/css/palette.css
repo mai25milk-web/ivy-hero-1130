@@ -183,3 +183,6 @@ h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,
 .class.rv.on>:not(.pl){opacity:1}
 .powers article.rv,.price__list article.rv,.teacher__card.rv{scale:.92;transition:opacity .5s ease var(--d,0s),scale .7s cubic-bezier(.34,1.56,.64,1) var(--d,0s)}
 .powers article.rv.on,.price__list article.rv.on,.teacher__card.rv.on{scale:1}
+/* 初心者歓迎（チラシに合わせて、キャッチの上に） */
+.hero__badge{display:inline-block;margin:0 0 12px;padding:4px 20px;border-radius:999px;background:var(--accent);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:18px;line-height:1.6;letter-spacing:.06em}
+@media (max-width:767px){.hero__badge{font-size:16px;padding:2px 16px;margin-bottom:8px}}
