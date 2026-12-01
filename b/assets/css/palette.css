@@ -139,10 +139,7 @@
   .class .go{font-size:14px;margin-top:8px}
   /* 「描く」も「つくる」も：写真の重なりを出さない */
   .hello__photos{display:none}
-  /* 3つの特徴：横にめくるカードに */
-  .cards{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -24px;padding:0 24px 16px;scrollbar-width:none}
-  .cards::-webkit-scrollbar{display:none}
-  .card{flex:0 0 84%;scroll-snap-align:center}
+  /* 3つの特徴：縦に並べる（12/1 横めくりは操作しにくい） */
   .card__ph{aspect-ratio:16/9}
   /* 制作実績：6点だけ（ほかは「ほかの作品を見る」から） */
   .tworks__grid li:nth-child(n+7){display:none}
@@ -186,3 +183,10 @@ h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,
 /* 初心者歓迎（チラシに合わせて、キャッチの上に） */
 .hero__badge{display:inline-block;margin:0 0 12px;padding:4px 20px;border-radius:999px;background:var(--accent);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:18px;line-height:1.6;letter-spacing:.06em}
 @media (max-width:767px){.hero__badge{font-size:16px;padding:2px 16px;margin-bottom:8px}}
+/* 料金：小学生・中高生・大人の3枚（12/1） */
+@media (min-width:768px){.price__list{grid-template-columns:repeat(3,minmax(0,1fr))}.price__list article{padding:var(--s-2) var(--s-3) var(--s-3)}}
+/* 講師名 */
+.teacher__card h3 small{display:block;margin-top:4px;font-size:14px;color:var(--green-dk);letter-spacing:.06em}
+.teacher__card h3{margin-bottom:var(--s-2)}
+/* スマホ下の帯：文字を見えている白い枠のまん中に（枠は左16px・右22px、下6pxずらし） */
+@media (max-width:1023px){.spbar{padding:0 78px 6px 72px}}

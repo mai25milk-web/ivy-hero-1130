@@ -48,6 +48,7 @@ TORI = { '<div class="classes__head">' => 'どっちのクラスにする？',
     '<div class="curtain__bird"><img src="assets/img/logo-body.webp" alt="" width="600" height="510"><img class="curtain__wing" src="assets/img/logo-wing.webp" alt="" width="600" height="510"></div>') or raise "curtain #{d}"
   TORI.each_with_index do |(anchor, msg), k|
     next if s.include?("tori--#{k}")
+    next if [1, 2, 3].include?(k)  # 鳥はクラスとお申し込みの2か所だけ（12/1）
     side = k.even? ? 'r' : 'l'
     s.sub!(anchor){ anchor.sub(/>\z/, ' data-tori>') + "<div class=\"tori tori--#{side} tori--#{k}\" aria-hidden=\"true\"><img src=\"assets/img/tori.webp\" alt=\"\" width=\"240\" height=\"160\"></div>" } or raise "tori #{anchor}"
   end
