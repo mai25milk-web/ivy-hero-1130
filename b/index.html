@@ -17,7 +17,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Quicksand:wght@700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=g14"><link rel="stylesheet" href="assets/css/palette.css?v=41"><link rel="stylesheet" href="assets/css/hero.css?v=41">
+<link rel="stylesheet" href="assets/css/style.css?v=g14"><link rel="stylesheet" href="assets/css/palette.css?v=42"><link rel="stylesheet" href="assets/css/hero.css?v=42">
 </head>
 <body>
 <script>
@@ -166,9 +166,9 @@ if(!s&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.document
     <div class="price__box">
       <header class="head"><h2>料金と時間</h2><p>PRICE &amp; TIME</p></header>
       <div class="price__list">
-        <article><p class="tag tag--main">子どもクラス</p><h3>小学生</h3><p class="price__time">金曜・月3回　16:00〜17:30</p><p class="price__yen"><small>月謝</small><b>6,000</b><small>円</small></p></article>
-        <article><p class="tag tag--main">子どもクラス</p><h3>中学生・高校生</h3><p class="price__time">金曜・月3回　16:00〜17:30</p><p class="price__yen"><small>月謝</small><b>7,500</b><small>円</small></p></article>
-        <article><p class="tag tag--accent">大人クラス</p><h3>大人</h3><p class="price__time">金曜・月3回　13:30〜15:00</p><p class="price__yen"><small>月謝</small><b>9,000</b><small>円</small></p></article>
+        <article><p class="tag tag--main">子どもクラス</p><h3>小学生</h3><p class="price__time">金曜・月3回　16:00〜17:30</p><p class="price__yen"><small>月謝</small><b>6,000</b><small>円</small></p><a class="go" href="kids/">詳しく見る<svg><use href="#arrow"/></svg></a></article>
+        <article><p class="tag tag--main">子どもクラス</p><h3>中学生・高校生</h3><p class="price__time">金曜・月3回　16:00〜17:30</p><p class="price__yen"><small>月謝</small><b>7,500</b><small>円</small></p><a class="go" href="kids/">詳しく見る<svg><use href="#arrow"/></svg></a></article>
+        <article><p class="tag tag--accent">大人クラス</p><h3>大人</h3><p class="price__time">金曜・月3回　13:30〜15:00</p><p class="price__yen"><small>月謝</small><b>9,000</b><small>円</small></p><a class="go" href="adult/">詳しく見る<svg><use href="#arrow"/></svg></a></article>
       </div>
       <dl class="price__info">
         <div><dt>入会金</dt><dd>5,000円</dd></div>
@@ -263,12 +263,12 @@ if(!s&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.document
 <a class="spbar" href="trial/">体験申し込みはこちら<svg><use href="#arrow"/></svg></a>
 <script src="assets/js/vendor/gsap.min.js"></script>
 <script src="assets/js/vendor/ScrollTrigger.min.js"></script>
-<script src="assets/js/main.js?v=41"></script>
+<script src="assets/js/main.js?v=42"></script>
 <script>
 // Instagram の埋め込みは重いので、教室の様子に近づいてから読み込む
 (function(){var box=document.querySelector('.ig-embeds');if(!box)return;var go=function(){var s=document.createElement('script');s.async=true;s.src='https://www.instagram.com/embed.js';document.body.appendChild(s);};
 if(!('IntersectionObserver' in window))return go();var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();go();}},{rootMargin:'800px 0px'});io.observe(box);})();
 </script>
-<script src="assets/js/hd.js?v=41" defer></script>
+<script src="assets/js/hd.js?v=42" defer></script>
 </body>
 </html>
