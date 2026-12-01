@@ -190,3 +190,4 @@ h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,
 .teacher__card h3{margin-bottom:var(--s-2)}
 /* スマホ下の帯：文字を見えている白い枠のまん中に（枠は左16px・右22px、下6pxずらし） */
 @media (max-width:1023px){.spbar{padding:0 78px 6px 72px}}
+.card__ph[src*="w45"]{object-position:50% 12%}
