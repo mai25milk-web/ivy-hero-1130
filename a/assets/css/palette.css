@@ -211,3 +211,10 @@ h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,
 @media (min-width:1024px) and (max-height:900px){.hero:not(.sc) .hero__arc{height:120px}.hero:not(.sc) .hero__scroll{display:none}}
 .price .price__list,.price .price__list *,.price .price__info,.price .price__info *{font-family:"Noto Sans JP",sans-serif}
 .price__yen b{letter-spacing:0}
+/* 幕：歩いてくる鳥の足あと */
+.curtain.is-walk .curtain__wing{animation:none}
+.curtain__steps{position:fixed;inset:0;pointer-events:none;transition:opacity .6s ease}
+.curtain__steps.is-gone{opacity:0}
+.curtain__steps i{position:absolute;width:18px;height:14px;margin:-7px 0 0 -9px;opacity:0;transform:scale(.6);transition:opacity .4s ease,transform .4s var(--ease);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 14'%3E%3Cpath d='M15 7H3M15 7 5 2M15 7 5 12M15 7h2' fill='none' stroke='%235b4632' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.curtain__steps i.on{opacity:.55;transform:none}
+@media (max-width:767px){.curtain__steps i{width:14px;height:11px;margin:-5px 0 0 -7px}}
