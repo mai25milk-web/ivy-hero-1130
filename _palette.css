@@ -193,3 +193,4 @@ h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,
 .card__ph[src*="w45"]{object-position:50% 12%}
 /* アクセスの中身は本文と同じ文字に（見出し「アクセス」だけ丸ゴシック） */
 .access h3,.access dt,.access dd{font-family:"Noto Sans JP",sans-serif}
+.curtain__bird{margin-bottom:0}
