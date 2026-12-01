@@ -21,7 +21,7 @@ B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" sr
   '<p class="hero__badge">初心者歓迎</p><h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
   '<div class="hero__ils"><img src="assets/img/ic-brushes.webp" alt="" width="84" height="110"><img src="assets/img/il-clay.webp" alt="" width="180" height="177"></div></div>' +
   '<div class="hero__strip" aria-label="教室の写真">' +
-  frame('frame--a',[['ph-lesson','教室の机で、子どもたちがトートバッグに絵を描いている様子'],['ph-kids-bubble','']]) +
+  frame('frame--a',[['ph-lesson','教室の机で、子どもたちがトートバッグに絵を描いている様子']]) +
   frame('frame--b',[['ph-kids-scratch','クレヨンをけずって絵を描いている手元'],['ph-bubble','']]) +
   frame('frame--c',[['ph-kids-bottle','材料を広げた机で作品をつくっている様子'],['sw-0434','']]) + '</div>' + SCROLL + ARC + '</section>'
 {'a'=>A,'b'=>B}.each do |d,html|
