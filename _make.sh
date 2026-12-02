@@ -15,3 +15,4 @@ for f in */index.html */*/index.html */*/*/index.html; do perl -pi -e "s/(?<!Not
 for f in */trial/index.html */adult/index.html */kids/index.html */trial/thanks/index.html; do perl -pi -e "s/palette\.css\?v=\d+/palette.css?v=$V/;s/hd\.js\?v=\d+/hd.js?v=$V/" $f; done
 echo "built v$V"
 perl -i -pe 's/style\.css\?v=g14"/style.css?v=g14a"/; s/main\.js\?v=([^"]+)"/main.js?v=$1a"/ unless /main\.js\?v=[^"]+a"/' a/index.html a/*/index.html a/*/*/index.html 2>/dev/null || true
+ruby -Eutf-8 _flow.rb
