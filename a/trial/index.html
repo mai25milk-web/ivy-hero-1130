@@ -15,9 +15,9 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Quicksand:wght@700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Quicksand:wght@700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/style.css?v=g14">
-<link rel="stylesheet" href="../assets/css/sub.css?v=9"><link rel="stylesheet" href="../assets/css/palette.css?v=47">
+<link rel="stylesheet" href="../assets/css/sub.css?v=9"><link rel="stylesheet" href="../assets/css/palette.css?v=48">
 </head>
 <body>
 <svg width="0" height="0" class="defs" aria-hidden="true">
@@ -48,18 +48,14 @@
   </ul>
 </nav>
 
-<main>
-<section class="sub-hero">
-  <img class="sub-hero__bg" src="../assets/img/ph-room.webp" alt="机といすが並ぶ教室の中" width="1400" height="1050" fetchpriority="high">
-  <div class="sub-hero__in">
+<main class="pg-trial">
+<section class="pghead">
+  <div class="pghead__in">
     <ol class="crumbs" aria-label="現在の位置"><li><a href="../">TOP</a></li><li aria-current="page">体験レッスンのお申し込み</li></ol>
-    
-    <h1>体験レッスンの<br>お申し込み</h1>
     <p class="en">TRIAL LESSON</p>
-    <p class="sub-hero__lead">子どもクラス・大人クラスとも、体験レッスンを受け付けています。体験は手ぶらで参加できます。</p>
-    <a class="btn btn--green" href="#form">申し込みフォームへ<svg><use href="#arrow"/></svg></a>
+    <h1>体験レッスンのお申し込み</h1>
+    <p class="pghead__lead">子どもクラス・大人クラスとも、体験レッスンを受け付けています。体験は手ぶらで参加できます。</p>
   </div>
-  <svg class="wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#FBFAF4" d="M0 34C260 4 520 60 806 30 1050 6 1250 50 1440 22V60H0Z"/></svg>
 </section>
 <div class="cream">
   <section class="sec sec--tight">
@@ -74,7 +70,7 @@
   <section class="sec" id="form">
     <div class="form-box">
       <header class="head"><h2>申し込みフォーム</h2><p>FORM</p></header>
-      <dl class="price-mini"><div><dt>体験料</dt><dd>【要確認：体験料】</dd></div><div><dt>日時</dt><dd>金曜・月3回　子ども 16:00〜17:30／大人 13:30〜15:00</dd></div></dl>
+      <dl class="price-mini"><div><dt>体験料</dt><dd>【要確認：体験料】</dd></div><div><dt>日時</dt><dd><span class="nw">金曜・月3回</span>　<span class="nw">子ども 16:00〜17:30</span>／<span class="nw">大人 13:30〜15:00</span></dd></div></dl>
       <form class="fm" id="trial-form" novalidate data-endpoint="">
         <div class="fm__row"><label for="f-name">お名前<em>必須</em></label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
         <div class="fm__row"><label for="f-mail">メールアドレス<em>必須</em></label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
@@ -91,8 +87,7 @@
       </form>
     </div>
   </section>
-  <svg class="wave wave--down" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true"><path fill="#FCF1E6" d="M0 34C260 4 520 60 806 30 1050 6 1250 50 1440 22V60H0Z"/></svg>
-</div>
+  </div>
 
 <section class="cta-b cta-b--tel">
   <h2>先に質問したい方は</h2>
@@ -152,6 +147,6 @@
 <script src="../assets/js/vendor/gsap.min.js"></script>
 <script src="../assets/js/vendor/ScrollTrigger.min.js"></script>
 <script src="../assets/js/main.js?v=4"></script>
-<script src="../assets/js/hd.js?v=47" defer></script>
+<script src="../assets/js/hd.js?v=48" defer></script>
 </body>
 </html>

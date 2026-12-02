@@ -230,3 +230,54 @@ h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,
 @media (min-width:1024px){.sc .stamp{left:auto;right:-136px;top:-112px}}
 @media (max-width:1023px){.sc .stamp{left:auto;right:16px;top:80px}}
 @media (max-width:767px){.sc .stamp{right:12px;top:72px}}
+/* 体験申し込みページ：シンプルできちんとした形（12/2） */
+.pg-trial .cream{background:#fff}
+.pghead{padding:136px 0 48px;background:#F4F8F6;border-bottom:1px solid #E2EAE5}
+.pghead__in{max-width:928px;margin:0 auto;padding:0 24px}
+.pghead .crumbs{font-size:13px;margin-bottom:32px}
+.pghead .crumbs,.pghead .crumbs a{color:#666}
+.pghead .en{font-family:Quicksand,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;color:var(--green-dk);margin-bottom:4px}
+.pghead h1{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:32px;line-height:1.5;letter-spacing:.04em;color:var(--ink)}
+.pghead__lead{margin-top:16px;font-size:16px;line-height:1.9}
+.pg-trial .sec{max-width:928px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+.pg-trial .head,.pg-trial .head.rv{display:block;left:auto;transform:none;text-align:left;padding:0 0 0 16px;margin-bottom:24px;border-left:4px solid var(--green-dk);clip-path:none}
+.pg-trial .head::before,.pg-trial .head::after{display:none}
+.pg-trial .head h2{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:24px;letter-spacing:.04em;white-space:normal}
+.pg-trial .head p{font-size:12px;color:var(--green-dk)}
+.pg-trial .flow{gap:16px}
+.pg-trial .flow li{border:1px solid #E3E3E3;border-radius:8px;padding:24px}
+.pg-trial .flow b{display:inline-block;min-width:36px;height:24px;padding:0 8px;border-radius:2px;background:var(--green-dk);color:#fff;font-family:"Noto Sans JP",sans-serif;font-size:13px;line-height:24px;text-align:center}
+.pg-trial .flow h3{font-family:"Noto Sans JP",sans-serif;font-size:17px;margin:12px 0 8px}
+.pg-trial .form-box{max-width:none;border:1px solid #E3E3E3;border-radius:8px;padding:48px 56px}
+.pg-trial .price-mini{background:none;border-radius:0;padding:0;gap:0;border-top:1px solid #E3E3E3;margin-bottom:40px}
+.pg-trial .price-mini div{padding:14px 4px;border-bottom:1px solid #E3E3E3}
+.pg-trial .price-mini dt{width:5em;color:var(--ink)}
+.pg-trial .fm label,.pg-trial .fm legend{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.pg-trial .fm__row{margin-bottom:28px}
+.pg-trial .fm em,.pg-trial .fm label>span,.pg-trial .fm legend span{font-size:11px;padding:1px 6px;border-radius:2px;margin-left:8px;vertical-align:1px}
+.pg-trial .fm em{background:#C2410C;color:#fff}
+.pg-trial .fm label>span,.pg-trial .fm legend span{background:none;color:#888;box-shadow:inset 0 0 0 1px #CCC}
+.pg-trial .fm input[type=text],.pg-trial .fm input[type=email],.pg-trial .fm input[type=tel],.pg-trial .fm textarea{border:1px solid #CFCFCF;border-radius:4px;background:#fff;padding:12px 14px}
+.pg-trial .fm input:focus,.pg-trial .fm textarea:focus{outline:none;border-color:var(--green-dk);box-shadow:0 0 0 3px rgba(42,132,89,.15)}
+.pg-trial .fm ::placeholder{color:#AAA}
+.pg-trial .fm__choice{gap:32px}
+.pg-trial .fm__choice label{border:0;padding:6px 0;font-weight:500}
+.pg-trial .fm .fm__send{height:56px;max-width:320px;justify-content:center;background:var(--green-dk);color:#fff;border:0;border-radius:4px;box-shadow:none;transform:none;font-family:"Noto Sans JP",sans-serif;letter-spacing:.1em}
+.pg-trial .fm .fm__send:hover{background:#226E4A;box-shadow:none;transform:none}
+.pg-trial .fm .fm__send svg{display:none}
+.pg-trial .fm__note{font-size:13px;color:#888}
+.pg-trial ~ * .cta-b,.pg-trial .cta-b{background:#F4F8F6;border-top:1px solid #E2EAE5}
+.pg-trial .cta-b h2{font-family:"Noto Sans JP",sans-serif;font-size:22px}
+.pg-trial .cta-b .btn{box-shadow:none;transform:none;border:1px solid var(--green-dk);border-radius:4px;font-family:"Noto Sans JP",sans-serif}
+@media (max-width:767px){
+ .pghead{padding:104px 0 32px}.pghead .crumbs{margin-bottom:20px}.pghead h1{font-size:24px}.pghead__lead{font-size:15px}
+ .pg-trial .sec{padding-left:16px;padding-right:16px}
+ .pg-trial .form-box{padding:32px 20px}
+ .pg-trial .head h2{font-size:20px}
+}
+.pg-trial .sec{padding-top:56px;padding-bottom:64px}
+.pg-trial #form{padding-top:0}
+body:has(.pg-trial) .spbar{display:none}
+@media (max-width:767px){.pg-trial .sec{padding-left:0;padding-right:0;padding-top:40px;padding-bottom:48px}}
+.pg-trial .price-mini div{align-items:baseline}
+.pg-trial .price-mini dt{font-size:15px}

@@ -11,6 +11,6 @@ for d in a b; do
   cp _palette.css $d/assets/css/palette.css; cp _hd.js $d/assets/js/hd.js
 done
 for d in a b; do perl -pi -e "s/main\.js\?v=\d+/main.js?v=$V/" $d/index.html; done
-for f in */index.html */*/index.html */*/*/index.html; do perl -pi -e "s/family=Quicksand:wght\@700&family=Zen\+Maru\+Gothic:wght\@500;700&/family=Noto+Sans+JP:wght\@400;500;700&family=Quicksand:wght\@700&family=Zen+Maru+Gothic:wght\@500;700&/" $f; done
+for f in */index.html */*/index.html */*/*/index.html; do perl -pi -e "s/(?<!Noto\+Sans\+JP:wght\@400;500;700&)family=Quicksand:wght\@700&family=Zen\+Maru\+Gothic:wght\@500;700&/family=Noto+Sans+JP:wght\@400;500;700&family=Quicksand:wght\@700&family=Zen+Maru+Gothic:wght\@500;700&/" $f; done
 for f in */trial/index.html */adult/index.html */kids/index.html */trial/thanks/index.html; do perl -pi -e "s/palette\.css\?v=\d+/palette.css?v=$V/;s/hd\.js\?v=\d+/hd.js?v=$V/" $f; done
 echo "built v$V"
