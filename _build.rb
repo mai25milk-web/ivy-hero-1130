@@ -9,8 +9,9 @@ def frame(cls, list)
 end
 SCROLL = '<div class="hero__scroll" aria-hidden="true"><span>SCROLL</span></div>'
 ARC = '<svg class="hero__arc" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true"><path d="M0 280V160Q560 0 1440 100V280Z"/></svg>'
-A = '<section class="hero sc hbg"><img class="hbg__ph" src="assets/img/ph-lesson-wide.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="2000" height="1500" fetchpriority="high">' +
-  '<div class="hbg__box"><p class="stamp">初心者<br>歓迎</p><h1 class="hbg__catch"><span class="hbg__lead"><i aria-hidden="true">＼</i>壁画アーティストに習う<i aria-hidden="true">／</i></span><span>絵画・造形教室</span></h1>' + SUB + CTA + '</div>' + ARC + '</section>'
+A = '<section class="hero sc he"><img class="he__ph" src="assets/img/ph-lesson-wide.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="2000" height="1500" fetchpriority="high">' +
+  '<div class="he__on"><h1 class="he__catch"><span>子どもも大人も</span><span><em>思い</em>のままに！</span></h1><p class="he__sub">『横浜市旭区にある<br>絵画・造形教室アイビー』</p></div>' +
+  '<div class="he__btns"><p class="he__bubble">初心者歓迎</p><a class="he__round" href="trial/">体験<br>申し込み<svg><use href="#arrow"/></svg></a></div>' + ARC + '</section>'
 B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
   '<h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
   '<div class="hero__ils"><img src="assets/img/ic-brushes.webp" alt="" width="84" height="110"><img src="assets/img/il-clay.webp" alt="" width="180" height="177"></div></div>' +
@@ -21,7 +22,7 @@ B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" sr
 {'a'=>A,'b'=>B}.each do |d,html|
   f = "#{R}/#{d}/index.html"; s = File.read(f, encoding:'utf-8')
   n = s.sub!(/<section class="hero">.*?<\/section>/m){ html } or raise "hero not found #{d}"
-  font = ''
+  font = ';900'
   s.sub!('family=Zen+Maru+Gothic:wght@500;700&display=swap', "family=Zen+Maru+Gothic:wght@500;700#{font}&display=swap") or raise 'font'
   s.sub!(/(<link rel="stylesheet" href="assets\/css\/style.css\?v=\w+">)/){ $1 + '<link rel="stylesheet" href="assets/css/hero.css?v=1">' } or raise 'css'
   File.write(f, s)
