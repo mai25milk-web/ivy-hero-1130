@@ -9,9 +9,12 @@ def frame(cls, list)
 end
 SCROLL = '<div class="hero__scroll" aria-hidden="true"><span>SCROLL</span></div>'
 ARC = '<svg class="hero__arc" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true"><path d="M0 280V160Q560 0 1440 100V280Z"/></svg>'
-A = '<section class="hero sc he"><img class="he__ph" src="assets/img/ph-lesson-dslr.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="1536" height="1024" fetchpriority="high">' +
+DK = [['描く', [['ph-oil.webp','油絵','基礎からていねいに'],['ph-watercolor2.webp','透明水彩','海や空をにじみで'],['ph-scratch.webp','パステル','色を重ねてけずって']]],
+      ['つくる', [['ph-clayhouse.webp','粘土','小さな家や動物'],['ph-paperhouse.webp','紙','紙で立体の家'],['mat-wood.jpg','木工','木やボードで立体']]]]
+DKH = '<div class="dk">' + DK.map{|h,a| "<div class=\"dk__g\"><p class=\"dk__h\">#{h}</p><ul>" + a.map{|f,n,d| "<li><img src=\"assets/img/#{f}\" alt=\"\"><b>#{n}</b><small>#{d}</small></li>"}.join + '</ul></div>'}.join + '</div>'
+A = '<section class="hero sc he dk2"><img class="he__ph" src="assets/img/ph-lesson-dslr.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="1536" height="1024" fetchpriority="high">' +
   '<div class="he__on"><h1 class="he__catch he__catch--img"><img src="assets/img/catch-hand.webp" alt="子どもも大人も思いのままに！" width="1600" height="533"></h1><p class="he__sub">『横浜市旭区にある 絵画・造形教室』</p></div>' +
-  '<div class="he__btns"><p class="he__bubble">初心者歓迎</p><a class="he__round" href="trial/">体験<br>申し込み<svg><use href="#arrow"/></svg></a></div>' + ARC + '</section>'
+  '<div class="dk-panel">' + DKH + '<a class="btn btn--green hero__cta dk__cta" href="trial/">体験申し込みはこちら<svg><use href="#arrow"/></svg></a></div>' + ARC + '</section>'
 B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
   '<h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
   '<div class="hero__ils"><img src="assets/img/ic-brushes.webp" alt="" width="84" height="110"><img src="assets/img/il-clay.webp" alt="" width="180" height="177"></div></div>' +
