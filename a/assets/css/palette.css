@@ -479,3 +479,6 @@ body:has(.pg-trial) .spbar{display:none}
 .nav .nav__cta{margin-top:24px}
 .nav .nav__cta a{display:inline-block;padding:12px 40px;border-radius:999px;background:#fff;color:#2A8459;border:2px solid #2A8459;box-shadow:4px 4px 0 #4BB085}
 .nav .nav__cta a:hover{text-decoration:none;transform:translate(2px,2px);box-shadow:2px 2px 0 #4BB085}
+/* v72 PC：かすれ文字に替えたので、見出しの左端を『・素材・ボタンと同じ80pxにそろえ直す */
+@media (min-width:768px){.hero.he.dk2 .he__catch--img{margin-left:-68px}}
+@media (min-width:768px) and (max-height:760px),(min-width:768px) and (max-width:1100px){.hero.he.dk2 .he__catch--img{margin-left:-57px}}

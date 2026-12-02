@@ -21,3 +21,6 @@ perl -0 -i -pe 's{(<article class="class">\s*<div class="pl">.*?</div>)(.*?)(\s*
 perl -i -pe 's{<li><img src="assets/img/works/w45\.webp"[^>]*></li>}{}' a/index.html
 # 案1：メニューに料金・アクセス、体験レッスンはボタン
 ruby _nav_a.rb
+# 案1：電話の問い合わせを外す（2026-12-03 オーナー指示「一旦なくしていい」）
+perl -0 -i -pe 's{\s*<div class="contact__dm">\s*<p class="contact__label">お電話でのお問い合わせ</p>.*?</div>\s*</div>}{}s' a/index.html
+perl -0 -i -pe 's{<section class="cta-b cta-b--tel">.*?</section>\s*}{}s; s{時間をおいてもう一度試すか、お電話（090-1705-1198）でご連絡ください。}{時間をおいてもう一度お試しください。}' a/trial/index.html
