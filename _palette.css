@@ -218,3 +218,11 @@ h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,
 .curtain__steps i{position:absolute;width:18px;height:14px;margin:-7px 0 0 -9px;opacity:0;transform:scale(.6);transition:opacity .4s ease,transform .4s var(--ease);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 14'%3E%3Cpath d='M15 7H3M15 7 5 2M15 7 5 12M15 7h2' fill='none' stroke='%235b4632' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
 .curtain__steps i.on{opacity:.55;transform:none}
 @media (max-width:767px){.curtain__steps i{width:14px;height:11px;margin:-5px 0 0 -7px}}
+/* 案2ヒーロー：初心者歓迎はまるいスタンプ、写真に壁画（12/2） */
+.stamp{position:absolute;z-index:3;left:-48px;top:-24px;width:120px;height:120px;margin:0;border-radius:50%;background:var(--accent);color:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:24px;line-height:1.25;letter-spacing:.06em;transform:rotate(-10deg);box-shadow:0 0 0 5px #fff}
+.hero:not(.sc) .hero__catch span:first-child{font-size:36px;letter-spacing:.08em}
+.frame img[src*="w45"]{object-position:50% 15%}
+@media (min-width:1024px){.hero:not(.sc) .hero__palette{display:none}.hero:not(.sc) .hero__catch{margin-top:96px}}
+@media (max-width:1023px){.stamp{left:12px;top:-12px;width:96px;height:96px;font-size:19px}}
+@media (max-width:767px){.stamp{left:4px;top:4px;width:84px;height:84px;font-size:17px}.hero:not(.sc) .hero__catch span:first-child{font-size:24px;letter-spacing:.04em}}
+@media (min-width:768px){.frame--a .only-sp{display:none}}

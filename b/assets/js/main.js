@@ -82,7 +82,9 @@
       var imgs = frames[turn++ % frames.length].children, i = 0;
       for (var k = 0; k < imgs.length; k++) if (imgs[k].classList.contains('is-on')) i = k;
       imgs[i].classList.remove('is-on');
-      imgs[(i + 1) % imgs.length].classList.add('is-on');
+      var n = (i + 1) % imgs.length;
+      while (n !== i && getComputedStyle(imgs[n]).display === 'none') n = (n + 1) % imgs.length;
+      imgs[n].classList.add('is-on');
     }, 3200);
   }
 

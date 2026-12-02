@@ -18,12 +18,12 @@ A = '<section class="hero sc">' +
   '<i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><i class="dot d4"></i><i class="dot d5"></i>' +
   '<div class="hero__copy"><p class="hero__badge">初心者歓迎</p><h1 class="hero__catch"><span><i class="sl" aria-hidden="true">＼</i><b>壁画アーティスト</b>に習う<i class="sl" aria-hidden="true">／</i></span><span>絵画・造形教室</span></h1>' + SUB + CTA + '</div>' + SCROLL + ARC + '</section>'
 B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
-  '<p class="hero__badge">初心者歓迎</p><h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
+  '<h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
   '<div class="hero__ils"><img src="assets/img/ic-brushes.webp" alt="" width="84" height="110"><img src="assets/img/il-clay.webp" alt="" width="180" height="177"></div></div>' +
-  '<div class="hero__strip" aria-label="教室の写真">' +
-  frame('frame--a',[['ph-lesson','教室の机で、子どもたちがトートバッグに絵を描いている様子']]) +
-  frame('frame--b',[['ph-kids-scratch','クレヨンをけずって絵を描いている手元'],['ph-bubble','']]) +
-  frame('frame--c',[['ph-kids-bottle','材料を広げた机で作品をつくっている様子'],['sw-0434','']]) + '</div>' + SCROLL + ARC + '</section>'
+  '<div class="hero__strip" aria-label="教室の写真"><p class="stamp">初心者<br>歓迎</p>' +
+  frame('frame--a',[['ph-lesson','教室の机で、子どもたちがトートバッグに絵を描いている様子'],['works/w45','']]).sub('<img src="assets/img/works/w45.webp"','<img class="only-sp" src="assets/img/works/w45.webp"') +
+  frame('frame--b',[['works/w45','犬と猫の壁画'],['works/w64','']]) +
+  frame('frame--c',[['ph-fig-0640','絵の具を散らして描いた作品'],['works/w58','']]) + '</div>' + SCROLL + ARC + '</section>'
 {'a'=>A,'b'=>B}.each do |d,html|
   f = "#{R}/#{d}/index.html"; s = File.read(f, encoding:'utf-8')
   n = s.sub!(/<section class="hero">.*?<\/section>/m){ html } or raise "hero not found #{d}"
