@@ -110,7 +110,7 @@
   document.querySelectorAll('.pl img').forEach(function (el) {
     gsap.fromTo(el, { yPercent: -15 }, { yPercent: 0, ease: 'none', scrollTrigger: { trigger: el.parentNode, start: 'top bottom', end: 'bottom top', scrub: true } });
   });
-  if (document.querySelector('.teacher__bg')) gsap.fromTo('.teacher__bg', { yPercent: -8, scale: 1.1 }, { yPercent: 8, scale: 1, ease: 'none', scrollTrigger: { trigger: '.teacher__band', start: 'top bottom', end: 'bottom top', scrub: true } });
+  if (document.querySelector('.teacher__bg')) gsap.fromTo('.teacher__bg', { yPercent: -8 }, { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.teacher__band', start: 'top bottom', end: 'bottom top', scrub: true } });
 
   var mm = gsap.matchMedia();
   mm.add('(min-width:1024px)', function () {

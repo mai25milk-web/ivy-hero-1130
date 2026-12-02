@@ -9,8 +9,8 @@ def frame(cls, list)
 end
 SCROLL = '<div class="hero__scroll" aria-hidden="true"><span>SCROLL</span></div>'
 ARC = '<svg class="hero__arc" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true"><path d="M0 280V160Q560 0 1440 100V280Z"/></svg>'
-DK = [['描く', [['ph-oil.webp','油絵','基礎からていねいに'],['ph-watercolor2.webp','透明水彩','海や空をにじみで'],['ph-scratch.webp','クレヨン','色を重ねてけずって']]],
-      ['つくる', [['ph-clayhouse.webp','粘土','小さな家や動物'],['ph-paperhouse.webp','紙','紙で立体の家'],['mat-wood.jpg','木工','木やボードで立体']]]]
+DK = [['描く', [['ph-oil.webp','油絵','基礎からていねいに'],['ph-watercolor2.webp','透明水彩','海や空をにじみで'],['mt-crayon.jpg','クレヨン','色を重ねてけずって']]],
+      ['つくる', [['mt-clay.jpg','粘土','小さな家や動物'],['mt-paper.jpg','紙','紙で立体の家'],['mt-wood.jpg','木工','木やボードで立体']]]]
 DKH = '<div class="dk">' + DK.map{|h,a| "<div class=\"dk__g\"><p class=\"dk__h\">#{h}</p><ul>" + a.map{|f,n,d| "<li><img src=\"assets/img/#{f}\" alt=\"\"><b>#{n}</b></li>"}.join + '</ul></div>'}.join + '</div>'
 A = '<section class="hero sc he dk2"><img class="he__ph" src="assets/img/ph-lesson-dslr.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="1536" height="1024" fetchpriority="high">' +
   '<div class="he__on"><h1 class="he__catch he__catch--img"><img class="he__splash" src="assets/img/splash.svg" alt="" aria-hidden="true"><img src="assets/img/catch-hand.webp" alt="子どもも大人も思いのままに！" width="1600" height="533"></h1><p class="he__sub">『横浜市旭区にある 絵画・造形教室』</p></div>' +

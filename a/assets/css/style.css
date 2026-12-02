@@ -428,3 +428,7 @@ p,summary,h1,h2,h3,dd,li{text-wrap:pretty}
 .logo__txt small,.hd__cta{white-space:nowrap}
 @media (max-width:767px){.logo__txt small{letter-spacing:0}.hd__cta{letter-spacing:0}}
 @media (max-width:767px){.curtain__bird{width:160px}}
+/* v57 案1：スクロールで画像が大きくなる動きをやめ、ふわっと出るだけに */
+html .class.rv .pl,html .sub-hero__ph.rv,html .hello__figs figure.rv{clip-path:none!important;transition:none}
+html .class.rv .pl img{scale:1!important}
+html .powers article.rv,html .price__list article.rv,html .teacher__card.rv{scale:1!important;transition:opacity .8s ease var(--d,0s),translate 1s var(--slow) var(--d,0s)}
