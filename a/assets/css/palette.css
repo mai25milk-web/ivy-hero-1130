@@ -392,3 +392,5 @@ body:has(.pg-trial) .spbar{display:none}
  .dk2 .dk img{width:78px;height:78px;border-width:3px}
  .dk2 .dk b{font-size:14px}
 }
+/* v58 PCは左上の黒いもやをなくす */
+@media (min-width:768px){.hero.he::after{display:none}.hero.he .he__on::before{display:none}}
