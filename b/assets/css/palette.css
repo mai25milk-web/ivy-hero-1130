@@ -443,3 +443,10 @@ body:has(.pg-trial) .spbar{display:none}
  .he__on .flw img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.3)}
  .he__on .flw b{font-family:"Zen Maru Gothic",sans-serif;font-size:13px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
 }
+/* v65 スマホ：素材の丸もゆっくり自動で横に流れる */
+@media (max-width:767px){
+ .he__on .flw{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 88%,transparent)}
+ .he__on .flw li[aria-hidden]{display:flex}
+ .he__on .flw__track{padding-right:0;animation:flw 50s linear infinite}
+}
+@media (max-width:767px) and (prefers-reduced-motion:reduce){.he__on .flw__track{animation:none}.he__on .flw{overflow-x:auto}}
