@@ -424,3 +424,9 @@ body:has(.pg-trial) .spbar{display:none}
 @media (min-width:768px){.hero.he .he__catch--img img:not(.he__splash){filter:drop-shadow(0 1px 2px rgba(90,60,30,.35)) drop-shadow(0 0 10px rgba(90,60,30,.18))}}
 /* v61 PC：左半分にあたたかい茶色のグラデーション */
 @media (min-width:768px){.hero.he.dk2::after{display:block;background:linear-gradient(90deg,rgba(70,45,20,.55) 0%,rgba(70,45,20,.38) 28%,rgba(70,45,20,0) 56%)}}
+/* v62 スマホ：見出しを上げて、素材の一覧が最初の画面に入るように */
+@media (max-width:767px){
+ .dk1 .he__on,.dk2 .he__on{padding-top:calc(30svh)}
+ .dk-panel{padding-top:14px}
+ .dk{gap:10px}
+}
