@@ -16,3 +16,4 @@ for f in */trial/index.html */adult/index.html */kids/index.html */trial/thanks/
 echo "built v$V"
 perl -i -pe 's/style\.css\?v=g14"/style.css?v=g14d"/; s/main\.js\?v=([^"]+)"/main.js?v=$1b"/ unless /main\.js\?v=[^"]+b"/' a/index.html a/*/index.html a/*/*/index.html 2>/dev/null || true
 perl -i -ne 'print unless /<img class="card__ph" src="assets\/img\/ph-straps\.webp"/' a/index.html
+perl -0 -i -pe 's{(<article class="class">\s*<div class="pl">.*?</div>)(.*?)(\s*</article>)}{$1<div class="class__ov">$2</div>$3}gs' a/index.html

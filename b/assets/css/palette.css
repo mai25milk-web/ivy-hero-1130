@@ -450,3 +450,16 @@ body:has(.pg-trial) .spbar{display:none}
  .he__on .flw__track{padding-right:0;animation:flw 50s linear infinite}
 }
 @media (max-width:767px) and (prefers-reduced-motion:reduce){.he__on .flw__track{animation:none}.he__on .flw{overflow-x:auto}}
+/* v67 スマホ「2つのクラス」：大きな写真に文字を重ねる（B案）。PCは今のまま */
+.class__ov{display:contents}
+@media (max-width:767px){
+ .classes__list{grid-template-columns:1fr!important;gap:20px!important}
+ .classes__list .class{position:relative;border-radius:20px;overflow:hidden}
+ .classes__list .class .pl{aspect-ratio:4/5;border:0;border-radius:20px;margin:0}
+ .class__ov{display:block;position:absolute;left:0;right:0;bottom:0;padding:88px 72px 20px 20px;background:linear-gradient(rgba(20,12,4,0),rgba(20,12,4,.72));color:#fff}
+ .class__ov h3{color:#fff;font-size:26px;margin:6px 0 4px}
+ .class__ov p:not(.tag){color:#fff;font-size:14px;margin:0;display:block}
+ .class__ov .go{position:absolute;right:16px;bottom:18px;font-size:0;gap:0}
+ .class__ov .go svg{width:44px;height:44px;color:#fff;--arrow-fg:var(--green-dk)}
+ .class__ov .go::after{content:"";position:absolute;inset:-200px -16px -18px -400px}
+}
