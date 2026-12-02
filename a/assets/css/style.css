@@ -442,3 +442,9 @@ html .powers article.rv,html .price__list article.rv,html .teacher__card.rv{scal
 
 /* v66 案1：クラス写真のスクロールで縦に動く動きをなくす */
 .pl img{height:100%!important;transform:none!important}
+/* v69 制作実績：11点。PCは7列×2段（1点目だけ大きく）、タブレットは9点で3列 */
+@media (min-width:1024px){
+ .tworks .tworks__grid{grid-template-columns:repeat(7,1fr)!important}
+ .tworks .tworks__grid li:nth-child(2){grid-column:auto!important;grid-row:auto!important}
+}
+@media (min-width:768px) and (max-width:1023px){.tworks__grid li:nth-child(n+10){display:none}}
