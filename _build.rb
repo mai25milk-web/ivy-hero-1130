@@ -13,7 +13,7 @@ DK = [['描く', [['ph-oil.webp','油絵','基礎からていねいに'],['ph-wa
       ['つくる', [['mt-clay.jpg','粘土','小さな家や動物'],['mt-paper.jpg','紙','紙で立体の家'],['mt-wood.jpg','木工','木やボードで立体']]]]
 DKH = '<div class="dk">' + DK.map{|h,a| "<div class=\"dk__g\"><p class=\"dk__h\">#{h}</p><ul>" + a.map{|f,n,d| "<li><img src=\"assets/img/#{f}\" alt=\"\"><b>#{n}</b></li>"}.join + '</ul></div>'}.join + '</div>'
 FLI = DK.flat_map{|h,a| a}
-FLW = '<div class="flw"><ul class="flw__track">' + [0,1].map{|k| FLI.map{|f,n,d| "<li#{k==1 ? ' aria-hidden="true"' : ''}><img src=\"assets/img/#{f}\" alt=\"\" loading=\"lazy\"><b>#{n}</b></li>"}.join}.join + '</ul></div>' +
+FLW = '<div class="flw"><ul class="flw__track">' + [0,1,2,3].map{|k| FLI.map{|f,n,d| "<li#{k>0 ? ' aria-hidden="true"' : ''}><img src=\"assets/img/#{f}\" alt=\"\" loading=\"lazy\"><b>#{n}</b></li>"}.join}.join + '</ul></div>' +
   '<a class="btn btn--green hero__cta dk__cta he__cta2" href="trial/">体験申し込みはこちら<svg><use href="#arrow"/></svg></a>'
 A = '<section class="hero sc he dk2"><img class="he__ph" src="assets/img/ph-lesson-dslr.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="1536" height="1024" fetchpriority="high">' +
   '<div class="he__on"><h1 class="he__catch he__catch--img"><img class="he__splash" src="assets/img/splash.svg" alt="" aria-hidden="true"><img src="assets/img/catch-hand.webp" alt="子どもも大人も思いのままに！" width="1600" height="533"></h1><p class="he__sub">『横浜市旭区にある 絵画・造形教室』</p>' + FLW + '</div>' +
