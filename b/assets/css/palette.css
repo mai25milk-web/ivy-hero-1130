@@ -281,35 +281,3 @@ body:has(.pg-trial) .spbar{display:none}
 @media (max-width:767px){.pg-trial .sec{padding-left:0;padding-right:0;padding-top:40px;padding-bottom:48px}}
 .pg-trial .price-mini div{align-items:baseline}
 .pg-trial .price-mini dt{font-size:15px}
-/* 案1ヒーロー：プペル保育園を参考に、写真いっぱい＋白い丸ゴシックの見出し＋丸いボタン（12/2） */
-.hero.sc.he{height:clamp(680px,100svh,900px);padding:0;display:block;background:#fff}
-.he__ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
-.he::before{content:"";position:absolute;left:0;right:0;top:0;height:150px;z-index:1;background:linear-gradient(rgba(255,255,255,.85),rgba(255,255,255,0))}
-.he::after{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 60% 65% at 0% 18%,rgba(40,25,10,.45),rgba(40,25,10,0) 70%)}
-.he__on{position:absolute;z-index:2;left:80px;top:128px;color:#fff}
-.he__catch{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:60px;line-height:1.45;letter-spacing:.06em;margin:0;color:#fff;text-shadow:0 0 18px rgba(30,20,10,.5),0 2px 4px rgba(30,20,10,.45)}
-.he__catch span{display:block}
-.he__catch em{font-style:normal;font-size:1.6em;line-height:1;vertical-align:-.06em}
-.he__sub{margin-top:20px;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:22px;line-height:1.7;letter-spacing:.12em;text-shadow:0 0 12px rgba(30,20,10,.55),0 1px 3px rgba(30,20,10,.5)}
-.he__btns{position:absolute;z-index:3;right:56px;bottom:120px;display:flex;flex-direction:column;align-items:center}
-.he__bubble{position:relative;margin:0 0 -14px;z-index:1;background:#fff;color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:15px;padding:8px 20px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
-.he__bubble::after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-8px;border:8px solid transparent;border-bottom:0;border-top-color:#fff}
-.he__round{width:168px;height:168px;border-radius:50%;background:var(--accent);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:21px;line-height:1.35;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .2s var(--ease)}
-.he__round:hover{transform:scale(1.04)}
-.he__round svg{width:24px;height:24px;margin-top:8px;color:var(--green-dk);--arrow-fg:#fff}
-.he .hero__arc{height:90px;z-index:2}
-@media (max-width:1023px){.he__on{left:40px}.he__catch{font-size:48px}}
-@media (max-width:767px){
- .hero.sc.he{height:88svh;min-height:600px}
- .he__ph{object-position:58% 50%}
- .he::after{background:linear-gradient(rgba(40,25,10,0) 35%,rgba(40,25,10,.55) 85%)}
- .he__on{left:20px;right:20px;top:auto;bottom:200px}
- .he__catch{font-size:30px;line-height:1.5;letter-spacing:.04em}
- .he__catch em{font-size:1.55em}
- .he__sub{font-size:14px;margin-top:12px;letter-spacing:.08em}
- .he__btns{right:16px;bottom:64px}
- .he__bubble{font-size:12px;padding:5px 14px;margin-bottom:-10px}
- .he__round{width:112px;height:112px;font-size:15px}
- .he__round svg{width:18px;height:18px;margin-top:4px}
- .he .hero__arc{height:48px}
-}
