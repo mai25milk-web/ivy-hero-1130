@@ -9,14 +9,8 @@ def frame(cls, list)
 end
 SCROLL = '<div class="hero__scroll" aria-hidden="true"><span>SCROLL</span></div>'
 ARC = '<svg class="hero__arc" viewBox="0 0 1440 280" preserveAspectRatio="none" aria-hidden="true"><path d="M0 280V160Q560 0 1440 100V280Z"/></svg>'
-A = '<section class="hero sc">' +
-  frame('f1',[['ph-lesson','教室の机で、子どもたちがトートバッグに絵を描いている様子'],['ph-kids-bubble','']]) +
-  frame('f2',[['ph-kids-scratch','クレヨンをけずって絵を描いている手元'],['ph-kids-bottle','']]) +
-  frame('f3 wv',[['ph-bubble','泡の絵の具で描いている手元'],['ph-kids-bottle','']]) +
-  frame('f4',[['sw-0434','トートバッグに色をにじませている手元'],['ph-kids-scratch','']]) +
-  frame('f5 wv',[['ph-bubble2','泡の絵の具をのせている子どもの手']]) + frame('f6',[['ph-kids-bottle','材料を広げた机で作品をつくっている様子']]) +
-  '<i class="dot d1"></i><i class="dot d2"></i><i class="dot d3"></i><i class="dot d4"></i><i class="dot d5"></i>' +
-  '<div class="hero__copy"><p class="stamp">初心者<br>歓迎</p><h1 class="hero__catch"><span><i class="sl" aria-hidden="true">＼</i><b>壁画アーティスト</b>に習う<i class="sl" aria-hidden="true">／</i></span><span>絵画・造形教室</span></h1>' + SUB + CTA + '</div>' + SCROLL + ARC + '</section>'
+A = '<section class="hero sc hbg"><img class="hbg__ph" src="assets/img/ph-lesson-wide.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="2000" height="1500" fetchpriority="high">' +
+  '<div class="hbg__box"><p class="stamp">初心者<br>歓迎</p><h1 class="hbg__catch"><span class="hbg__lead"><i aria-hidden="true">＼</i>壁画アーティストに習う<i aria-hidden="true">／</i></span><span>絵画・造形教室</span></h1>' + SUB + CTA + '</div>' + ARC + '</section>'
 B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
   '<h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
   '<div class="hero__ils"><img src="assets/img/ic-brushes.webp" alt="" width="84" height="110"><img src="assets/img/il-clay.webp" alt="" width="180" height="177"></div></div>' +
