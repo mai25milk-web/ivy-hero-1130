@@ -420,3 +420,5 @@ body:has(.pg-trial) .spbar{display:none}
 }
 @keyframes flw{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.flw__track{animation:none}}
+/* v60 PC：見出しの影をごく薄い茶色に（暗く見えないように） */
+@media (min-width:768px){.hero.he .he__catch--img img:not(.he__splash){filter:drop-shadow(0 1px 2px rgba(90,60,30,.35)) drop-shadow(0 0 10px rgba(90,60,30,.18))}}
