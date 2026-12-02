@@ -375,3 +375,20 @@ body:has(.pg-trial) .spbar{display:none}
  .dk img{width:100%;max-width:68px;height:auto;aspect-ratio:1}
  .dk b{font-size:13px}
 }
+/* v56 PCは飛沫なし・素材を大きく */
+@media (min-width:768px){
+ .hero.he .he__catch--img img.he__splash{display:none}
+ .dk{gap:18px}.dk__g{gap:18px}.dk ul{gap:18px}
+ .dk__h{width:68px;height:68px;font-size:18px}
+ .dk li{width:108px;gap:8px}
+ .dk img{width:104px;height:104px;border-width:4px}
+ .dk b{font-size:17px}
+}
+@media (min-width:768px) and (max-width:1365px),(min-width:768px) and (max-height:760px){
+ .dk2 .dk-panel{bottom:88px}
+ .dk2 .dk{gap:10px}.dk2 .dk ul{gap:12px}.dk2 .dk__g{gap:12px}
+ .dk2 .dk__h{width:54px;height:54px;font-size:15px}
+ .dk2 .dk li{width:84px;gap:4px}
+ .dk2 .dk img{width:78px;height:78px;border-width:3px}
+ .dk2 .dk b{font-size:14px}
+}
