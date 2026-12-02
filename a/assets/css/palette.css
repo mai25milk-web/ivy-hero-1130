@@ -226,3 +226,7 @@ h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,
 @media (max-width:1023px){.stamp{left:12px;top:-12px;width:96px;height:96px;font-size:19px}}
 @media (max-width:767px){.stamp{left:4px;top:4px;width:84px;height:84px;font-size:17px}.hero:not(.sc) .hero__catch span:first-child{font-size:24px;letter-spacing:.04em}}
 @media (min-width:768px){.frame--a .only-sp{display:none}}
+/* 案1ヒーロー：初心者歓迎スタンプ（12/2） */
+@media (min-width:1024px){.sc .stamp{left:auto;right:-136px;top:-112px}}
+@media (max-width:1023px){.sc .stamp{left:auto;right:16px;top:80px}}
+@media (max-width:767px){.sc .stamp{right:12px;top:72px}}
