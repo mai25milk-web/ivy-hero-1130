@@ -14,5 +14,5 @@ for d in a b; do perl -pi -e "s/main\.js\?v=\d+/main.js?v=$V/" $d/index.html; do
 for f in */index.html */*/index.html */*/*/index.html; do perl -pi -e "s/(?<!Noto\+Sans\+JP:wght\@400;500;700&)family=Quicksand:wght\@700&family=Zen\+Maru\+Gothic:wght\@500;700&/family=Noto+Sans+JP:wght\@400;500;700&family=Quicksand:wght\@700&family=Zen+Maru+Gothic:wght\@500;700&/" $f; done
 for f in */trial/index.html */adult/index.html */kids/index.html */trial/thanks/index.html; do perl -pi -e "s/palette\.css\?v=\d+/palette.css?v=$V/;s/hd\.js\?v=\d+/hd.js?v=$V/" $f; done
 echo "built v$V"
-perl -i -pe 's/style\.css\?v=g14"/style.css?v=g14c"/; s/main\.js\?v=([^"]+)"/main.js?v=$1a"/ unless /main\.js\?v=[^"]+a"/' a/index.html a/*/index.html a/*/*/index.html 2>/dev/null || true
+perl -i -pe 's/style\.css\?v=g14"/style.css?v=g14d"/; s/main\.js\?v=([^"]+)"/main.js?v=$1b"/ unless /main\.js\?v=[^"]+b"/' a/index.html a/*/index.html a/*/*/index.html 2>/dev/null || true
 perl -i -ne 'print unless /<img class="card__ph" src="assets\/img\/ph-straps\.webp"/' a/index.html

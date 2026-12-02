@@ -439,3 +439,6 @@ html .powers article.rv,html .price__list article.rv,html .teacher__card.rv{scal
  .has-h .cards>.card:first-child:not(:has(.card__ph)) .mats li{font-size:18px;padding:10px 22px}
  .has-h .cards>.card:first-child:not(:has(.card__ph)) .mats ul{gap:12px}
 }
+
+/* v66 案1：クラス写真のスクロールで縦に動く動きをなくす */
+.pl img{height:100%!important;transform:none!important}
