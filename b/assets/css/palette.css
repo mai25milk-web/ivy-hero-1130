@@ -475,3 +475,7 @@ body:has(.pg-trial) .spbar{display:none}
  .hero.he.dk2 .he__catch--img img:not(.he__splash){width:min(500px,40vw)}
  .hero.he.dk2 .he__catch--img{margin-left:-43px}
 }
+/* v71 メニュー：体験レッスンをいちばん下に白いボタンで（案1だけにある .nav__cta） */
+.nav .nav__cta{margin-top:24px}
+.nav .nav__cta a{display:inline-block;padding:12px 40px;border-radius:999px;background:#fff;color:#2A8459;border:2px solid #2A8459;box-shadow:4px 4px 0 #4BB085}
+.nav .nav__cta a:hover{text-decoration:none;transform:translate(2px,2px);box-shadow:2px 2px 0 #4BB085}
