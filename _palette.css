@@ -537,3 +537,6 @@ body:has(.pg-trial) .spbar{display:none}
  .ical__grid span{height:40px;font-size:15px}.ical__grid i{width:36px;height:36px}
  .ical__leg{gap:8px 16px;font-size:13px}
 }
+/* v78 見学を外して3項目に */
+@media (min-width:768px){.price__info{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (max-width:767px){.price__info{grid-template-columns:1fr!important}.price__info div+div{border-left:0}}

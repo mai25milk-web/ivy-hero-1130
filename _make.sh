@@ -30,5 +30,7 @@ for d in a b; do
 perl -0 -i -pe 's{\s*<div class="contact__dm">\s*<p class="contact__label">お電話でのお問い合わせ</p>.*?</div>\s*</div>}{}s' $d/index.html
 perl -0 -i -pe 's{<section class="cta-b cta-b--tel">.*?</section>\s*}{}s; s{時間をおいてもう一度試すか、お電話（090-1705-1198）でご連絡ください。}{時間をおいてもう一度お試しください。}' $d/trial/index.html
 done
+# 案1・案2：体験レッスンだけ受け付ける
+ruby -Eutf-8 _taiken.rb
 # 案2：スマホ「2つのクラス」を写真に文字を重ねる形に
 perl -0 -i -pe 's{(<article class="class">\s*<div class="pl">.*?</div>)(.*?)(\s*</article>)}{$1<div class="class__ov">$2</div>$3}gs' b/index.html
