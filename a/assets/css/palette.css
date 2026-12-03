@@ -540,3 +540,10 @@ body:has(.pg-trial) .spbar{display:none}
 /* v78 見学を外して3項目に */
 @media (min-width:768px){.price__info{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
 @media (max-width:767px){.price__info{grid-template-columns:1fr!important}.price__info div+div{border-left:0}}
+/* v84 写真は枠の中で動かさない（スクロールでぷるぷるするため） */
+.pl img{height:100%}
+/* v84 スマホのInstagramは1枚目を画面の真ん中に */
+@media (max-width:767px){
+  .ig-embeds{padding:0 10% var(--s-1);scroll-padding:0 10%}
+  .ig-embeds>*{flex-basis:100%;scroll-snap-align:center}
+}
