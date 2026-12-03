@@ -17,6 +17,8 @@ echo "built v$V"
 perl -i -pe 's/style\.css\?v=g14"/style.css?v=g14e"/; s/main\.js\?v=([^"]+)"/main.js?v=$1b"/ unless /main\.js\?v=[^"]+b"/' a/index.html a/*/index.html a/*/*/index.html 2>/dev/null || true
 perl -i -ne 'print unless /<img class="card__ph" src="assets\/img\/ph-straps\.webp"/' a/index.html
 perl -0 -i -pe 's{(<article class="class">\s*<div class="pl">.*?</div>)(.*?)(\s*</article>)}{$1<div class="class__ov">$2</div>$3}gs' a/index.html
+# 案1・案2：教室の日カレンダー
+ruby -Eutf-8 _cal.rb
 # 案2：ヒーローに画材の丸（2026-12-03）
 ruby -Eutf-8 _hero_b.rb
 # 案1・案2：制作実績から犬と猫の壁画を外す（すぐ上の「講師」カードと同じ写真のため）

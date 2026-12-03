@@ -22,3 +22,35 @@
   var io = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('is-talk'); io.unobserve(en.target); } }); }, { rootMargin: '0px 0px -15% 0px' });
   els.forEach(function (e) { io.observe(e); });
 })();
+/* 「教室の日」カレンダー：毎月 第1〜第3金曜に丸。今月と来月を出す（スマホは1か月ずつ） */
+(function () {
+  var box = document.querySelector('.ical'); if (!box) return;
+  var OFF = []; /* 休みの日を 'YYYY-MM-DD' で足す */
+  var now = new Date(), today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  function key(y, m, d) { return y + '-' + ('0' + (m + 1)).slice(-2) + '-' + ('0' + d).slice(-2); }
+  function isOn(y, m, d) { var w = new Date(y, m, d).getDay(); return w === 5 && d <= 21 && OFF.indexOf(key(y, m, d)) < 0; }
+  function month(y, m, i) {
+    var d1 = new Date(y, m, 1).getDay(), n = new Date(y, m + 1, 0).getDate(), h = '';
+    for (var k = 0; k < d1; k++) h += '<span></span>';
+    for (var d = 1; d <= n; d++) {
+      var past = new Date(y, m, d) < today, c = isOn(y, m, d) ? 'on' : '';
+      if (past) c += ' past';
+      h += '<span class="' + c + '"><i>' + d + '</i></span>';
+    }
+    return '<div class="ical__mo' + (i ? ' is-next' : '') + '"><p class="ical__ttl"><button type="button" class="ical__nav ical__prev" aria-label="今月を見る"' + (i ? '' : ' disabled') + '>‹</button>' +
+      '<span>' + (m + 1) + '月<small>' + y + '</small></span><button type="button" class="ical__nav ical__nxt" aria-label="来月を見る"' + (i ? ' disabled' : '') + '>›</button></p>' +
+      '<div class="ical__grid"><b>日</b><b>月</b><b>火</b><b>水</b><b>木</b><b>金</b><b>土</b>' + h + '</div></div>';
+  }
+  var y = today.getFullYear(), m = today.getMonth(), y2 = m === 11 ? y + 1 : y, m2 = (m + 1) % 12;
+  box.querySelector('.ical__months').innerHTML = month(y, m, 0) + month(y2, m2, 1);
+  for (var t = 0; t < 70; t++) {
+    var x = new Date(y, m, today.getDate() + t);
+    if (isOn(x.getFullYear(), x.getMonth(), x.getDate())) {
+      var nx = box.querySelector('.ical__next'); nx.querySelector('b').textContent = (x.getMonth() + 1) + '月' + x.getDate() + '日（金）'; nx.hidden = false; break;
+    }
+  }
+  box.addEventListener('click', function (e) {
+    if (e.target.closest('.ical__nxt')) box.classList.add('show-next');
+    if (e.target.closest('.ical__prev')) box.classList.remove('show-next');
+  });
+})();
