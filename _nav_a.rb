@@ -1,9 +1,10 @@
 # encoding: utf-8
-# 案1：メニューに「料金」「アクセス」を足し、体験レッスンをいちばん下のボタンにする（2026-12-03）
+# 案1・案2：メニューに「料金」「アクセス」を足し、体験レッスンをいちばん下のボタンにする（2026-12-03）
 R = __dir__
-Dir.glob("#{R}/a/**/index.html").each do |f|
+%w[a b].each do |d|
+Dir.glob("#{R}/#{d}/**/index.html").each do |f|
   s = File.read(f, encoding: 'UTF-8')
-  depth = f.sub("#{R}/a/", '').count('/')
+  depth = f.sub("#{R}/#{d}/", '').count('/')
   p = depth.zero? ? '' : '../' * depth
   top = depth.zero? ? '#top' : p
   items = [[top,'ホーム'],["#{p}kids/",'子どもクラス'],["#{p}adult/",'大人クラス'],["#{p}#price",'料金'],
@@ -13,4 +14,5 @@ Dir.glob("#{R}/a/**/index.html").each do |f|
   n = s.sub!(%r{(<nav class="nav" id="nav" hidden>)\s*<ul>.*?</ul>}m) { $1 + ul }
   warn "nav not found: #{f}" unless n
   File.write(f, s)
+end
 end

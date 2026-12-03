@@ -482,3 +482,21 @@ body:has(.pg-trial) .spbar{display:none}
 /* v72 PC：かすれ文字に替えたので、見出しの左端を『・素材・ボタンと同じ80pxにそろえ直す */
 @media (min-width:768px){.hero.he.dk2 .he__catch--img{margin-left:-68px}}
 @media (min-width:768px) and (max-height:760px),(min-width:768px) and (max-width:1100px){.hero.he.dk2 .he__catch--img{margin-left:-57px}}
+/* v73 案2：ヒーローに画材の丸（6つを1列で並べる） */
+.mrow{display:flex;gap:16px;margin:24px 0 0;padding:0;list-style:none}
+.mrow li{display:flex;flex-direction:column;align-items:center;gap:6px;width:72px}
+.mrow img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 2px #DDF2E6,0 3px 8px rgba(0,0,0,.12)}
+.mrow b{font-family:"Zen Maru Gothic",sans-serif;font-size:14px;font-weight:700;color:#2A8459;white-space:nowrap}
+@media (max-width:767px){
+ .mrow{gap:8px;justify-content:space-between;margin-top:20px}
+ .mrow li{width:auto;flex:1;gap:4px}
+ .mrow img{width:100%;max-width:56px;height:auto;aspect-ratio:1;border-width:2px}
+ .mrow b{font-size:12px}
+}
+.splash .hero__copy>.mrow{opacity:0;translate:0 18px}
+/* v73 案2も制作実績11点：PCは7列×2段、タブレットは9点で3列 */
+@media (min-width:1024px){
+ .tworks .tworks__grid{grid-template-columns:repeat(7,1fr)!important}
+ .tworks .tworks__grid li:nth-child(2){grid-column:auto!important;grid-row:auto!important}
+}
+@media (min-width:768px) and (max-width:1023px){.tworks__grid li:nth-child(n+10){display:none}}

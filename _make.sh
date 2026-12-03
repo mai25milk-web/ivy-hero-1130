@@ -17,10 +17,16 @@ echo "built v$V"
 perl -i -pe 's/style\.css\?v=g14"/style.css?v=g14e"/; s/main\.js\?v=([^"]+)"/main.js?v=$1b"/ unless /main\.js\?v=[^"]+b"/' a/index.html a/*/index.html a/*/*/index.html 2>/dev/null || true
 perl -i -ne 'print unless /<img class="card__ph" src="assets\/img\/ph-straps\.webp"/' a/index.html
 perl -0 -i -pe 's{(<article class="class">\s*<div class="pl">.*?</div>)(.*?)(\s*</article>)}{$1<div class="class__ov">$2</div>$3}gs' a/index.html
-# 案1：制作実績から犬と猫の壁画を外す（すぐ上の「講師」カードと同じ写真のため）
-perl -i -pe 's{<li><img src="assets/img/works/w45\.webp"[^>]*></li>}{}' a/index.html
-# 案1：メニューに料金・アクセス、体験レッスンはボタン
-ruby _nav_a.rb
-# 案1：電話の問い合わせを外す（2026-12-03 オーナー指示「一旦なくしていい」）
-perl -0 -i -pe 's{\s*<div class="contact__dm">\s*<p class="contact__label">お電話でのお問い合わせ</p>.*?</div>\s*</div>}{}s' a/index.html
-perl -0 -i -pe 's{<section class="cta-b cta-b--tel">.*?</section>\s*}{}s; s{時間をおいてもう一度試すか、お電話（090-1705-1198）でご連絡ください。}{時間をおいてもう一度お試しください。}' a/trial/index.html
+# 案2：ヒーローに画材の丸（2026-12-03）
+ruby -Eutf-8 _hero_b.rb
+# 案1・案2：制作実績から犬と猫の壁画を外す（すぐ上の「講師」カードと同じ写真のため）
+perl -i -pe 's{<li><img src="assets/img/works/w45\.webp"[^>]*></li>}{}' a/index.html b/index.html
+# 案1・案2：メニューに料金・アクセス、体験レッスンはボタン
+ruby -Eutf-8 _nav_a.rb
+# 案1・案2：電話の問い合わせを外す（2026-12-03 オーナー指示「一旦なくしていい」）
+for d in a b; do
+perl -0 -i -pe 's{\s*<div class="contact__dm">\s*<p class="contact__label">お電話でのお問い合わせ</p>.*?</div>\s*</div>}{}s' $d/index.html
+perl -0 -i -pe 's{<section class="cta-b cta-b--tel">.*?</section>\s*}{}s; s{時間をおいてもう一度試すか、お電話（090-1705-1198）でご連絡ください。}{時間をおいてもう一度お試しください。}' $d/trial/index.html
+done
+# 案2：スマホ「2つのクラス」を写真に文字を重ねる形に
+perl -0 -i -pe 's{(<article class="class">\s*<div class="pl">.*?</div>)(.*?)(\s*</article>)}{$1<div class="class__ov">$2</div>$3}gs' b/index.html
