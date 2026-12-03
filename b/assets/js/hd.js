@@ -46,7 +46,7 @@
   for (var t = 0; t < 70; t++) {
     var x = new Date(y, m, today.getDate() + t);
     if (isOn(x.getFullYear(), x.getMonth(), x.getDate())) {
-      var nx = box.querySelector('.ical__next'); nx.querySelector('b').textContent = (x.getMonth() + 1) + '月' + x.getDate() + '日（金）'; nx.hidden = false; break;
+      var nx = box.querySelector('.ical__next'); nx.querySelector('b').textContent = (x.getMonth() + 1) + '月' + x.getDate() + '日'; nx.hidden = false; break;
     }
   }
   box.addEventListener('click', function (e) {
