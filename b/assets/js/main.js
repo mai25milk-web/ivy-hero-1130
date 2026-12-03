@@ -37,42 +37,29 @@
   }
   if (root.classList.contains('splash') && curtain) {
     var mark = curtain.querySelector('.curtain__logo'), bird = curtain.querySelector('.curtain__bird'), goal = document.querySelector('.hd .logo__mark');
-    /* 鳥：右の画面外から、ぴょんぴょん歩いてきて真ん中で止まる。着地のたびに足あとが残る */
-    var WALK = 3200, HOPS = 7, t0 = null, last = 0, X0 = innerWidth / 2 + 200, H = innerWidth > 767 ? 26 : 18;
-    var steps = document.createElement('div');
-    steps.className = 'curtain__steps';
-    curtain.appendChild(steps);
-    curtain.classList.add('is-walk');
-    bird.style.transform = 'translate(' + X0 + 'px,0)';
-    requestAnimationFrame(function () { curtain.classList.add('is-in'); });
-    function print(r, fx) {
-      var s = document.createElement('i');
-      s.style.left = (r.left + r.width * fx) + 'px';
-      s.style.top = (r.top + r.height * .955) + 'px';
-      steps.appendChild(s);
-      requestAnimationFrame(function () { s.classList.add('on'); });
+    /* 鳥：右の画面外から羽ばたいて、左上のロゴの位置へ飛んでいく（約1.5秒。12/3 短く） */
+    var FLY = 1500, t0 = null;
+    mark.style.transition = 'none'; curtain.classList.add('is-in');
+    var a = bird.getBoundingClientRect(), b = goal ? goal.getBoundingClientRect() : { left: 24, top: 16, width: 64, height: 54 };
+    var cx = a.left + a.width / 2, cy = a.top + a.height / 2;
+    var sx = innerWidth - cx + a.width, sy = innerHeight * .18;
+    var ex = b.left + b.width / 2 - cx, ey = b.top + b.height / 2 - cy, es = b.height / a.height;
+    var kx = sx * .15, ky = sy + (ey - sy) * .1;
+    function pos(t) {
+      var u = 1 - t;
+      return [u * u * sx + 2 * u * t * kx + t * t * ex, u * u * sy + 2 * u * t * ky + t * t * ey];
     }
-    (function walk(now) {
+    bird.style.transform = 'translate(' + sx + 'px,' + sy + 'px)';
+    (function fly(now) {
       if (t0 === null) t0 = now;
-      var t = Math.min((now - t0) / WALK, 1), p = 1 - Math.pow(1 - t, 1.6);
-      var n = Math.floor(t * HOPS), ph = t * HOPS - n, hop = Math.sin(Math.PI * ph);
-      if (n > last && n < HOPS) { last = n; var r = bird.getBoundingClientRect(); print(r, .22); print(r, .42); }
-      bird.style.transform = 'translate(' + (X0 * (1 - p)) + 'px,' + (-H * hop) + 'px) rotate(' + (-5 * hop) + 'deg)';
-      if (t < 1) requestAnimationFrame(walk); else { bird.style.transform = ''; curtain.classList.remove('is-walk'); }
+      var t = Math.min((now - t0) / FLY, 1), p = t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+      var q = pos(p), s = 1 + (es - 1) * Math.pow(p, 1.5), r = -12 * Math.sin(Math.PI * p);
+      bird.style.transform = 'translate(' + q[0] + 'px,' + q[1] + 'px) rotate(' + r + 'deg) scale(' + s + ')';
+      if (t < 1) requestAnimationFrame(fly);
     })(performance.now());
-    setTimeout(function () { curtain.classList.add('is-text'); }, WALK + 700);
-    setTimeout(function () {
-      steps.classList.add('is-gone');
-      if (!goal) return;
-      var a = bird.getBoundingClientRect(), b = goal.getBoundingClientRect();
-      var s = b.height / a.height;
-      var dx = b.left + b.width / 2 - (a.left + a.width / 2), dy = b.top + b.height / 2 - (a.top + a.height / 2);
-      mark.style.transformOrigin = '50% ' + (a.top + a.height / 2 - mark.getBoundingClientRect().top) + 'px';
-      mark.style.transform = 'translate(' + dx + 'px,' + dy + 'px) scale(' + s + ')';
-    }, WALK + 1100);
-    setTimeout(function () { curtain.classList.add('is-out'); endSplash(); }, WALK + 1900);
-    setTimeout(function () { mark.style.transition = 'opacity .5s ease'; mark.style.opacity = 0; }, WALK + 1900);
-    setTimeout(function () { curtain.classList.remove('is-out', 'is-in', 'is-text'); steps.remove(); }, WALK + 3500);
+    setTimeout(function () { curtain.classList.add('is-out'); endSplash(); }, FLY * .45);
+    setTimeout(function () { mark.style.transition = 'opacity .4s ease'; mark.style.opacity = 0; }, FLY);
+    setTimeout(function () { curtain.classList.remove('is-out', 'is-in', 'is-text'); bird.style.transform = ''; }, FLY + 1500);
   }
 
   /* ヒーローの写真：枠ごとに順番にクロスフェード */
