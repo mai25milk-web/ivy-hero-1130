@@ -500,3 +500,5 @@ body:has(.pg-trial) .spbar{display:none}
  .tworks .tworks__grid li:nth-child(2){grid-column:auto!important;grid-row:auto!important}
 }
 @media (min-width:768px) and (max-width:1023px){.tworks__grid li:nth-child(n+10){display:none}}
+/* v74 案2スマホ：上の写真の2枚目を子どもが作っている写真に */
+.frame img[src*="ph-kids-bottle"]{object-position:50% 0%}
