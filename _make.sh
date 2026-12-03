@@ -36,3 +36,5 @@ ruby -Eutf-8 _taiken.rb
 perl -0 -i -pe 's{(<article class="class">\s*<div class="pl">.*?</div>)(.*?)(\s*</article>)}{$1<div class="class__ov">$2</div>$3}gs' b/index.html
 # 案1・案2：特徴の見出しをトップのキャッチと重ならない言葉に（2026-12-03 A案）
 perl -i -pe 's{<h2><span>「描く」も「つくる」も</span><span>思いのままに</span></h2>}{<h2><span>描きたい日も、</span><span>つくりたい日も</span></h2>}' a/index.html b/index.html
+# 案1・案2：「ほかの作品を見る」（壁画のサイトへ飛ぶ）を外す。離脱になるため（2026-12-03）
+perl -i -pe 's{<a class="go" href="https://artewald\.com/photogallery/"[^>]*>ほかの作品を見る<svg><use href="#arrow"/></svg></a>}{}' a/index.html b/index.html
