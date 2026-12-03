@@ -558,3 +558,8 @@ body:has(.pg-trial) .spbar{display:none}
 @media (prefers-reduced-motion:reduce){.mrow__track{animation:none}}
 /* v85 カードの写真は出てくるときも拡大しない（うにゅっと動くため） */
 .class.rv .pl img,.class.rv.on .pl img{scale:1}
+/* v86 案2 PC：「＼壁画アーティストに習う／」が右にはみ出して見えるので、見出し・説明文と同じ幅にそろえる */
+@media (min-width:768px){
+ .hero:not(.sc) .hero__catch span:first-child{font-size:27px;letter-spacing:.06em}
+ .hero:not(.sc) .hero__copy{width:400px}
+}
