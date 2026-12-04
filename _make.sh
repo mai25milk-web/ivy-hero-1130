@@ -40,3 +40,5 @@ perl -i -pe 's{<h2><span>「描く」も「つくる」も</span><span>思いの
 perl -i -pe 's{<a class="go" href="https://artewald\.com/photogallery/"[^>]*>ほかの作品を見る<svg><use href="#arrow"/></svg></a>}{}' a/index.html b/index.html
 # 案1・案2：講師の「壁画の仕事を見る」（外部サイト）も外す（2026-12-03）
 perl -i -pe 's{<a class="btn btn--green" href="https://artewald\.com/artclass/"[^>]*>講師の壁画の仕事を見る<svg><use href="#arrow"/></svg></a>}{}' a/index.html b/index.html
+# 案1・案2：よくある質問を森岡さんの回答に（2026-12-05）
+ruby -Eutf-8 _faq.rb
