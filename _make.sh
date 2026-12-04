@@ -46,3 +46,5 @@ ruby -Eutf-8 _faq.rb
 perl -i -pe 's/13:30〜15:00/14:00〜15:30/g' a/index.html b/index.html
 # 案1・案2：体験料500円・見学無料・返信の目安（2026-12-05）
 ruby -Eutf-8 _taiken2.rb
+# 案1・案2：駐車場は一時停車のみ・入会特典（2026-12-05）
+ruby -Eutf-8 _fix1205.rb
