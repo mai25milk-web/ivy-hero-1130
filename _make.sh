@@ -42,3 +42,5 @@ perl -i -pe 's{<a class="go" href="https://artewald\.com/photogallery/"[^>]*>ほ
 perl -i -pe 's{<a class="btn btn--green" href="https://artewald\.com/artclass/"[^>]*>講師の壁画の仕事を見る<svg><use href="#arrow"/></svg></a>}{}' a/index.html b/index.html
 # 案1・案2：よくある質問を森岡さんの回答に（2026-12-05）
 ruby -Eutf-8 _faq.rb
+# 案1・案2：大人クラスの時間を14:00〜15:30に（2026-12-05 森岡さん）
+perl -i -pe 's/13:30〜15:00/14:00〜15:30/g' a/index.html b/index.html
