@@ -44,3 +44,5 @@ perl -i -pe 's{<a class="btn btn--green" href="https://artewald\.com/artclass/"[
 ruby -Eutf-8 _faq.rb
 # 案1・案2：大人クラスの時間を14:00〜15:30に（2026-12-05 森岡さん）
 perl -i -pe 's/13:30〜15:00/14:00〜15:30/g' a/index.html b/index.html
+# 案1・案2：体験料500円・見学無料・返信の目安（2026-12-05）
+ruby -Eutf-8 _taiken2.rb
