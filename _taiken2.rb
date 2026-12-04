@@ -10,3 +10,9 @@ fs.each do |f|
   t.gsub!('【要確認：返信の方法と目安】', '内容を確認しだい、教室からご連絡します。翌日くらいまでにはお返事しています。')
   if t != o then File.write(f, t); puts f end
 end
+# 申し込み帯に見学も（2026-12-05）
+%w[a/index.html b/index.html].each do |f|
+  t = File.read(f, encoding: 'utf-8')
+  n = t.sub('体験料：500円（要予約）<br>体験は手ぶら', '体験料：500円（要予約）<br>見学：いつでもできます（無料）<br>体験は手ぶら')
+  File.write(f, n) if n != t
+end
