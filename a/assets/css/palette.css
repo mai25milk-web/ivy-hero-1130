@@ -563,3 +563,5 @@ body:has(.pg-trial) .spbar{display:none}
  .hero:not(.sc) .hero__catch span:first-child{font-size:27px;letter-spacing:.06em}
  .hero:not(.sc) .hero__copy{width:400px}
 }
+/* v88 案1 PC：トップ写真のマスクの子が写らないように、拡大して下（手元と作品）に寄せる */
+@media (min-width:768px){.hero.he .he__ph{object-position:50% 100%;scale:1.35;transform-origin:60% 100%}}
