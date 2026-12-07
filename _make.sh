@@ -48,3 +48,5 @@ perl -i -pe 's/13:30〜15:00/14:00〜15:30/g' a/index.html b/index.html
 ruby -Eutf-8 _taiken2.rb
 # 案1・案2：駐車場は一時停車のみ・入会特典（2026-12-05）
 ruby -Eutf-8 _fix1205.rb
+# 案1・案2：コラム（記事3本・仮）とメニュー・フッターのリンク（2026-12-08）
+ruby -Eutf-8 _column.rb
