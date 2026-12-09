@@ -564,7 +564,7 @@ body:has(.pg-trial) .spbar{display:none}
  .hero:not(.sc) .hero__copy{width:400px}
 }
 /* v88 案1 PC：トップ写真のマスクの子が写らないように、拡大して下（手元と作品）に寄せる */
-@media (min-width:768px){.hero.he .he__ph{object-position:50% 100%;scale:1.35;transform-origin:60% 100%}}
+/* v91 AI写真に替えたので外した: @media (min-width:768px){.hero.he .he__ph{object-position:50% 100%;scale:1.35;transform-origin:60% 100%}} */
 /* 講師カード PC：名前を左、紹介文を右（2026-12-05 B案） */
 @media(min-width:1024px){.teacher__card>div{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:start;width:100%} .teacher__card h3{margin:0} .teacher__card p{max-width:none}}
 /* コラム（2026-12-08） */

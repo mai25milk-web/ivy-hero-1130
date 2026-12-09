@@ -15,14 +15,14 @@ DKH = '<div class="dk">' + DK.map{|h,a| "<div class=\"dk__g\"><p class=\"dk__h\"
 FLI = DK.flat_map{|h,a| a}
 FLW = '<div class="flw"><ul class="flw__track">' + [0,1,2,3].map{|k| FLI.map{|f,n,d| "<li#{k>0 ? ' aria-hidden="true"' : ''}><img src=\"assets/img/#{f}\" alt=\"\" loading=\"lazy\"><b>#{n}</b></li>"}.join}.join + '</ul></div>' +
   '<a class="btn btn--green hero__cta dk__cta he__cta2" href="trial/">体験申し込みはこちら<svg><use href="#arrow"/></svg></a>'
-A = '<section class="hero sc he dk2"><img class="he__ph" src="assets/img/ph-lesson-dslr.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="1536" height="1024" fetchpriority="high">' +
+A = '<section class="hero sc he dk2"><picture><source media="(max-width:767px)" srcset="assets/img/ph-top-ai-sp.webp" width="1024" height="1536"><img class="he__ph" src="assets/img/ph-top-ai.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="1536" height="1024" fetchpriority="high"></picture>' +
   '<div class="he__on"><h1 class="he__catch he__catch--img"><img class="he__splash" src="assets/img/splash.svg" alt="" aria-hidden="true"><img src="assets/img/catch-hand2.webp" alt="子どもも大人も思いのままに！" width="2000" height="667"></h1><p class="he__sub">『横浜市旭区にある 絵画・造形教室』</p>' + FLW + '</div>' +
   '<div class="dk-panel">' + DKH + '<a class="btn btn--green hero__cta dk__cta" href="trial/">体験申し込みはこちら<svg><use href="#arrow"/></svg></a></div>' + ARC + '</section>'
 B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
   '<h1 class="hero__catch"><span>子どもと大人のための</span><span>絵画・造形教室</span></h1>' + SUB.sub('<br class="only-pc">','') + CTA +
   '<div class="hero__ils"><img src="assets/img/ic-brushes.webp" alt="" width="84" height="110"><img src="assets/img/il-clay.webp" alt="" width="180" height="177"></div></div>' +
   '<div class="hero__strip" aria-label="教室の写真"><p class="stamp">初心者<br>歓迎</p>' +
-  frame('frame--a',[['ph-lesson','教室の机で、子どもたちがトートバッグに絵を描いている様子'],['ph-kids-bottle','']]).sub('<img src="assets/img/ph-kids-bottle.webp"','<img class="only-sp" src="assets/img/ph-kids-bottle.webp"') +
+  frame('frame--a',[['ph-top-ai','教室の机で、子どもたちがトートバッグに絵を描いている様子'],['ph-kids-bottle','']]).sub('<img src="assets/img/ph-kids-bottle.webp"','<img class="only-sp" src="assets/img/ph-kids-bottle.webp"') +
   frame('frame--b',[['works/w45','犬と猫の壁画'],['works/w64','']]) +
   frame('frame--c',[['ph-fig-0640','絵の具を散らして描いた作品'],['works/w58','']]) + '</div>' + SCROLL + ARC + '</section>'
 {'a'=>A,'b'=>B}.each do |d,html|
