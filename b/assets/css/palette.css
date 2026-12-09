@@ -603,3 +603,5 @@ body:has(.pg-trial) .spbar{display:none}
 .hero.he .flw img{border-width:2px}
 /* v98 案1 PC：文字のかたまりが上寄りだったので、ヘッダーの下〜下の波の上のあいだで上下中央に */
 @media (min-width:768px){.hero.he.dk2 .he__on{top:80px!important;bottom:96px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}
+/* v101 子どもページ「育てたい力」：スマホで見出しが1〜2文字ずつ折れて縦読みのようになるので、見出しを上・文を下に並べる */
+@media(max-width:767px){.powers--plain article{flex-direction:column;align-items:flex-start;gap:8px;padding:24px}.powers--plain h3{white-space:nowrap}}
