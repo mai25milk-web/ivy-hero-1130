@@ -601,3 +601,5 @@ body:has(.pg-trial) .spbar{display:none}
 .hero.he .flw img{box-shadow:0 2px 6px rgba(0,0,0,.16)}
 /* v97 案1：画材の丸の白いふちを細く（4px→2px） */
 .hero.he .flw img{border-width:2px}
+/* v98 案1 PC：文字のかたまりが上寄りだったので、ヘッダーの下〜下の波の上のあいだで上下中央に */
+@media (min-width:768px){.hero.he.dk2 .he__on{top:80px!important;bottom:96px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}
