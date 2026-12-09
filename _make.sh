@@ -50,3 +50,7 @@ ruby -Eutf-8 _taiken2.rb
 ruby -Eutf-8 _fix1205.rb
 # 案1・案2：コラム（記事3本・仮）とメニュー・フッターのリンク（2026-12-08）
 # ruby -Eutf-8 _column.rb  # コラムは一旦外す(1208)
+# 案1・案2：子どもクラスのカード写真をAI写真に（2026-12-10）
+perl -i -pe 's{<div class="pl"><img src="assets/img/ph-lesson\.webp"}{<div class="pl"><img src="assets/img/ph-class-kids-ai.webp"}' a/index.html b/index.html
+# 案1・案2：料金の注意書きを、スマホで変なところで切れないように（2026-12-10）
+perl -CSD -Mutf8 -i -pe 's{金曜・月3回・各90分（曜日・時間は今後増やす予定です）。入会特典として、スケッチブックとクロッキー帳をお渡しします。特殊な画材を使う場合は、別途材料費をいただくことがあります。}{<span class="nw">金曜・月3回・各90分</span><span class="nw">（曜日・時間は今後増やす予定です）。</span><br>入会特典として、<span class="nw">スケッチブックとクロッキー帳を</span><span class="nw">お渡しします。</span><br>特殊な画材を使う場合は、<span class="nw">別途材料費をいただくことがあります。</span>}' a/index.html b/index.html
