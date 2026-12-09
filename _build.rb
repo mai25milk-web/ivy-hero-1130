@@ -15,7 +15,7 @@ DKH = '<div class="dk">' + DK.map{|h,a| "<div class=\"dk__g\"><p class=\"dk__h\"
 FLI = DK.flat_map{|h,a| a}
 FLW = '<div class="flw"><ul class="flw__track">' + [0,1,2,3].map{|k| FLI.map{|f,n,d| "<li#{k>0 ? ' aria-hidden="true"' : ''}><img src=\"assets/img/#{f}\" alt=\"\" loading=\"lazy\"><b>#{n}</b></li>"}.join}.join + '</ul></div>' +
   '<a class="btn btn--green hero__cta dk__cta he__cta2" href="trial/">体験申し込みはこちら<svg><use href="#arrow"/></svg></a>'
-A = '<section class="hero sc he dk2"><picture><source media="(max-width:767px)" srcset="assets/img/ph-top-ai-sp.webp" width="1024" height="1536"><img class="he__ph" src="assets/img/ph-top-ai.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="1536" height="1024" fetchpriority="high"></picture>' +
+A = '<section class="hero sc he dk2"><img class="he__ph" src="assets/img/ph-top-ai.webp" alt="教室の机で、子どもたちがトートバッグに絵を描いている様子" width="1536" height="1024" fetchpriority="high">' +
   '<div class="he__on"><h1 class="he__catch he__catch--img"><img class="he__splash" src="assets/img/splash.svg" alt="" aria-hidden="true"><img src="assets/img/catch-hand2.webp" alt="子どもも大人も思いのままに！" width="2000" height="667"></h1><p class="he__sub">『横浜市旭区にある 絵画・造形教室』</p>' + FLW + '</div>' +
   '<div class="dk-panel">' + DKH + '<a class="btn btn--green hero__cta dk__cta" href="trial/">体験申し込みはこちら<svg><use href="#arrow"/></svg></a></div>' + ARC + '</section>'
 B = '<section class="hero"><div class="hero__copy"><img class="hero__palette" src="assets/img/ic-palette.webp" alt="" width="130" height="90">' +
