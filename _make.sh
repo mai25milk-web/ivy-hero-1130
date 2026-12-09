@@ -50,5 +50,3 @@ ruby -Eutf-8 _taiken2.rb
 ruby -Eutf-8 _fix1205.rb
 # 案1・案2：コラム（記事3本・仮）とメニュー・フッターのリンク（2026-12-08）
 # ruby -Eutf-8 _column.rb  # コラムは一旦外す(1208)
-# 案2のみ：ヒーローの見出しを手書き文字の画像に（2026-12-09 オーナー支給）
-perl -CSD -Mutf8 -0 -i -pe 's{<h1 class="hero__catch"><span><i class="sl" aria-hidden="true">＼</i><b>壁画アーティスト</b>に習う<i class="sl" aria-hidden="true">／</i></span><span>絵画・造形教室</span></h1>}{<h1 class="hero__catch hero__catch--hand"><img src="assets/img/catch-hand-b.webp" alt="壁画アーティストに習う 絵画・造形教室" width="1200" height="414"></h1>}' b/index.html
