@@ -54,3 +54,6 @@ ruby -Eutf-8 _fix1205.rb
 perl -i -pe 's{<div class="pl"><img src="assets/img/ph-lesson\.webp"}{<div class="pl"><img src="assets/img/ph-top-ai.webp"}' a/index.html b/index.html
 # 案1・案2：料金の注意書きを、スマホで変なところで切れないように（2026-12-10）
 perl -CSD -Mutf8 -i -pe 's{金曜・月3回・各90分（曜日・時間は今後増やす予定です）。入会特典として、スケッチブックとクロッキー帳をお渡しします。特殊な画材を使う場合は、別途材料費をいただくことがあります。}{<span class="nw">金曜・月3回・各90分</span><span class="nw">（曜日・時間は今後増やす予定です）。</span><br>入会特典として、<span class="nw">スケッチブックとクロッキー帳を</span><span class="nw">お渡しします。</span><br>特殊な画材を使う場合は、<span class="nw">別途材料費をいただくことがあります。</span>}' a/index.html b/index.html
+# 案1トップだけ：案I（noteの決まりで整えた緑パステル版。2026-12-20 オーナーOK）。下のページと案2には入れない
+cp _top_i.css a/assets/css/top-i.css
+perl -pi -e "s#(<link rel=\"stylesheet\" href=\"assets/css/hero.css\?v=\d+\">)#\$1<link rel=\"stylesheet\" href=\"assets/css/top-i.css?v=$V\">#" a/index.html
