@@ -63,3 +63,7 @@ perl -pi -e 's{(<a class="insta__btn"[^>]*>)<svg><use href="#insta"/></svg>}{$1<
 perl -0 -i -pe 's{\s*<p class="price__note[^"]*"[^>]*>.*?</p>}{}s' a/index.html
 # 案1トップ：ヒーローを「案B＋入口ボタン（白）」に。ロンTの写真・大人カードに作品（2026-12-21）
 ruby -Eutf-8 _hero_a.rb
+# 案1の子ども・大人ページ：料金をトップと同じ見せ方、作品の説明なし、説明文をスマホだけ短く（2026-12-21）
+ruby -Eutf-8 _sub_a.rb
+# 案1だけ全ページ：体験ボタンの書体を普通の書体に、子ども・大人の料金欄のCSS
+cat _a_add.css >> a/assets/css/palette.css
