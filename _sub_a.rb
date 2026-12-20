@@ -22,6 +22,6 @@ pages.each do |pg,v|
       h=$1; ps=$2.gsub('<p>','<p class="pc-only">'); "#{h}#{ps}\n      #{v[:short]}"
     } or abort "about nf #{pg}"
   end
-  s.gsub!(%r{(<ul class="works">.*?</ul>)}m){ $1.gsub(%r{<span>[^<]*</span>},'') } if pg=='kids'
+  s.gsub!(%r{(<ul class="works[^"]*">.*?</ul>)}m){ $1.gsub(%r{<span>[^<]*</span>},'') }
   File.write(f,s); puts "#{pg} ok"
 end
