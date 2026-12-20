@@ -67,3 +67,5 @@ ruby -Eutf-8 _hero_a.rb
 ruby -Eutf-8 _sub_a.rb
 # 案1だけ全ページ：体験ボタンの書体を普通の書体に、子ども・大人の料金欄のCSS
 cat _a_add.css >> a/assets/css/palette.css
+# 案1 全ページ：PCはヘッダーにメニューを並べる（2026-12-21）
+ruby -Eutf-8 _gnav_a.rb

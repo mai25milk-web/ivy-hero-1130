@@ -667,3 +667,14 @@ body:has(.pg-trial) .spbar{display:none}
 .faq summary i,.faq details>p i{font-family:"Noto Sans JP",sans-serif!important;background:none!important;border-radius:0!important;width:auto!important;height:auto!important;color:var(--btn)!important;font-style:normal;font-weight:700}
 @media(max-width:767px){.faq summary{padding:20px 48px 20px 8px!important;gap:16px}.faq details>p{padding:0 8px 20px!important;gap:16px}}
 .faq summary,.faq details>p{text-wrap:wrap!important;align-items:flex-start!important}.faq summary i,.faq details>p i{line-height:inherit}
+/* PCのグローバルメニュー（1200px以上はハンバーガーを出さない） */
+.gnav{display:none}
+@media(min-width:1200px){
+.hd__r{display:flex;align-items:center;gap:32px;pointer-events:auto}
+.gnav{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.gnav a{font-family:"Noto Sans JP",sans-serif;font-size:15px;font-weight:700;color:#22352B;letter-spacing:.04em;white-space:nowrap}
+.gnav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hd__menu{display:none!important}
+}
+/* ヘッダーの体験ボタン：緑の四角（全ページそろえる） */
+.hd__cta{background:var(--btn)!important;color:#fff!important;border-radius:4px!important;box-shadow:none!important;border:0!important}
