@@ -647,3 +647,8 @@ body:has(.pg-trial) .spbar{display:none}
 .pc-only{display:none}.sp-only{display:block}
 }
 .cream:has(.sp-price),.sp-price{background:#fff!important}
+/* スマホ下の固定「体験申し込み」：丸い白ボタン＋影をやめ、ヒーローと同じ緑の四角いボタンに */
+.spbar{color:#fff!important;padding:0 16px!important}
+.spbar::before{inset:12px 16px!important;background:var(--btn)!important;border-radius:4px!important;box-shadow:none!important;transform:none!important}
+.spbar:active::before{transform:none!important;box-shadow:none!important}
+.spbar svg{display:none!important}
