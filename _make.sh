@@ -59,3 +59,5 @@ cp _top_i.css a/assets/css/top-i.css
 perl -pi -e "s#(<link rel=\"stylesheet\" href=\"assets/css/hero.css\?v=\d+\">)#\$1<link rel=\"stylesheet\" href=\"assets/css/top-i.css?v=$V\">#" a/index.html
 # 案1：「フォローする」のインスタのマークを本物の色（グラデーション）に（2026-12-20）
 perl -pi -e 's{(<a class="insta__btn"[^>]*>)<svg><use href="#insta"/></svg>}{$1<svg class="ig-color" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="igg" cx="6.5" cy="25" r="27" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFDD55"/><stop offset=".1" stop-color="#FFDD55"/><stop offset=".5" stop-color="#FF543E"/><stop offset="1" stop-color="#C837AB"/></radialGradient></defs><rect x="1.5" y="1.5" width="21" height="21" rx="6" fill="none" stroke="url(#igg)" stroke-width="2.2"/><circle cx="12" cy="12" r="5" fill="none" stroke="url(#igg)" stroke-width="2.2"/><circle cx="18" cy="6" r="1.5" fill="url(#igg)"/></svg>}' a/index.html
+# 案1トップ：料金の下の注意書き（金曜・月3回…／入会特典…／特殊な画材…）を削除（2026-12-20 オーナー指示）
+perl -0 -i -pe 's{\s*<p class="price__note[^"]*"[^>]*>.*?</p>}{}s' a/index.html
