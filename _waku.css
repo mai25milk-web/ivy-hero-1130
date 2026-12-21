@@ -12,3 +12,5 @@
 .hero.he .he__ph{top:88px!important;left:24px!important;right:auto!important;bottom:auto!important;width:calc(100% - 48px)!important;height:calc(100% - 112px)!important;object-fit:cover!important}
 .hero.he{overflow:hidden}
 }
+/* v138 新しいトップ写真：文字が左の男の子にかからないよう、写真を枠の右に寄せ左は地色 */
+@media(min-width:1200px){html body .hero.he .he__ph{box-sizing:border-box!important;padding-left:36%!important;background:#3B3029!important;object-position:57% 40%!important}}

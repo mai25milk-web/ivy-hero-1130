@@ -84,4 +84,8 @@ perl -i -pe 's{assets/img/(ph-lesson-dslr|ph-lesson|ph-fig-0231)\.webp}{assets/i
 # 案1 体験申し込み：フォーム下の「【要確認：送信先…】…届きません。」を全文外す（2026-12-21 オーナー指示）
 perl -i -ne 'print unless /<p class="fm__note">【要確認：送信先/' a/trial/index.html
 # 森型（mori/）と白で囲う型（waku/）：a/ のコピーにPCだけの変更（2026-12-21）
+# トップの写真を新しい写真に（2026-12-21 オーナー「トップの写真これにいれかえて」）。ヒーローだけ
+perl -i -pe 's{class="he__ph" src="assets/img/ph-top-ai\.webp"([^>]*)width="1536" height="1024"}{class="he__ph" src="assets/img/ph-top-new.webp"$1width="1448" height="1086"}' a/index.html
 ruby -Eutf-8 _mori_waku.rb
+# 案1だけのCSS（森型・白で囲う型には入れない）
+cat _a_only.css >> a/assets/css/top-i.css

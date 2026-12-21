@@ -1,0 +1,2 @@
+/* v138 案1だけ：新しいトップ写真。PCは写真を右に寄せ、左は文字用の地色（2026-12-21） */
+@media(min-width:1024px){.hero.he{background:#3B3029!important}.hero.he .he__ph{left:38%!important;width:62%!important;object-position:57% 40%!important;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 9%)!important;mask-image:linear-gradient(to right,transparent 0,#000 9%)!important}}

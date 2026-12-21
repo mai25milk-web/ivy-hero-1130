@@ -95,3 +95,5 @@ html body .teacher__card h3 small{font-size:18px!important;margin-top:8px}
 /* v137 制作実績を大きく（PCは横幅を広げる） */
 @media(min-width:1024px){html body .tworks{max-width:min(1360px,calc(100vw - 64px))!important}html body .tworks .tworks__grid{gap:20px!important}}
 @media(min-width:1600px){html body .tworks{max-width:1520px!important}}
+/* v138 新しいトップ写真：1024〜1279px は写真を右に寄せ、左は文字用の地色（案1・森型・白で囲う型 共通。1200以上の森型・白は各CSSで上書き） */
+@media(min-width:1024px) and (max-width:1279px){html body .hero.he{background:#3B3029!important}html body .hero.he .he__ph{left:40%!important;width:60%!important;object-position:72% 40%!important;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 9%)!important;mask-image:linear-gradient(to right,transparent 0,#000 9%)!important}}
