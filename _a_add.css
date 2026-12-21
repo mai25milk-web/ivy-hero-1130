@@ -86,3 +86,6 @@ body:has(.hero.he) .hd{background:#fff}
 
 /* v134 トップの申し込み欄の背景を、子ども・大人ページと同じうすい黄色に */
 html body section.contact{background:#FFF8E1!important}
+
+/* v135 講師紹介の背景を、森岡さんがくじらの壁画を描いている写真に（2026-12-21） */
+.teacher__bg{background:linear-gradient(rgba(10,30,50,.45),rgba(10,30,50,.45)),url(../img/mural-whale.jpg) center 40%/cover!important}
