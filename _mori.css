@@ -180,3 +180,6 @@ html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!im
 /* v147 PC：縦帯を右下へ。画面の下（100vh）にそろえるので、画面が低くても切れない */
 @media(min-width:1200px){html body .hero.he.dk2 .k8-tate{left:auto!important;right:40px!important;bottom:auto!important;top:calc(min(100%, 100vh) - 28px)!important;transform:translateY(-100%)!important;align-items:flex-start!important}html body .hero.he.dk2 .k8-tate span{font-size:30px!important;padding:12px 7px!important;margin-top:0!important}}
 @media(min-width:1600px){html body .hero.he.dk2 .k8-tate{right:56px!important;top:calc(min(100%, 100vh) - 40px)!important}html body .hero.he.dk2 .k8-tate span{font-size:36px!important;padding:14px 9px!important}}
+/* v148 PC：縦帯をもう少し大きく（人にかかってもよい：オーナー） */
+@media(min-width:1200px){html body .hero.he.dk2 .k8-tate{gap:12px!important}html body .hero.he.dk2 .k8-tate span{font-size:38px!important;padding:16px 9px!important}}
+@media(min-width:1600px){html body .hero.he.dk2 .k8-tate span{font-size:46px!important;padding:18px 11px!important}}
