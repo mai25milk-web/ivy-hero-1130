@@ -177,3 +177,6 @@ html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!im
 @media(min-width:1200px){html body .hero.he.dk2 .k8-tate{left:calc(32vw + 100px)!important;right:auto!important;top:136px!important;gap:10px!important;align-items:flex-start!important}html body .hero.he.dk2 .k8-tate span{font-size:30px!important;padding:12px 7px!important;margin-top:0!important}}
 @media(min-width:1600px){html body .hero.he.dk2 .k8-tate{top:150px!important}html body .hero.he.dk2 .k8-tate span{font-size:36px!important;padding:14px 9px!important}}
 @media(min-width:1200px) and (max-width:1599px){html body .hero.he.dk2 .k8-tate{left:calc(32vw + 84px)!important;top:124px!important}html body .hero.he.dk2 .k8-tate span{font-size:28px!important}}
+/* v147 PC：縦帯を右下へ。画面の下（100vh）にそろえるので、画面が低くても切れない */
+@media(min-width:1200px){html body .hero.he.dk2 .k8-tate{left:auto!important;right:40px!important;bottom:auto!important;top:calc(min(100%, 100vh) - 28px)!important;transform:translateY(-100%)!important;align-items:flex-start!important}html body .hero.he.dk2 .k8-tate span{font-size:30px!important;padding:12px 7px!important;margin-top:0!important}}
+@media(min-width:1600px){html body .hero.he.dk2 .k8-tate{right:56px!important;top:calc(min(100%, 100vh) - 40px)!important}html body .hero.he.dk2 .k8-tate span{font-size:36px!important;padding:14px 9px!important}}
