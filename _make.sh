@@ -69,6 +69,8 @@ ruby -Eutf-8 _sub_a.rb
 cat _a_add.css >> a/assets/css/palette.css
 # 案1 全ページ：PCはヘッダーにメニューを並べる（2026-12-21）
 ruby -Eutf-8 _gnav_a.rb
+# 案1トップ：ヒーローの「横浜市旭区｜金曜・月3回｜体験500円」を外す（PC・スマホとも 2026-12-21 オーナー指示）
+perl -0 -i -pe 's{<ul class="he__facts">.*?</ul>}{}s' a/index.html
 # 案1トップ：2つのクラスのカードを両方作品に（2026-12-21）
 ruby -Eutf-8 _class_works.rb
 # 案1：よくある質問の整理（トップは全体4問、クラスのページはそのクラスの質問）2026-12-21

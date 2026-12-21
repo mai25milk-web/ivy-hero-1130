@@ -69,3 +69,5 @@
 .hd__cta{background:var(--btn)!important;color:#fff!important;border-radius:4px!important;box-shadow:none!important;border:0!important}
 .faq__more{text-align:center;margin:32px 0 0;font-size:15px;line-height:1.8}
 .faq__more a{color:var(--btn);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+/* ヒーローの小さい文字を外したぶん、教室名とボタンの間をあける（2026-12-21） */
+.hero.he .he__sub+.he__go{margin-top:24px}
