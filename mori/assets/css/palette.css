@@ -689,3 +689,8 @@ body:has(.pg-trial) .spbar{display:none}
 .hero.he .he__sub{font-size:32px!important}
 .hero.he .he__sub small{font-size:19px!important;margin-bottom:10px!important}
 }
+/* スマホのトップ：写真の上の白いぼかしをやめ、ヘッダーを白い帯に（2026-12-21 オーナー「ぼやけすぎ」） */
+@media(max-width:767px){
+.hero.he::before{display:none!important}
+body:has(.hero.he) .hd{background:#fff}
+}
