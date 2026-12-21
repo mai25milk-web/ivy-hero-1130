@@ -159,3 +159,5 @@
 html body .hero.he .he__ph{top:112px!important;height:288px!important}
 html body .hero.he .he__on{padding-top:222px!important}html body .hero.he .he__go{margin-top:12px!important}html body .hero.he .dk-panel{margin-top:0!important}html body .hero.he .dk__cta{margin-top:12px!important}
 html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!important;padding:8px 5px!important}}
+/* v141 スマホ：縦帯の文字を大きく */
+@media(max-width:767px){html body .sp-tate{top:214px!important;right:10px!important;gap:6px!important}html body .sp-tate span{font-size:23px!important;padding:9px 6px!important}html body .sp-tate span:nth-child(2){margin-top:12px!important}}
