@@ -295,3 +295,15 @@ main>div:nth-of-type(2){padding-top:120px}
 /* v130 白い丸と写真の間にすき間（緑の細い筋を出さない） */
 @media(min-width:1200px){.hero.sc.he.dk2::before{width:calc(36vw + 20px)!important}}
 @media(min-width:1200px) and (max-width:1599px){.hero.sc.he.dk2::before{width:calc(34vw + 20px)!important}}
+/* v131 広い画面（1600px〜）は左の文字・ロゴ・ボタン・縦帯・作品カードを大きく */
+@media(min-width:1600px){
+.hd:not(.is-sc) .logo__mark{height:220px!important;width:auto!important}
+.hero.he.dk2 .he__on{width:460px!important;left:64px!important}
+.hero.he.dk2 .he__sub{font-size:46px!important}
+.hero.he.dk2 .he__sub small{font-size:22px!important}
+.hero.he.dk2 .he__go a{font-size:23px!important;min-height:68px!important;width:300px!important;padding-top:18px!important;padding-bottom:18px!important}
+.k8-tate span{font-size:44px!important}
+}
+@media(min-width:1600px){.k8-cards{transform:scale(1.25);transform-origin:left bottom}}
+@media(min-width:1600px){.k8-cards{transform:translateX(48px) scale(1.2)}}
+@media(min-width:1600px){.k8-cards{transform:translateX(90px) scale(1.2)}}
