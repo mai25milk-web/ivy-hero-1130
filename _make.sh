@@ -86,6 +86,10 @@ perl -i -ne 'print unless /<p class="fm__note">【要確認：送信先/' a/tria
 # 森型（mori/）と白で囲う型（waku/）：a/ のコピーにPCだけの変更（2026-12-21）
 # トップの写真を新しい写真に（2026-12-21 オーナー「トップの写真これにいれかえて」）。ヒーローだけ
 perl -i -pe 's{class="he__ph" src="assets/img/ph-top-ai\.webp"([^>]*)width="1536" height="1024"}{class="he__ph" src="assets/img/ph-top-new.webp"$1width="1448" height="1086"}' a/index.html
+# 「みんなで描くの、楽しい！」→「友だちと一緒に！」、写真をトップと同じ子の写真に（2026-12-22 オーナー）
+perl -i -pe 's{<span class="bubble">みんなで描くの、楽しい！</span><img src="assets/img/ph-top-ai\.webp"}{<span class="bubble">友だちと一緒に！</span><img src="assets/img/ph-top-new.webp"}' a/index.html
 ruby -Eutf-8 _mori_waku.rb
 # 案1だけのCSS（森型・白で囲う型には入れない）
 cat _a_only.css >> a/assets/css/top-i.css
+# 日本語の改行を文節で（<wbr>）。森型・白で囲う型ができたあとに3つともかける（2026-12-22）
+ruby -Eutf-8 _wbr.rb a mori waku

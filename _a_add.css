@@ -105,3 +105,6 @@ html body .hello__figs figure.rv,html body .hello__figs figure.rv.on{clip-path:n
 @media(min-width:1024px){html body .hello__figs img{width:220px!important}}
 @media(max-width:767px){html body .hello__figs{justify-content:space-evenly!important;gap:8px}html body .hello__figs figure{width:46%}html body .hello__figs img{width:100%!important;max-width:160px;border-width:4px!important}html body .hello__figs .bubble{white-space:normal!important;text-align:center;font-size:13px!important;line-height:1.4;padding:6px 12px!important;border-radius:16px!important}}
 @media(max-width:767px){html body .hello__figs .bubble{white-space:nowrap!important;font-size:12px!important;padding:6px 10px!important;border-radius:999px!important;letter-spacing:0!important}}
+/* v150 日本語の改行を文節で：<wbr>と句読点のところでだけ改行（入りきらない時だけどこでも切る）。最後の行が1〜2文字だけにならないよう text-wrap:pretty */
+html body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
+html body p,html body li,html body dd,html body h1,html body h2,html body h3,html body h4,html body summary{text-wrap:pretty}
