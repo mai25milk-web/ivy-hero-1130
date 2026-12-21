@@ -350,10 +350,3 @@ html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!im
 /* v148 PC：縦帯をもう少し大きく（人にかかってもよい：オーナー） */
 @media(min-width:1200px){html body .hero.he.dk2 .k8-tate{gap:12px!important}html body .hero.he.dk2 .k8-tate span{font-size:38px!important;padding:16px 9px!important}}
 @media(min-width:1600px){html body .hero.he.dk2 .k8-tate span{font-size:46px!important;padding:18px 11px!important}}
-/* v149 「壁画アーティストに習う」を目立たせる：緑の丸いラベルに白文字・大きく */
-html body .hero.he .he__sub small{display:inline-block!important;background:#2A8459!important;color:#fff!important;border-radius:999px!important;padding:6px 20px 7px!important;letter-spacing:.1em!important;line-height:1.4!important}
-@media(min-width:1200px){html body .hero.he .he__sub small{font-size:22px!important;margin:0 0 16px!important}}
-@media(min-width:1600px){html body .hero.he .he__sub small{font-size:28px!important;padding:8px 26px 9px!important}}
-@media(max-width:767px){html body .hero.he .he__sub small{font-size:16px!important;padding:5px 16px 6px!important;margin:0 0 10px!important}}
-html body .hero.he .he__sub small{display:block!important;width:fit-content!important}
-@media(min-width:1200px){html body .hero.he .he__sub small{margin:0 auto 16px!important}}
