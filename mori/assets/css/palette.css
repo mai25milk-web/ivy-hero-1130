@@ -678,3 +678,5 @@ body:has(.pg-trial) .spbar{display:none}
 }
 /* ヘッダーの体験ボタン：緑の四角（全ページそろえる） */
 .hd__cta{background:var(--btn)!important;color:#fff!important;border-radius:4px!important;box-shadow:none!important;border:0!important}
+.faq__more{text-align:center;margin:32px 0 0;font-size:15px;line-height:1.8}
+.faq__more a{color:var(--btn);font-weight:700;text-decoration:underline;text-underline-offset:4px}
