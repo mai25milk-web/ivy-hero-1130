@@ -694,3 +694,6 @@ body:has(.pg-trial) .spbar{display:none}
 .hero.he::before{display:none!important}
 body:has(.hero.he) .hd{background:#fff}
 }
+
+/* v134 トップの申し込み欄の背景を、子ども・大人ページと同じうすい黄色に */
+html body section.contact{background:#FFF8E1!important}
