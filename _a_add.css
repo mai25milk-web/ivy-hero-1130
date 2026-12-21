@@ -110,3 +110,7 @@ html body{word-break:keep-all;overflow-wrap:anywhere;line-break:strict}
 html body p,html body li,html body dd,html body h1,html body h2,html body h3,html body h4,html body summary{text-wrap:pretty}
 /* v151 メニューの「体験レッスン」ボタンを、いまの体験ボタン（緑の四角・白文字）と同じ形に（2026-12-22 オーナー） */
 html body li.nav__cta a{background:#2A8459!important;color:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important;min-width:260px!important;height:56px!important;font-size:18px!important;letter-spacing:.12em!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;transform:none!important}
+/* v152 クラスボタンの右の「黒丸の矢印」をやめ、短い横線だけに（参考note：ボタンにアイコンは付けない。見本は文字の右に短い横線） */
+html body .he__go a{position:relative!important}
+html body .he__go a svg{display:none!important}
+html body .he__go a::after{content:""!important;position:absolute!important;right:16px!important;top:50%!important;width:20px!important;height:1.5px!important;background:currentColor!important;transform:none!important;border:0!important;border-radius:0!important;margin:0!important}
