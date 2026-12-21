@@ -161,3 +161,5 @@ html body .hero.he .he__on{padding-top:222px!important}html body .hero.he .he__g
 html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!important;padding:8px 5px!important}}
 /* v141 スマホ：縦帯の文字を大きく */
 @media(max-width:767px){html body .sp-tate{top:214px!important;right:10px!important;gap:6px!important}html body .sp-tate span{font-size:23px!important;padding:9px 6px!important}html body .sp-tate span:nth-child(2){margin-top:12px!important}}
+/* v142 スマホ：ロゴ下の「絵画・造形教室アイビー」を消す（ロゴの絵だけ。空いた分ロゴを少し大きく） */
+@media(max-width:767px){html body .hd:not(.is-sc) .logo__txt{display:none!important}html body .hd:not(.is-sc) .logo__mark{height:96px!important}}
