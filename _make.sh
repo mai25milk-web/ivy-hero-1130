@@ -77,5 +77,9 @@ ruby -Eutf-8 _class_works.rb
 ruby -Eutf-8 _faq_a.rb
 # 案1・案2：「みんなで描くの、楽しい！」の本物の子どもの写真（IMG_0231）は使わない → トップと同じAI写真に（2026-12-21 オーナー「この写真使っちゃダメ」）
 perl -i -pe 's{assets/img/ph-fig-0231\.webp}{assets/img/ph-top-ai.webp}' a/index.html b/index.html
+# 案1・案2 子どもページ：上の大きい写真（本物の子どもの写真 ph-lesson）を外し、トップと同じAI写真に（2026-12-21 オーナー「1は消して」）
+perl -i -pe 's{\.\./assets/img/ph-lesson\.webp}{../assets/img/ph-top-ai.webp}' a/kids/index.html b/kids/index.html
+# 案1の流れ確認用ページ（flow1/2）にも残っていた本物の子どもの写真をAI写真に（2026-12-21）
+perl -i -pe 's{assets/img/(ph-lesson-dslr|ph-lesson|ph-fig-0231)\.webp}{assets/img/ph-top-ai.webp}g' a/flow1.html a/flow2.html
 # 森型（mori/）と白で囲う型（waku/）：a/ のコピーにPCだけの変更（2026-12-21）
 ruby -Eutf-8 _mori_waku.rb
