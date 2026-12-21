@@ -7,3 +7,8 @@
 .hero.he .he__on::before{display:none!important}
 .hero.he .he__on{left:104px!important;top:112px!important}
 }
+/* 写真は枠の大きさに合わせて切り抜く（横長の画面で下にはみ出していた 2026-12-21） */
+@media(min-width:1200px){
+.hero.he .he__ph{top:88px!important;left:24px!important;right:auto!important;bottom:auto!important;width:calc(100% - 48px)!important;height:calc(100% - 112px)!important;object-fit:cover!important}
+.hero.he{overflow:hidden}
+}
