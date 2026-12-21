@@ -173,3 +173,7 @@ html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!im
 @media(min-width:1200px){html body .hero.he.dk2 .k8-tate{right:auto!important;left:55%!important}}
 @media(min-width:1200px){html body .hero.he.dk2 .k8-tate{left:56%!important;top:92px!important}}
 @media(min-width:1600px){html body .hero.he.dk2 .k8-tate{top:100px!important}}
+/* v146 PC：縦帯を写真の空いている所（左上の窓のブラインドの上）へ。参考サイト（本菱など）と同じく、写真の何もない所に上ぞろえで重ねる */
+@media(min-width:1200px){html body .hero.he.dk2 .k8-tate{left:calc(32vw + 100px)!important;right:auto!important;top:136px!important;gap:10px!important;align-items:flex-start!important}html body .hero.he.dk2 .k8-tate span{font-size:30px!important;padding:12px 7px!important;margin-top:0!important}}
+@media(min-width:1600px){html body .hero.he.dk2 .k8-tate{top:150px!important}html body .hero.he.dk2 .k8-tate span{font-size:36px!important;padding:14px 9px!important}}
+@media(min-width:1200px) and (max-width:1599px){html body .hero.he.dk2 .k8-tate{left:calc(32vw + 84px)!important;top:124px!important}html body .hero.he.dk2 .k8-tate span{font-size:28px!important}}
