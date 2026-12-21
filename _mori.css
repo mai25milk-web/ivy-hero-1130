@@ -152,3 +152,5 @@
 @media(min-width:1200px){html body .hero.he.dk2 .k8-tate{top:auto!important;bottom:20px!important;right:56px!important}html body .hero.he.dk2 .k8-tate span{margin-top:0!important;font-size:30px!important;padding:14px 8px!important}}
 @media(min-width:1600px){html body .hero.he.dk2 .k8-tate span{font-size:36px!important}}
 @media(max-width:767px){html body .sp-tate{right:auto!important;left:14px!important;top:20px!important;z-index:200!important}html body .sp-tate span{font-size:20px!important;padding:10px 6px!important}html body .sp-tate span:nth-child(2){margin-top:20px!important}}
+/* v139 スマホ：文字の位置を画面の高さに左右されないよう固定（iPhoneで写真の下に文字が重なっていた）。縦帯は写真の中の右下（机の上）へ */
+@media(max-width:767px){html body .hero.he .he__on{padding-top:338px!important}html body .sp-tate{left:auto!important;right:12px!important;top:334px!important;z-index:3!important}html body .sp-tate span{font-size:19px!important;padding:9px 6px!important}html body .sp-tate span:nth-child(2){margin-top:0!important}}
