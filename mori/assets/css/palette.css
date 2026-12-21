@@ -727,3 +727,8 @@ html body .he__go a svg{display:none!important}
 html body .he__go a::after{content:""!important;position:absolute!important;right:16px!important;top:50%!important;width:20px!important;height:1.5px!important;background:currentColor!important;transform:none!important;border:0!important;border-radius:0!important;margin:0!important}
 /* v153 クラスボタンの右はしを細い「→」に（オーナーがC案を選択。参考：子どもの絵画教室14サイト） */
 html body .he__go a::after{content:"→"!important;width:auto!important;height:auto!important;background:none!important;font-family:sans-serif!important;font-size:1.15em!important;line-height:1!important;top:50%!important;transform:translateY(-55%)!important;font-weight:400!important}
+/* v154 トップの「子どもクラス／大人クラス」を「教室の特徴を見る」と同じデザインに（白・細い濃い緑の線・角は四角・矢印なし。オーナー指示） */
+html body .hero.he .he__go a{background:#fff!important;color:#22352B!important;border:0!important;border-radius:0!important;box-shadow:inset 0 0 0 1.5px #22352B!important;letter-spacing:.12em!important;font-weight:700!important;height:56px!important;min-height:0!important}
+html body .hero.he .he__go a::after{content:none!important;display:none!important}
+@media(max-width:767px){html body .hero.he .he__go a{height:52px!important;font-size:16px!important}}
+html body .hero.he .he__go a{justify-content:center!important;text-align:center!important;padding-left:0!important;padding-right:0!important}
