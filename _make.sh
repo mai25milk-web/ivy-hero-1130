@@ -81,5 +81,7 @@ perl -i -pe 's{assets/img/ph-fig-0231\.webp}{assets/img/ph-top-ai.webp}' a/index
 perl -i -pe 's{\.\./assets/img/ph-lesson\.webp}{../assets/img/ph-top-ai.webp}' a/kids/index.html b/kids/index.html
 # 案1の流れ確認用ページ（flow1/2）にも残っていた本物の子どもの写真をAI写真に（2026-12-21）
 perl -i -pe 's{assets/img/(ph-lesson-dslr|ph-lesson|ph-fig-0231)\.webp}{assets/img/ph-top-ai.webp}g' a/flow1.html a/flow2.html
+# 案1 体験申し込み：フォーム下の「【要確認：送信先…】…届きません。」を全文外す（2026-12-21 オーナー指示）
+perl -i -ne 'print unless /<p class="fm__note">【要確認：送信先/' a/trial/index.html
 # 森型（mori/）と白で囲う型（waku/）：a/ のコピーにPCだけの変更（2026-12-21）
 ruby -Eutf-8 _mori_waku.rb
