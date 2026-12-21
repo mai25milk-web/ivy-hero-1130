@@ -92,3 +92,6 @@ html body section.contact{background:#FFF8E1!important}
 html body .teacher__card h3{font-size:32px!important;line-height:1.3}
 html body .teacher__card h3 small{font-size:18px!important;margin-top:8px}
 @media(max-width:767px){html body .teacher__card h3{font-size:26px!important}html body .teacher__card h3 small{font-size:16px!important}}
+/* v137 制作実績を大きく（PCは横幅を広げる） */
+@media(min-width:1024px){html body .tworks{max-width:min(1360px,calc(100vw - 64px))!important}html body .tworks .tworks__grid{gap:20px!important}}
+@media(min-width:1600px){html body .tworks{max-width:1520px!important}}
