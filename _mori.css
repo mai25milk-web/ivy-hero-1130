@@ -169,3 +169,7 @@ html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!im
 /* v144 PC：縦帯をもう少し大きく */
 @media(min-width:1200px){html body .hero.he.dk2 .k8-tate{top:132px!important;right:20px!important}html body .hero.he.dk2 .k8-tate span{font-size:34px!important;padding:14px 8px!important}}
 @media(min-width:1600px){html body .hero.he.dk2 .k8-tate{top:150px!important;right:32px!important}html body .hero.he.dk2 .k8-tate span{font-size:42px!important;padding:16px 10px!important}}
+/* v145 PC：縦帯を右端から写真の中ほど（窓と棚のあいだの壁）へ */
+@media(min-width:1200px){html body .hero.he.dk2 .k8-tate{right:auto!important;left:55%!important}}
+@media(min-width:1200px){html body .hero.he.dk2 .k8-tate{left:56%!important;top:92px!important}}
+@media(min-width:1600px){html body .hero.he.dk2 .k8-tate{top:100px!important}}
