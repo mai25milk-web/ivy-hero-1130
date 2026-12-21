@@ -330,3 +330,6 @@ html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!im
 @media(max-width:767px){html body .sp-tate{top:214px!important;right:10px!important;gap:6px!important}html body .sp-tate span{font-size:23px!important;padding:9px 6px!important}html body .sp-tate span:nth-child(2){margin-top:12px!important}}
 /* v142 スマホ：ロゴ下の「絵画・造形教室アイビー」を消す（ロゴの絵だけ。空いた分ロゴを少し大きく） */
 @media(max-width:767px){html body .hd:not(.is-sc) .logo__txt{display:none!important}html body .hd:not(.is-sc) .logo__mark{height:96px!important}}
+/* v143 PC：縦帯を右上の壁の上へ（右下だと画面の下で切れて見えなかった）。少し小さく */
+@media(min-width:1200px){html body .hero.he.dk2 .k8-tate{top:150px!important;bottom:auto!important;right:24px!important;gap:10px!important}html body .hero.he.dk2 .k8-tate span{font-size:28px!important;padding:12px 7px!important}}
+@media(min-width:1600px){html body .hero.he.dk2 .k8-tate{top:170px!important;right:36px!important}html body .hero.he.dk2 .k8-tate span{font-size:34px!important}}
