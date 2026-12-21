@@ -90,3 +90,10 @@
 .hd.is-sc .hd__r{margin-top:0}
 }
 @media(max-width:1199px){.k8-tate,.k8-cards{display:none!important}.he__sub .pc-br{display:none}}
+/* 画面の高さに合わせる（ノートPCで下が見切れる対策 2026-12-21） */
+@media(min-width:1200px){
+.hero.sc.he.dk2{height:clamp(700px,100svh,900px)!important}
+.hero.he.dk2 .he__ph{height:calc(100% - 120px)!important}
+.k8-tate{top:auto!important;bottom:56px!important}
+.k8-cards{bottom:20px!important}
+}
