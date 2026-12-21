@@ -97,3 +97,11 @@ html body .teacher__card h3 small{font-size:18px!important;margin-top:8px}
 @media(min-width:1600px){html body .tworks{max-width:1520px!important}}
 /* v138 新しいトップ写真：1024〜1279px は写真を右に寄せ、左は文字用の地色（案1・森型・白で囲う型 共通。1200以上の森型・白は各CSSで上書き） */
 @media(min-width:1024px) and (max-width:1279px){html body .hero.he{background:#3B3029!important}html body .hero.he .he__ph{left:40%!important;width:60%!important;object-position:72% 40%!important;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 9%)!important;mask-image:linear-gradient(to right,transparent 0,#000 9%)!important}}
+/* v149 「みんなで描くの…」の写真を丸に（先方が丸いデザイン好き）。吹き出しは白い丸みのある形に戻し、スマホで文字が重ならないよう折り返す */
+html body .hello__figs img{border-radius:50%!important;border:6px solid #fff!important;aspect-ratio:1!important;object-fit:cover!important;box-shadow:0 6px 18px rgba(40,70,50,.12)!important}
+html body .hello__figs .bubble{background:#fff!important;padding:8px 18px!important;border-radius:999px!important;margin-bottom:14px!important;box-shadow:0 3px 10px rgba(40,70,50,.1)!important}
+html body .hello__figs .bubble::after{display:block!important;border-radius:0!important}
+html body .hello__figs figure.rv,html body .hello__figs figure.rv.on{clip-path:none!important}
+@media(min-width:1024px){html body .hello__figs img{width:220px!important}}
+@media(max-width:767px){html body .hello__figs{justify-content:space-evenly!important;gap:8px}html body .hello__figs figure{width:46%}html body .hello__figs img{width:100%!important;max-width:160px;border-width:4px!important}html body .hello__figs .bubble{white-space:normal!important;text-align:center;font-size:13px!important;line-height:1.4;padding:6px 12px!important;border-radius:16px!important}}
+@media(max-width:767px){html body .hello__figs .bubble{white-space:nowrap!important;font-size:12px!important;padding:6px 10px!important;border-radius:999px!important;letter-spacing:0!important}}
