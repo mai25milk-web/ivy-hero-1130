@@ -69,6 +69,8 @@ ruby -Eutf-8 _sub_a.rb
 cat _a_add.css >> a/assets/css/palette.css
 # 案1 全ページ：PCはヘッダーにメニューを並べる（2026-12-21）
 ruby -Eutf-8 _gnav_a.rb
+# 案1トップ：2つのクラスのカードを両方作品に（2026-12-21）
+ruby -Eutf-8 _class_works.rb
 # 案1：よくある質問の整理（トップは全体4問、クラスのページはそのクラスの質問）2026-12-21
 ruby -Eutf-8 _faq_a.rb
 # 森型（mori/）と白で囲う型（waku/）：a/ のコピーにPCだけの変更（2026-12-21）
