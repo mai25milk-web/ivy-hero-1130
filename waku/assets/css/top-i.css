@@ -1,0 +1,176 @@
+/* ===== 提案：目立たせる所と真面目な所（1219） ===== */
+/* A1 申し込みだけ緑ベタ */
+.btn--green,.hd__cta{background:var(--btn)!important;color:#fff!important;box-shadow:none!important}
+.btn--green:hover,.hd__cta:hover{background:var(--btn-dk)!important;color:#fff!important}
+/* B1 見出しの縦棒と英語をやめる → 文字＋下に短い線 */
+.head::before,.head::after{display:none!important}
+.head>p,.classes__head .en,.insta__head .en,.card .en,p.en{display:none!important}
+.head{padding:0!important}
+.head h2::after{content:"";display:block;width:32px;height:2px;background:var(--btn);margin:16px auto 0}
+/* B2 大きな角丸の板を小さく */
+.access,.teacher__card,.card,.price__box,.faq details,.classes__list>*,.contact__in,.ig-embeds blockquote{border-radius:6px!important}
+.access iframe,.card__ph,.pl img,.tworks__grid img,.class img{border-radius:4px!important}
+/* B4 丸い矢印 → 文字＋矢印 */
+.go svg circle,.go svg [fill]{fill:none!important}
+.go{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+/* B5 札 → ただの文字 */
+.access dt{background:none!important;color:var(--sub)!important;border-radius:0!important;text-align:left!important;font-weight:700}
+.access dl div{border-bottom:1px solid #e3e8e5;padding-bottom:8px}
+.tag{background:none!important;padding:0!important;border-radius:0!important;color:var(--btn)!important}
+.mats li,.mats span{border-radius:0!important}
+/* B6 点線 → 実線 */
+.price__time{border-bottom-style:solid!important;border-bottom-width:1px!important}
+.contact__in{border:1px solid var(--line)!important;background:#fff!important}
+.contact__in h2{border-bottom:0!important}
+.hello__txt h2 span{border-bottom:0!important;background:none!important}
+.faq details>p,.faq details[open] summary{border-top-style:solid!important;border-bottom-style:solid!important}
+/* B7 アイコン・流れる英語をやめる */
+.card .ic{display:none!important}
+.mq{display:none!important}
+/* B8 傾いた写真をまっすぐ */
+.hello__photos>img{transform:none!important;box-shadow:none!important;padding:0!important;border-radius:4px!important}
+/* B9 吹き出し → 文字だけ */
+.bubble{background:none!important;padding:0!important}.bubble::after{display:none!important}
+/* B10 FAQのQ/Aの丸 → 文字 */
+.faq summary i,.faq details>p i{background:none!important;border-radius:0!important;width:auto!important;color:var(--btn)!important}
+.classes,.insta,.powers article,.price__list article,.contact__form,.contact__dm,.frame,.classes__list .class,.classes__list .class .pl,.pl{border-radius:6px!important}
+.go svg{display:none!important}.go::after{content:"→";margin-left:4px}
+.faq details>p,.faq details[open] summary{border-color:#e3e8e5!important;border-width:1px!important}
+.faq details{border-top:0!important;border-bottom:0!important}
+/* ===== 案B：もっと大きく変える ===== */
+body,main,.band,.cream,.sec,.teacher,.contact,.insta,.classes,.hello,.price,.tworks{background:#fff!important}
+svg.wave,.teacher__wave,.contact__arc,.hero__arc{visibility:hidden!important}
+.price{background:#F3F6F4!important}
+/* 白い板をなくして地にじかに置く */
+.classes,.insta,.access,.teacher__card,.price__box,.contact__in{background:transparent!important;box-shadow:none!important;border:0!important}
+.card{background:transparent!important;border-top:1px solid var(--ink)!important;border-radius:0!important;padding:24px 0 0!important}
+.price__list article{background:#fff!important;border:1px solid #dfe5e1!important;border-radius:0!important}
+/* 見出し：左寄せ・大きく・下に全幅の細線 */
+.head{display:block!important;left:0!important;transform:none!important;text-align:left!important;max-width:1120px;margin:0 auto 48px!important;padding:0 0 16px!important;border-bottom:1px solid var(--ink)}
+.head h2{font-size:40px!important;letter-spacing:.04em}
+.head h2::after{display:none!important}
+.steps{max-width:1120px;margin-left:auto!important;margin-right:auto!important}
+/* 丸い写真 → 四角 */
+.powers img,.hello__figs img,.hello img{border-radius:4px!important}
+.hello__figs *{border-radius:4px!important;box-shadow:none!important}
+/* FAQ：白い箱をやめて線で区切る */
+.faq details{background:transparent!important;border-radius:0!important;border-bottom:1px solid #d5dcd8!important;margin:0!important}
+.faq details:first-child{border-top:1px solid #d5dcd8!important}
+/* 申し込み欄：濃い緑の帯に */
+.contact{background:var(--btn)!important;color:#fff}
+.contact__in{color:#fff}.contact__in h2,.contact__in p{color:#fff!important}
+.contact .btn--green{background:#fff!important;color:var(--btn)!important}
+.contact__in img,.contact [class*="tori"]{display:none!important}
+.contact__form{background:transparent!important;box-shadow:none!important}
+.contact [class*="tori"]{display:block!important}
+.contact__in{padding-left:0!important;padding-right:0!important}
+.contact__in h2{font-size:32px!important}
+/* ===== 案E：パステルの帯（節ごとに大きく色を敷く・飾りはなし） ===== */
+:root{--p-mint:#E2F3E9;--p-yel:#FFF5D6;--p-blue:#E4EEF9;--p-pink:#FBE8E6}
+.classes,.hello,.insta,.sec,.price,.price__box{background:transparent!important}
+main>div:nth-of-type(1){background:var(--p-mint)!important}
+main>div:nth-of-type(2){background:var(--p-yel)!important}
+main>div:nth-of-type(3){background:var(--p-blue)!important}
+main>div:nth-of-type(4){background:var(--p-pink)!important}
+main>div:nth-of-type(5){background:#fff!important}
+.contact{background:var(--p-mint)!important;color:var(--ink)}
+.contact__in h2,.contact__in p{color:var(--ink)!important}
+.contact .btn--green{background:var(--btn)!important;color:#fff!important}
+.contact__form{background:#fff!important;border-radius:6px!important}.contact__in{padding:40px 48px!important}
+.head{text-align:center!important;border-bottom:0!important;padding:0!important}
+.head h2{font-size:34px!important}
+.head h2::after{display:block!important;content:"";width:32px;height:2px;background:var(--btn);margin:16px auto 0}
+.card{background:#fff!important;border:0!important;border-radius:6px!important;padding:32px!important}
+.faq details{background:#fff!important;border:0!important;border-radius:6px!important;margin-bottom:8px!important}
+.access{background:transparent!important}
+/* ===== 案G：緑パステルだけで帯（濃さを3段） ===== */
+:root{--g1:#F3FAF6;--g2:#E2F3E9;--g3:#CDEBD9}
+main>div:nth-of-type(1){background:var(--g2)!important}
+main>div:nth-of-type(2){background:#fff!important}
+main>div:nth-of-type(3){background:var(--g1)!important}
+main>div:nth-of-type(4){background:var(--g2)!important}
+main>div:nth-of-type(5){background:#fff!important}
+.contact{background:var(--g3)!important}
+.card{background:var(--g1)!important}
+/* ===== 案I：note（楠本さん）の決まりで整える ===== */
+/* 1. 文字色：#3D3A33（茶灰）→ 緑に寄せた濃い色 */
+:root{--ink:#22352B}
+body,.head h2,h2,h3,dd,dt,summary,.faq p{color:var(--ink)}
+.price__time,.price__note,.ft__addr p{color:#4B5E54!important}
+/* 2. 濃い緑（目立たせる色）は申し込みボタンだけ。ラベル・リンク・金額は文字色に */
+.tag,.tag--main,.go,.steps b,.price__yen,.price__yen b{color:var(--ink)!important}
+.tag{background:transparent!important;border:0!important;padding:0!important;letter-spacing:.08em}
+/* 3. 文字の大きさを 12/16/20/32/48 の5段に。いちばん大きいのは最初の一文だけ */
+/* 最初の画面は手書きのキャッチが主役なので、下の一文は大きくしない */
+.head h2,.classes__head h2,.hello__txt h2,.contact__in h2{font-size:32px!important}
+.class__ov h3,.card h3,.price__list h3,.teacher__card h3{font-size:20px!important}
+.price__yen b{font-size:32px!important}
+.bubble,.steps b,.mats li,.price__list .go,.class__ov .go{font-size:16px!important}
+p,dd,.faq p{line-height:1.8}
+/* 4. 並べ方を節ごとに変える：料金は3つの箱 → 線で区切った表に（帯は白） */
+main>div:nth-of-type(3){background:#fff!important}
+.price__list{display:block!important;border-top:1px solid #C9D6CF;max-width:880px;margin:0 auto!important}
+.price__list>article{display:grid!important;grid-template-columns:150px 1fr auto 110px;align-items:center;column-gap:32px;background:transparent!important;border:0!important;border-bottom:1px solid #C9D6CF!important;border-radius:0!important;box-shadow:none!important;padding:28px 8px!important;margin:0!important}
+.price__list>article>*{margin:0!important}
+.price__list>article .price__yen{border:0!important;padding:0!important;text-align:right}
+.price__info{max-width:880px;margin:32px auto 0!important;background:transparent!important;border:0!important}
+.price__info>div{border:0!important}
+/* 5. よくある質問：白い箱 → 線だけ */
+.faq details{background:transparent!important;border-radius:0!important;border-bottom:1px solid #B9D3C4!important;margin:0!important}
+.faq details:first-child{border-top:1px solid #B9D3C4!important}
+/* 6. 区切り：線を足さず、写真を帯の下にはみ出させてつなぐ */
+.hello{position:relative;z-index:2;padding-bottom:0!important}
+.hello__figs{position:relative;z-index:2;margin-bottom:-120px!important}
+main>div:nth-of-type(2){padding-top:120px}
+.teacher__bg h2,.teacher .head h2,section.teacher>header h2,.teacher__ttl,.teacher h2{color:#fff!important}
+.price__time{border:0!important;padding:0!important;white-space:nowrap}
+.price__yen{white-space:nowrap!important;display:flex!important;align-items:baseline;gap:4px;justify-content:flex-end}
+.price__yen *{white-space:nowrap!important;writing-mode:horizontal-tb!important}
+.price__list>article{grid-template-columns:160px 1fr auto 200px}
+.teacher__band h2,.teacher__band *{color:#fff!important}.teacher__card h3,.teacher__body h3{color:var(--ink)!important}
+.teacher__card p,.teacher__card small,.teacher__card span{color:#4B5E54!important}
+.price__list>article{grid-template-columns:110px 1fr auto auto 110px!important}.price__list>article .go{justify-self:end}
+@media(max-width:767px){
+.price__list>article{grid-template-columns:1fr auto!important;row-gap:6px;padding:24px 4px!important}
+.price__list>article .tag{grid-column:1/3}
+.price__list>article h3{grid-column:1;white-space:nowrap}
+.price__list>article .price__yen{grid-column:2;grid-row:2/4}
+.price__list>article .price__time{grid-column:1;font-size:14px!important}
+.price__list>article .go{grid-column:1/3;justify-self:start}
+}
+@media(max-width:767px){.price__yen b{font-size:28px!important}.price__list{margin:0 16px!important}}
+.hello__figs>figure{transform:translateY(88px)!important}main>div:nth-of-type(1){overflow:visible!important}main>div:nth-of-type(2){padding-top:160px}
+@media(max-width:767px){.price__list{margin:0!important}.price__yen b{font-size:26px!important}.price__list>article{column-gap:12px}}
+
+/* ヒーロー 案B＋入口ボタン（2026-12-21） */
+.he__splash{display:none!important}
+.he__sub{font-size:20px!important}
+.he__facts{display:flex;flex-wrap:wrap;list-style:none;padding:0!important;margin:16px 0 24px!important;font-size:16px;letter-spacing:.1em;font-weight:500;color:#fff}
+.he__facts li{padding:0 16px;border-left:1px solid currentColor;line-height:1}
+.he__facts li:first-child{padding-left:0;border-left:0}
+.he__go{display:flex;gap:16px;margin:0}
+.he__go a{display:flex;flex-direction:column;justify-content:center;position:relative;min-width:216px;padding:12px 48px 12px 20px;background:rgba(255,255,255,.94);color:var(--ink);border-radius:6px;font-size:20px;font-weight:700;letter-spacing:.08em;line-height:1.3;text-decoration:none}
+.he__go small{font-size:12px;font-weight:500;letter-spacing:.06em;opacity:.8}
+.he__go svg{position:absolute;right:16px;top:50%;width:16px;height:16px;transform:translateY(-50%);fill:currentColor;color:var(--ink)}
+.he__cta2{display:none!important}
+@media(max-width:767px){
+.he__on{display:block!important}
+.he__facts{flex-wrap:nowrap;font-size:14px;letter-spacing:.04em;margin:20px 0 28px!important}.he__facts li{padding:0 10px;white-space:nowrap}
+.hero.he{min-height:0!important;height:auto!important;padding-bottom:88px!important}
+.he__go{gap:8px;margin:0 0 16px}.he__go a{flex:1;min-width:0;padding:10px 30px 10px 12px;font-size:16px;letter-spacing:.04em;white-space:nowrap}.he__go svg{right:10px;width:14px;height:14px}
+.class__ov .tag,.class__ov .go,.class__ov .go svg{color:#fff!important;fill:#fff!important}
+}
+/* 入口ボタン：小さい補足文字を消して、縦をうすく（2026-12-21） */
+.he__go a{min-height:48px;padding:8px 44px 8px 20px!important;font-size:18px;line-height:1.3}
+@media(max-width:767px){.he__go a{min-height:44px;padding:6px 30px 6px 14px!important;font-size:16px}}
+.he__sub small{display:block;font-size:14px;letter-spacing:.1em;margin-bottom:4px;opacity:.9}
+
+/* 写真いっぱいを白で囲う（PCだけ）2026-12-21 */
+@media(min-width:1200px){
+.hero.he{background:#fff!important}
+.hero.he::before{display:none!important}
+.hero.he .he__ph{inset:88px 24px 24px 24px!important;width:auto!important;height:auto!important;border-radius:16px;-webkit-mask-image:none!important;mask-image:none!important}
+.hero.he.dk2::after{inset:88px 24px 24px 24px!important;border-radius:16px;background:linear-gradient(90deg,rgba(70,45,20,.5) 0%,rgba(70,45,20,.3) 30%,rgba(70,45,20,0) 55%)!important}
+.hero.he .he__on::before{display:none!important}
+.hero.he .he__on{left:104px!important;top:112px!important}
+}

@@ -1,0 +1,132 @@
+/* 下層ページ（クラス・申し込み）。色・余白・見出しはトップの style.css のトークンをそのまま使う */
+
+/* 先頭：写真を全面に敷き、黒みのオーバーレイ（50%）の上に白い文字 */
+.sub-hero{position:relative;display:flex;align-items:flex-end;min-height:640px;padding:120px 0 0;overflow:hidden;color:#fff;background:var(--shade)}
+.sub-hero__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sub-hero::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,rgba(43,29,16,.6),rgba(43,29,16,.4))}
+.sub-hero__in{position:relative;z-index:2;max-width:1200px;width:calc(100% - 120px);margin:0 auto;padding-bottom:120px}
+.sub-hero .wave{position:absolute;z-index:2;left:0;bottom:-1px}
+/* 写真の上ではロゴを白い台に載せて読ませる */
+body:has(.sub-hero) .hd .logo{background:#fff}
+.crumbs{display:flex;flex-wrap:wrap;gap:var(--s-1);list-style:none;font-size:14px;font-weight:700;margin-bottom:var(--s-4)}
+.crumbs li+li::before{content:"＞";margin-right:var(--s-1)}
+.crumbs a{text-decoration:underline;text-underline-offset:4px}
+.sub-hero .tag{margin-bottom:var(--s-2)}
+.sub-hero .tag--main{background:#fff;color:var(--ink)}
+.sub-hero h1{font-size:var(--h-1);--lh:1.4;letter-spacing:.06em}
+.sub-hero .en{color:#fff;margin-bottom:var(--s-3)}
+.sub-hero__lead{font-size:16px;--lh:2;margin-bottom:var(--s-5);max-width:30em}
+@media (max-width:1023px){
+  .sub-hero{min-height:560px;padding-top:120px}
+  .sub-hero__in{width:calc(100% - 48px);padding-bottom:96px}
+  .sub-hero::before{background:rgba(43,29,16,.55)}
+  .crumbs{margin-bottom:var(--s-3)}
+  .sub-hero h1{--lh:1.3}
+  .sub-hero .en{margin-bottom:var(--s-2)}
+  .sub-hero__lead{font-size:16px;margin-bottom:var(--s-4)}
+}
+
+/* このクラスについて：文章と写真の2カラム（50:50） */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s-7);align-items:center}
+.head--left{left:0;transform:none;text-align:left;padding:0 0 0 var(--s-3);margin-bottom:var(--s-4)}
+.head--left::after{display:none}
+.about__txt p+p{margin-top:var(--s-2)}
+.about__ph{border:8px solid var(--main);border-radius:32px;overflow:hidden;aspect-ratio:4/3}
+.about__ph img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* 使える材料 */
+.lead-c,.note-c{text-align:center}
+.note-c{font-size:14px;color:var(--sub);margin-top:var(--s-3)}
+.mats-l{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-2);list-style:none;max-width:720px;margin:var(--s-4) auto 0}
+.mats-l li{padding:0 var(--s-4);background:#fff;border:2px solid var(--main-dk);border-radius:99px;font-weight:700;line-height:48px}
+
+/* 日時と料金 */
+.sched{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-2);max-width:960px;margin:0 auto}
+.sched div{display:flex;gap:var(--s-3);align-items:baseline;background:#fff;border-radius:16px;padding:var(--s-3) var(--s-4)}
+.sched dt{flex:none;width:6.5em;font-size:14px;font-weight:700;color:var(--green-dk)}
+.sched dd{font-weight:700;--lh:1.75}
+.sched dd b{font-family:Quicksand,sans-serif;font-size:32px;color:var(--accent);margin-right:var(--s-xs)}
+.sched small{font-size:14px;font-weight:500;color:var(--sub)}
+.price__box .price__note{max-width:960px;margin:var(--s-3) auto 0}
+
+/* 体験への誘導 */
+.cta-b{background:var(--peach-pale);text-align:center;padding:var(--s-9) var(--s-3)}
+.cta-b h2{font-size:var(--h-2);margin-bottom:var(--s-2)}
+.cta-b__btns{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-3);margin-top:var(--s-5)}
+.cta-b .btn--white{border:2px solid var(--peach)}
+
+/* 体験の流れ */
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-3);list-style:none}
+.flow li{background:#fff;border-radius:24px;padding:var(--s-4)}
+.flow b{font-family:Quicksand,sans-serif;font-size:28px;color:var(--accent)}
+.flow h3{font-size:var(--h-4);margin:var(--s-1) 0 var(--s-2)}
+
+/* 申し込みフォーム */
+.form-box{max-width:880px;margin:0 auto;background:#fff;border-radius:32px;padding:var(--s-7) var(--s-8)}
+.price-mini{display:grid;gap:var(--s-1);background:var(--main-pale2);border-radius:16px;padding:var(--s-3);margin-bottom:var(--s-5);font-size:14px}
+.price-mini div{display:flex;gap:var(--s-2)}.price-mini dt{flex:none;width:4.5em;font-weight:700;color:var(--green-dk)}
+.fm__row{display:grid;gap:var(--s-1);border:0;margin-bottom:var(--s-4)}
+.fm label,.fm legend{font-weight:700;font-size:16px}
+.fm em,.fm label span,.fm legend span{font-style:normal;font-size:12px;font-weight:700;margin-left:var(--s-1);padding:0 var(--s-1);border-radius:4px;vertical-align:2px}
+.fm em{background:var(--accent);color:#fff}.fm label>span{background:var(--main-pale2);color:var(--sub)}
+.fm input[type=text],.fm input[type=email],.fm input[type=tel],.fm textarea{width:100%;font:inherit;font-size:16px;padding:var(--s-2);border:2px solid var(--line);border-radius:8px;background:var(--main-pale)}
+.fm input:focus,.fm textarea:focus{outline:3px solid var(--green-dk);outline-offset:1px}
+.fm__choice{display:flex;flex-wrap:wrap;gap:var(--s-2);margin-top:var(--s-1)}
+.fm__choice label{display:flex;align-items:center;gap:var(--s-1);padding:var(--s-2) var(--s-3);border:2px solid var(--line);border-radius:8px;font-weight:700;cursor:pointer}
+.fm__choice input{width:20px;height:20px;accent-color:var(--accent)}
+.fm .is-bad,.fm .is-bad .fm__choice label{border-color:var(--accent)!important}
+.fm__err{color:var(--accent);font-weight:700;margin-bottom:var(--s-2)}
+.fm__send{width:100%;max-width:400px;display:flex;margin:var(--s-2) auto 0}
+.fm__note{font-size:14px;color:var(--sub);text-align:center;margin-top:var(--s-2)}
+
+/* 申し込み完了（中央そろえ） */
+.thanks{min-height:72vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:160px var(--s-3) var(--s-9);background:var(--main-pale)}
+.thanks__leaf{width:64px;height:64px;color:var(--green-dk);margin-bottom:var(--s-3)}
+.thanks h1{font-size:var(--h-2);margin-bottom:var(--s-3)}
+.thanks p{margin-bottom:var(--s-5)}
+
+@media (max-width:1023px){
+  .about{grid-template-columns:minmax(0,1fr);gap:var(--s-4)}
+  .about__ph{border-width:4px;border-radius:24px}
+  .sched{grid-template-columns:minmax(0,1fr)}
+  .sched div{flex-direction:column;gap:var(--s-xs);padding:var(--s-2) var(--s-3)}
+  .flow{grid-template-columns:minmax(0,1fr)}
+  .form-box{padding:var(--s-5) var(--s-3);border-radius:24px}
+  .cta-b{padding:var(--s-8) var(--s-3)}
+  .cta-b .btn{width:100%;max-width:400px}
+}
+
+/* 同じ背景が3つ続かないよう、材料のセクションは白にする */
+.white-band{background:#fff;padding:var(--s-4) 0}
+.white-band .sec--tight{padding-top:var(--s-7);padding-bottom:var(--s-7)}
+
+/* こんな子・こんな方が通っています（2026-11-22） */
+.fit{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s-4);list-style:none;max-width:1080px;margin:var(--s-4) auto 0}
+.fit li{background:#fff;border-radius:24px;overflow:hidden;text-align:center}
+.fit img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.fit b{display:block;padding:var(--s-3);font-size:var(--h-4);--lh:1.5}
+.white-band .fit li{background:var(--main-pale)}
+.fit--txt li{padding:var(--s-4);text-align:left}
+.fit--txt b{padding:0 0 var(--s-2);border-bottom:2px dashed var(--main);margin-bottom:var(--s-2)}
+.fit--txt p{font-size:16px}
+/* 子どもに育てたい力（アイコンなし） */
+.powers--plain{margin-top:var(--s-4)}
+.powers--plain article{text-align:left;border-top:4px solid var(--main)}
+/* 作品 */
+.works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s-3);list-style:none;margin-top:var(--s-4)}
+.works li{display:flex;flex-direction:column;gap:var(--s-1)}
+.works img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;border:4px solid var(--main)}
+.works span{font-size:14px;font-weight:700;text-align:center}
+/* 油絵と透明水彩 */
+.two-ph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-4);max-width:1080px;margin:var(--s-4) auto 0}
+.two-ph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:24px;border:8px solid var(--main)}
+.two-ph figcaption{margin-top:var(--s-2);text-align:center}
+.two-ph figcaption b{font-size:var(--h-3)}
+@media (max-width:1023px){
+  .fit,.two-ph{grid-template-columns:minmax(0,1fr);gap:var(--s-3)}
+  .works{grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s-2)}
+  .two-ph img{border-width:4px}
+}
+/* 写真の顔が切れないように */
+.sub-hero__bg{object-position:50% 30%}
+.green-band{background:var(--main-pale2);padding:var(--s-4) 0}

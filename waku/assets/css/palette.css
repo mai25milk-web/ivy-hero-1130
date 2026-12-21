@@ -1,0 +1,680 @@
+/* 色：ロゴの小鳥（緑）と頭の花（黄）の2色だけから作る。
+   淡い色は面に、はっきりした色は小さく。文字は白地で読める濃さ（4.5:1以上）を守る */
+:root{
+  --g:#4BB085;                 /* 小鳥の緑そのもの（飾り・メニュー） */
+  --main:#DDF2E6;--main-dk:#C6E9D5;--main-pale:#F5FBF7;--main-pale2:#EAF6EF;--line:#A8DBBE;
+  --green-dk:#2A8459;          /* 緑の文字用。白地で4.6:1 */
+  --accent:#F7D24F;--accent-dk:#F2C530;   /* 花の黄。ボタンの面に使い、文字は濃い色 */
+  --peach:#FBE7A1;--peach-pale:#FFF8E1
+}
+.hd__cta,.btn--green,.insta__btn,.tag--accent,.faq details>p i{color:var(--ink)}
+.btn--green{--arrow-fg:var(--accent)}.btn--green svg{color:var(--ink)}
+.spbar{color:var(--ink)}.spbar svg{color:var(--ink)}
+.go,.price__yen b,.contact__label svg,.ft__cols a:hover,.has-h .steps li.is-on,.btn--white svg{color:var(--green-dk)}
+.hd__menu{background:var(--g)}
+.tab{background:var(--green-dk)}
+.fm em{color:var(--ink)}
+.sched dd b,.flow b{color:var(--green-dk)}.fm__choice input{accent-color:var(--green-dk)}.fm .is-bad,.fm .is-bad .fm__choice label{border-color:#C2410C!important}.fm__err{color:#C2410C}
+/* 緑を主役に（白70：緑25：黄5）。ボタンは緑、黄は矢印・点・小さな飾りだけ */
+:root{--btn:#2A8459;--btn-dk:#22704B}
+.hd__cta,.btn--green,.insta__btn{background:var(--btn);color:#fff}
+.hd__cta:hover,.btn--green:hover,.insta__btn:hover{background:var(--btn-dk)}
+.btn--green{--arrow-fg:var(--btn)}.btn--green svg{color:var(--accent)}
+.spbar{color:#fff}.spbar::before{background:var(--btn)}.spbar svg{color:var(--accent)}.spbar{--arrow-fg:var(--btn)}
+.tag--accent,.faq details>p i{background:var(--main-dk);color:var(--ink)}
+.fm em{background:var(--main-dk)}
+/* 申し込みボタンは白地＋緑の線と文字 */
+.hd__cta,.btn--green{background:#fff;color:var(--btn);box-shadow:inset 0 0 0 2px var(--btn)}
+.hd__cta:hover,.btn--green:hover{background:var(--main-pale2)}
+.btn--green{--arrow-fg:#fff}.btn--green svg{color:var(--btn)}
+.spbar{color:var(--btn)}.spbar::before{background:#fff;box-shadow:inset 0 0 0 2px var(--btn)}.spbar{--arrow-fg:#fff}.spbar svg{color:var(--btn)}
+/* 黄を少し足す（小さい面だけ。文字には使わない） */
+:root{--y-pale:#FFF1B8}
+.tab i{background:var(--accent)}
+.tag--accent,.faq details>p i{background:var(--y-pale);color:var(--ink)}
+/* 申し込みの入口は2つまで：PCは上の「体験を申し込む」＋本文のボタン（右下の受付中タブは出さない）。
+   スマホは下に固定のボタン＋本文のボタン（上の「体験申込」は出さない） */
+.tab{display:none!important}
+@media (max-width:1023px){.hd__cta{display:none}}
+/* 講師の制作実績 */
+.tworks{max-width:1040px;margin:var(--s-6) auto 0;text-align:center}
+.tworks__head h3{font-size:var(--h-3);letter-spacing:.08em}
+.tworks__head .en{margin-top:var(--s-xs)}
+.tworks__grid{display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s-2);margin-top:var(--s-4);padding:0;list-style:none}
+.tworks__grid img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;border:4px solid #fff}
+.tworks .go{margin-top:var(--s-4)}
+@media (max-width:1023px){.tworks{margin-top:var(--s-5)}.tworks__grid{grid-template-columns:repeat(3,1fr);gap:var(--s-1)}.tworks__grid img{border-radius:12px;border-width:2px}}
+/* ヘッダーは下へスクロール中は隠す（_hd.js） */
+.hd{transition:transform .4s var(--ease),opacity 1.2s ease}
+.hd.is-hide{transform:translateY(-110%)}
+/* 大人ページの作品は3列 */
+.works--3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:880px;margin-left:auto;margin-right:auto}
+@media (max-width:767px){.works--3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 2つのクラス：カード全体（写真も）を押すとクラスのページへ */
+.class{position:relative}
+.class .go::after{content:"";position:absolute;inset:0;z-index:1}
+.class .pl img{transition:transform .6s var(--ease)}
+.class:hover .pl img{transform:scale(1.04)}
+/* スマホの下の固定ボタンは、最初の画面を過ぎてから出す（_hd.js が .is-show を付ける） */
+@media (max-width:1023px){.spbar{transform:translateY(110%);transition:transform .4s var(--ease),opacity 1.2s ease}.spbar.is-show{transform:none}}
+/* 目を引く2点（動物病院・壁から出るねこ）は大きく */
+.tworks__grid li:nth-child(-n+2){grid-column:span 2;grid-row:span 2}
+.tworks__grid li:nth-child(-n+2) img{height:100%}
+@media (max-width:1023px){.tworks__grid li:nth-child(2){grid-column:auto;grid-row:auto}}
+/* ロゴのまわりの白い四角はなし（背景は透ける） */
+.logo,.hd.is-scrolled .logo{background:transparent!important}
+/* 幕の鳥：羽だけをぱたぱた（降りたら止める） */
+.curtain__bird{position:relative}
+.curtain__bird img{display:block;width:100%;height:auto}
+.curtain__wing{position:absolute;left:0;top:0;transform-origin:33% 56%;animation:flap .17s ease-in-out infinite alternate}
+.curtain.is-text .curtain__wing{animation:none;transform:none;transition:transform .3s var(--ease)}
+@keyframes flap{from{transform:rotate(10deg)}to{transform:rotate(-40deg)}}
+/* ところどころで話しかける小鳥 */
+[data-tori]{position:relative}
+.tori{position:absolute;z-index:3;top:-48px;display:flex;align-items:flex-end;gap:4px;pointer-events:none;opacity:0;translate:0 16px;transition:opacity .6s ease,translate .6s var(--ease)}
+.tori--r{right:0;flex-direction:row}.tori--l{left:0;flex-direction:row-reverse}
+.tori img{width:72px;height:auto;flex:none}
+.tori--l img{transform:scaleX(-1)}
+.tori p{position:relative;margin:0 0 40px;padding:8px 16px;background:#fff;border:2px solid var(--line);border-radius:16px;font-size:14px;font-weight:700;color:var(--green-dk);white-space:nowrap;scale:.6;opacity:0;transform-origin:100% 100%;transition:scale .4s cubic-bezier(.3,1.6,.5,1) .5s,opacity .3s ease .5s}
+.tori--l p{transform-origin:0 100%}
+.tori.is-talk{opacity:1;translate:0 0}
+.tori.is-talk p{scale:1;opacity:1}
+.tori.is-talk img{animation:tori-hop 3.2s ease-in-out .6s infinite}
+.tori--l.is-talk img{animation-name:tori-hop-l}
+@keyframes tori-hop{0%,70%,100%{transform:none}76%{transform:translateY(-8px) rotate(-6deg)}82%{transform:none}88%{transform:translateY(-4px)}}
+@keyframes tori-hop-l{0%,70%,100%{transform:scaleX(-1)}76%{transform:scaleX(-1) translateY(-8px) rotate(-6deg)}82%{transform:scaleX(-1)}88%{transform:scaleX(-1) translateY(-4px)}}
+.classes__head .tori{top:auto;bottom:-120px;right:auto;left:0}
+@media (max-width:767px){.tori{top:-40px}.tori img{width:56px}.tori p{font-size:12px;padding:6px 12px;margin-bottom:32px}.classes__head .tori{bottom:-96px}}
+@media (prefers-reduced-motion:reduce){.curtain__wing,.tori img{animation:none!important}}
+/* 小鳥は見出しのそばに置く（重ならないよう、流れの中に） */
+.tori{position:relative;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;width:max-content;max-width:100%;margin:0 auto 16px}
+.classes__head .tori,.insta__head .tori{margin:24px auto 0}
+.classes__head .tori{order:9}
+.sec[data-tori]>.tori,.contact[data-tori]>.tori{margin-bottom:-8px}
+.classes__head{display:flex;flex-direction:column;align-items:center}
+
+/* ===== LPの基本ルール（design-rules.md）監査の直し 2026-12-01 ===== */
+/* 見出し：H2 PC32〜40/SP24〜28、H3 PC20〜24/SP18〜20 */
+.hello h2,.contact h2,.cta-b h2{font-size:32px}
+.class h3,.card h3,.tworks__head h3{font-size:24px}
+@media (max-width:767px){.hello h2,.contact h2,.cta-b h2{font-size:24px}.class h3,.card h3,.tworks__head h3{font-size:20px}}
+/* 本文は16px（注釈・英字ラベル・コピーライトだけ12〜14） */
+.classes__head p:not(.en),.insta__head p:not(.en),.price__time,.ft__main p,.contact p:not(.en),.contact__label,.fm dd,.insta__btn{font-size:16px}
+.insta__btn{height:48px}
+/* 1行は全角35〜40字まで（16pxで640px） */
+.faq{max-width:720px}
+.teacher__card p,.price__note,.lead-c,.note-c,.cta-b p,.fm__note{max-width:640px;margin-left:auto;margin-right:auto}
+.teacher__card p{margin-left:0}
+/* ヘッダーの高さ PC80／SP64 */
+.hd{height:80px}
+@media (max-width:1023px){.hd{height:64px}}
+/* セクションの上下 PC120以上／SP64以上 */
+.sec{padding-top:120px;padding-bottom:120px}
+.sec--tight{padding-top:64px;padding-bottom:120px}
+@media (max-width:767px){.sec{padding-top:64px;padding-bottom:64px}.sec--tight{padding-top:40px;padding-bottom:64px}}
+/* スマホの画面の端は24px */
+@media (max-width:767px){
+  .sec,.ft__main{width:calc(100% - 48px)}
+  .hello{width:calc(100% - 48px)}
+  .insta{padding-left:24px;padding-right:24px}
+  .ft__c{padding:0 24px}
+}
+.price-mini dd{font-size:16px}
+.faq{max-width:640px}
+.sec .price__note{max-width:640px;margin-left:auto;margin-right:auto}
+.hello{padding-top:120px}
+.contact{padding-top:120px}
+.cta-b{padding-top:120px;padding-bottom:120px}
+@media (max-width:767px){.hello{padding-top:64px}.contact{padding-top:64px}.cta-b{padding-top:64px;padding-bottom:64px}}
+.band--faq .sec{padding-top:120px;padding-bottom:120px}
+@media (max-width:767px){.band--faq .sec{padding-top:64px;padding-bottom:64px}}
+
+/* ===== スマホを短く・軽く（2026-12-01） ===== */
+@media (max-width:767px){
+  /* クラス：2枚を横に並べ、写真＋名前＋リンクだけ */
+  .classes__list{grid-template-columns:1fr 1fr;gap:16px}
+  .class>p:not(.tag){display:none}
+  .class h3{font-size:18px;margin-top:4px}
+  .class .tag{margin-top:12px}
+  .class .go{font-size:14px;margin-top:8px}
+  /* 「描く」も「つくる」も：写真の重なりを出さない */
+  .hello__photos{display:none}
+  /* 3つの特徴：縦に並べる（12/1 横めくりは操作しにくい） */
+  .card__ph{aspect-ratio:16/9}
+  /* 制作実績：6点だけ（ほかは「ほかの作品を見る」から） */
+  .tworks__grid li:nth-child(n+7){display:none}
+  /* 地図・フッターの一覧 */
+  .access iframe{height:200px}
+  .ft__cols{display:none}
+  /* 教室の様子：Instagramは1件 */
+  .ig-embeds>*:nth-child(n+2){display:none}
+}
+@media (max-width:767px){.ig-embeds{grid-template-columns:1fr}.ig-embeds iframe~iframe,.ig-embeds iframe~blockquote,.ig-embeds blockquote~blockquote{display:none!important}}
+/* 本文は Noto Sans JP、タイトル・見出し・ボタン類は Zen Maru Gothic のまま（2026-12-01） */
+body{font-family:"Noto Sans JP",sans-serif;font-weight:400}
+h1,h2,h3,h4,dt,b,strong,summary,.hero__catch,.logo,.btn,.hd__cta,.hd__menu,.nav,.spbar,.tag,.go,.insta__btn,.price__yen,.mats__label,.bubble,.crumbs,.ft__brand,.ft__cols,.contact__label,.steps,.faq summary,.faq details>p i{font-family:"Zen Maru Gothic",sans-serif}
+.en,.logo__txt b{font-family:Quicksand,sans-serif}
+.hero__sub,.lead-c,.sub-hero__lead,.sc .hero__sub{font-weight:400}
+.hero .hero__catch span:first-child,.hero .hero__catch span:first-child b,.hero .hero__catch span:first-child .sl{color:var(--green-dk)}
+/* ボタン案A：ずらし影（参考 UGOKKO）。白地＋緑枠のピル型に、右下へ薄い緑の影。押すと影の位置まで沈む（2026-12-01） */
+.btn--green,.btn--white,.hd__cta{background:#fff;color:var(--btn);border:0;border-radius:999px;box-shadow:inset 0 0 0 2px var(--btn),6px 6px 0 var(--g);transition:transform .2s var(--ease),box-shadow .2s var(--ease),background .2s}
+.btn--white svg{color:var(--btn)}.btn--white{--arrow-fg:#fff}
+.cta-b .btn--white{border:0}
+.btn--green:hover,.btn--white:hover,.hd__cta:hover{background:#fff;transform:translate(3px,3px);box-shadow:inset 0 0 0 2px var(--btn),3px 3px 0 var(--g)}
+.btn--green:active,.btn--white:active,.hd__cta:active{transform:translate(6px,6px);box-shadow:inset 0 0 0 2px var(--btn),0 0 0 var(--g)}
+.hd__cta{box-shadow:inset 0 0 0 2px var(--btn),4px 4px 0 var(--g)}
+.spbar::before{border-radius:999px;right:calc(var(--s-2) + 6px);bottom:calc(var(--s-2) + 6px);box-shadow:inset 0 0 0 2px var(--btn),6px 6px 0 var(--g)}
+.spbar:active::before{transform:translate(6px,6px);box-shadow:inset 0 0 0 2px var(--btn),0 0 0 var(--g)}
+/* 出現の動きを要素ごとに変える（全部が同じ「ふわっ」にならないように。2026-12-01）
+   見出し＝左から書き出す／写真＝下から幕が開く／カード＝ぽんと出る／文章＝浮かせず淡く出るだけ／案内・FAQ・フッター＝動かさない */
+.rv{translate:none;transition:opacity .9s ease var(--d,0s)}
+.lead.rv,.price__info.rv,.price__note.rv,.faq details.rv,.access.rv,.contact__form.rv,.contact__dm.rv,.ft__main.rv,.ft__cols>div.rv{opacity:1;transition:none}
+.head.rv,.classes__head.rv,.insta__head.rv{opacity:1;clip-path:inset(-30% 100% -30% 0);transition:clip-path 1.1s cubic-bezier(.65,0,.35,1) var(--d,0s)}
+.head.rv.on,.classes__head.rv.on,.insta__head.rv.on{clip-path:inset(-30% -30% -30% -30%)}
+.class.rv,.sub-hero__ph.rv,.hello__figs figure.rv{opacity:1}
+.class.rv .pl,.sub-hero__ph.rv,.hello__figs figure.rv{clip-path:inset(100% 0 0 0 round 16px);transition:clip-path 1.2s cubic-bezier(.65,0,.35,1) var(--d,0s)}
+.class.rv.on .pl,.sub-hero__ph.rv.on,.hello__figs figure.rv.on{clip-path:inset(0 0 0 0 round 16px)}
+.class.rv .pl img{scale:1.15;transition:scale 1.8s cubic-bezier(.22,1,.36,1) var(--d,0s),transform .6s var(--ease)}
+.class.rv.on .pl img{scale:1}
+.class.rv>:not(.pl){opacity:0;transition:opacity .8s ease calc(var(--d,0s) + .5s)}
+.class.rv.on>:not(.pl){opacity:1}
+.powers article.rv,.price__list article.rv,.teacher__card.rv{scale:.92;transition:opacity .5s ease var(--d,0s),scale .7s cubic-bezier(.34,1.56,.64,1) var(--d,0s)}
+.powers article.rv.on,.price__list article.rv.on,.teacher__card.rv.on{scale:1}
+/* 初心者歓迎（チラシに合わせて、キャッチの上に） */
+.hero__badge{display:inline-block;margin:0 0 12px;padding:4px 20px;border-radius:999px;background:var(--accent);color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:18px;line-height:1.6;letter-spacing:.06em}
+@media (max-width:767px){.hero__badge{font-size:16px;padding:2px 16px;margin-bottom:8px}}
+/* 料金：小学生・中高生・大人の3枚（12/1） */
+@media (min-width:768px){.price__list{grid-template-columns:repeat(3,minmax(0,1fr))}.price__list article{padding:var(--s-2) var(--s-3) var(--s-3)}}
+/* 講師名 */
+.teacher__card h3 small{display:block;margin-top:4px;font-size:14px;color:var(--green-dk);letter-spacing:.06em}
+.teacher__card h3{margin-bottom:var(--s-2)}
+/* スマホ下の帯：文字を見えている白い枠のまん中に（枠は左16px・右22px、下6pxずらし） */
+@media (max-width:1023px){.spbar{padding:0 78px 6px 72px}}
+.card__ph[src*="w45"]{object-position:50% 12%}
+/* アクセスの中身は本文と同じ文字に（見出し「アクセス」だけ丸ゴシック） */
+.access h3,.access dt,.access dd{font-family:"Noto Sans JP",sans-serif}
+.curtain__bird{margin-bottom:0}
+/* 料金カードからクラスのページへ */
+.price__list article .go{margin-top:var(--s-1);font-size:14px}
+/* Instagramのフォロー：ほかのボタンと同じ白＋ずらし影。アイコンと文字をひとまとまりで中央に */
+.insta__btn{position:relative;justify-content:center;gap:8px;padding:0 32px;background:#fff;color:var(--btn);border-radius:999px;box-shadow:inset 0 0 0 2px var(--btn),6px 6px 0 var(--g);transition:transform .2s var(--ease),box-shadow .2s var(--ease)}
+.insta__btn svg{position:static;margin:0;color:var(--btn)}
+.insta__btn:hover{background:#fff;transform:translate(3px,3px);box-shadow:inset 0 0 0 2px var(--btn),3px 3px 0 var(--g)}
+/* 案2（.hero に .sc がない方）のPC：画面の高さに合わせる。ノートPCで写真やイラストが切れないように */
+@media (min-width:1024px){
+  .hero:not(.sc){height:clamp(640px,100svh,960px)}
+  .hero:not(.sc) .hero__badge{margin-top:96px}
+  .hero:not(.sc) .hero__badge+.hero__catch{margin-top:0}
+  .hero:not(.sc) .hero__strip{left:auto;width:min(calc(100vw - 664px),calc((clamp(640px,100svh,960px) - 168px) * 1.2656))}
+}
+@media (min-width:1024px) and (max-height:900px){.hero:not(.sc) .hero__ils{display:none}}
+@media (min-width:1024px) and (max-height:900px){.hero:not(.sc) .hero__arc{height:120px}.hero:not(.sc) .hero__scroll{display:none}}
+.price .price__list,.price .price__list *,.price .price__info,.price .price__info *{font-family:"Noto Sans JP",sans-serif}
+.price__yen b{letter-spacing:0}
+/* 幕：歩いてくる鳥の足あと */
+.curtain.is-walk .curtain__wing{animation:none}
+.curtain__steps{position:fixed;inset:0;pointer-events:none;transition:opacity .6s ease}
+.curtain__steps.is-gone{opacity:0}
+.curtain__steps i{position:absolute;width:18px;height:14px;margin:-7px 0 0 -9px;opacity:0;transform:scale(.6);transition:opacity .4s ease,transform .4s var(--ease);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 14'%3E%3Cpath d='M15 7H3M15 7 5 2M15 7 5 12M15 7h2' fill='none' stroke='%235b4632' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat}
+.curtain__steps i.on{opacity:.55;transform:none}
+@media (max-width:767px){.curtain__steps i{width:14px;height:11px;margin:-5px 0 0 -7px}}
+/* 案2ヒーロー：初心者歓迎はまるいスタンプ、写真に壁画（12/2） */
+.stamp{position:absolute;z-index:3;left:-48px;top:-24px;width:120px;height:120px;margin:0;border-radius:50%;background:var(--accent);color:var(--ink);display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:24px;line-height:1.25;letter-spacing:.06em;transform:rotate(-10deg);box-shadow:0 0 0 5px #fff}
+.hero:not(.sc) .hero__catch span:first-child{font-size:36px;letter-spacing:.08em}
+.frame img[src*="w45"]{object-position:50% 15%}
+@media (min-width:1024px){.hero:not(.sc) .hero__palette{display:none}.hero:not(.sc) .hero__catch{margin-top:96px}}
+@media (max-width:1023px){.stamp{left:12px;top:-12px;width:96px;height:96px;font-size:19px}}
+@media (max-width:767px){.stamp{left:4px;top:4px;width:84px;height:84px;font-size:17px}.hero:not(.sc) .hero__catch span:first-child{font-size:24px;letter-spacing:.04em}}
+@media (min-width:768px){.frame--a .only-sp{display:none}}
+/* 案1ヒーロー：初心者歓迎スタンプ（12/2） */
+@media (min-width:1024px){.sc .stamp{left:auto;right:-136px;top:-112px}}
+@media (max-width:1023px){.sc .stamp{left:auto;right:16px;top:80px}}
+@media (max-width:767px){.sc .stamp{right:12px;top:72px}}
+/* 体験申し込みページ：シンプルできちんとした形（12/2） */
+.pg-trial .cream{background:#fff}
+.pghead{padding:136px 0 48px;background:#F4F8F6;border-bottom:1px solid #E2EAE5}
+.pghead__in{max-width:928px;margin:0 auto;padding:0 24px}
+.pghead .crumbs{font-size:13px;margin-bottom:32px}
+.pghead .crumbs,.pghead .crumbs a{color:#666}
+.pghead .en{font-family:Quicksand,sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;color:var(--green-dk);margin-bottom:4px}
+.pghead h1{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:32px;line-height:1.5;letter-spacing:.04em;color:var(--ink)}
+.pghead__lead{margin-top:16px;font-size:16px;line-height:1.9}
+.pg-trial .sec{max-width:928px;margin-left:auto;margin-right:auto;padding-left:24px;padding-right:24px}
+.pg-trial .head,.pg-trial .head.rv{display:block;left:auto;transform:none;text-align:left;padding:0 0 0 16px;margin-bottom:24px;border-left:4px solid var(--green-dk);clip-path:none}
+.pg-trial .head::before,.pg-trial .head::after{display:none}
+.pg-trial .head h2{font-family:"Noto Sans JP",sans-serif;font-weight:700;font-size:24px;letter-spacing:.04em;white-space:normal}
+.pg-trial .head p{font-size:12px;color:var(--green-dk)}
+.pg-trial .flow{gap:16px}
+.pg-trial .flow li{border:1px solid #E3E3E3;border-radius:8px;padding:24px}
+.pg-trial .flow b{display:inline-block;min-width:36px;height:24px;padding:0 8px;border-radius:2px;background:var(--green-dk);color:#fff;font-family:"Noto Sans JP",sans-serif;font-size:13px;line-height:24px;text-align:center}
+.pg-trial .flow h3{font-family:"Noto Sans JP",sans-serif;font-size:17px;margin:12px 0 8px}
+.pg-trial .form-box{max-width:none;border:1px solid #E3E3E3;border-radius:8px;padding:48px 56px}
+.pg-trial .price-mini{background:none;border-radius:0;padding:0;gap:0;border-top:1px solid #E3E3E3;margin-bottom:40px}
+.pg-trial .price-mini div{padding:14px 4px;border-bottom:1px solid #E3E3E3}
+.pg-trial .price-mini dt{width:5em;color:var(--ink)}
+.pg-trial .fm label,.pg-trial .fm legend{font-family:"Noto Sans JP",sans-serif;font-size:15px}
+.pg-trial .fm__row{margin-bottom:28px}
+.pg-trial .fm em,.pg-trial .fm label>span,.pg-trial .fm legend span{font-size:11px;padding:1px 6px;border-radius:2px;margin-left:8px;vertical-align:1px}
+.pg-trial .fm em{background:#C2410C;color:#fff}
+.pg-trial .fm label>span,.pg-trial .fm legend span{background:none;color:#888;box-shadow:inset 0 0 0 1px #CCC}
+.pg-trial .fm input[type=text],.pg-trial .fm input[type=email],.pg-trial .fm input[type=tel],.pg-trial .fm textarea{border:1px solid #CFCFCF;border-radius:4px;background:#fff;padding:12px 14px}
+.pg-trial .fm input:focus,.pg-trial .fm textarea:focus{outline:none;border-color:var(--green-dk);box-shadow:0 0 0 3px rgba(42,132,89,.15)}
+.pg-trial .fm ::placeholder{color:#AAA}
+.pg-trial .fm__choice{gap:32px}
+.pg-trial .fm__choice label{border:0;padding:6px 0;font-weight:500}
+.pg-trial .fm .fm__send{height:56px;max-width:320px;justify-content:center;background:var(--green-dk);color:#fff;border:0;border-radius:4px;box-shadow:none;transform:none;font-family:"Noto Sans JP",sans-serif;letter-spacing:.1em}
+.pg-trial .fm .fm__send:hover{background:#226E4A;box-shadow:none;transform:none}
+.pg-trial .fm .fm__send svg{display:none}
+.pg-trial .fm__note{font-size:13px;color:#888}
+.pg-trial ~ * .cta-b,.pg-trial .cta-b{background:#F4F8F6;border-top:1px solid #E2EAE5}
+.pg-trial .cta-b h2{font-family:"Noto Sans JP",sans-serif;font-size:22px}
+.pg-trial .cta-b .btn{box-shadow:none;transform:none;border:1px solid var(--green-dk);border-radius:4px;font-family:"Noto Sans JP",sans-serif}
+@media (max-width:767px){
+ .pghead{padding:104px 0 32px}.pghead .crumbs{margin-bottom:20px}.pghead h1{font-size:24px}.pghead__lead{font-size:15px}
+ .pg-trial .sec{padding-left:16px;padding-right:16px}
+ .pg-trial .form-box{padding:32px 20px}
+ .pg-trial .head h2{font-size:20px}
+}
+.pg-trial .sec{padding-top:56px;padding-bottom:64px}
+.pg-trial #form{padding-top:0}
+body:has(.pg-trial) .spbar{display:none}
+@media (max-width:767px){.pg-trial .sec{padding-left:0;padding-right:0;padding-top:40px;padding-bottom:48px}}
+.pg-trial .price-mini div{align-items:baseline}
+.pg-trial .price-mini dt{font-size:15px}
+/* 案1ヒーロー：プペル保育園を参考に、写真いっぱい＋白い丸ゴシックの見出し＋丸いボタン（12/2） */
+.hero.sc.he{height:clamp(680px,100svh,900px);padding:0;display:block;background:#fff}
+.he__ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 30%}
+.he::before{content:"";position:absolute;left:0;right:0;top:0;height:150px;z-index:1;background:linear-gradient(rgba(255,255,255,.85),rgba(255,255,255,0))}
+.he::after{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse 60% 65% at 0% 18%,rgba(40,25,10,.45),rgba(40,25,10,0) 70%)}
+.he__on{position:absolute;z-index:2;left:80px;top:128px;color:#fff}
+.he__catch{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:60px;line-height:1.45;letter-spacing:.06em;margin:0;color:#fff;text-shadow:0 0 18px rgba(30,20,10,.5),0 2px 4px rgba(30,20,10,.45)}
+.he__catch span{display:block}
+.he__catch em{font-style:normal;font-size:1.6em;line-height:1;vertical-align:-.06em}
+.he__sub{margin-top:20px;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:22px;line-height:1.7;letter-spacing:.12em;text-shadow:0 0 3px rgba(20,12,4,.8),0 0 12px rgba(20,12,4,.6)}
+.he__btns{position:absolute;z-index:3;right:56px;bottom:120px;display:flex;flex-direction:column;align-items:center}
+.he__bubble{position:relative;margin:0 0 -14px;z-index:1;background:#fff;color:var(--ink);font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:15px;padding:8px 20px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.he__bubble::after{content:"";position:absolute;left:50%;bottom:-8px;margin-left:-8px;border:8px solid transparent;border-bottom:0;border-top-color:#fff}
+.he__round{width:168px;height:168px;border-radius:50%;background:var(--accent);color:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:21px;line-height:1.35;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .2s var(--ease)}
+.he__round:hover{transform:scale(1.04)}
+.he__round svg{width:24px;height:24px;margin-top:8px;color:var(--green-dk);--arrow-fg:#fff}
+.he .hero__arc{height:90px;z-index:2}
+@media (max-width:1023px){.he__on{left:40px}.he__catch{font-size:48px}}
+@media (max-width:767px){
+ .hero.sc.he{height:88svh;min-height:600px}
+ .he__ph{object-position:58% 50%}
+ .he::after{background:linear-gradient(rgba(40,25,10,0) 35%,rgba(40,25,10,.55) 85%)}
+ .he__on{left:20px;right:20px;top:auto;bottom:200px}
+ .he__catch{font-size:30px;line-height:1.5;letter-spacing:.04em}
+ .he__catch em{font-size:1.55em}
+ .he__sub{font-size:14px;margin-top:12px;letter-spacing:.08em}
+ .he__btns{right:16px;bottom:64px}
+ .he__bubble{font-size:12px;padding:5px 14px;margin-bottom:-10px}
+ .he__round{width:112px;height:112px;font-size:15px}
+ .he__round svg{width:18px;height:18px;margin-top:4px}
+ .he .hero__arc{height:48px}
+}
+/* 案1ヒーロー：見出しはオーナー提供の手書き文字画像、写真はAIで整えたもの（12/2） */
+.hero.he .he__catch--img{margin:0 0 0 -24px}
+.hero.he .he__catch--img img{display:block;position:static;width:min(680px,52vw);height:auto;filter:drop-shadow(0 0 2px rgba(20,12,4,.5)) drop-shadow(0 0 12px rgba(20,12,4,.38)) drop-shadow(0 3px 6px rgba(20,12,4,.28))}
+.he__catch--img+.he__sub{margin-top:4px}
+@media (max-width:767px){.hero.he .he__catch--img{margin:0 0 0 -10px}.hero.he .he__catch--img img{width:calc(100vw - 20px)}.hero.he .he__ph{object-position:56% 50%}}
+.hero.he .he__on::before{content:"";position:absolute;z-index:-1;left:-120px;top:-90px;width:900px;height:520px;background:radial-gradient(ellipse 50% 50% at 50% 50%,rgba(20,12,4,.26),rgba(20,12,4,.15) 45%,rgba(20,12,4,0) 75%);pointer-events:none}
+@media (max-width:767px){.hero.he .he__on::before{left:-60px;top:-60px;width:calc(100% + 120px);height:300px}}
+/* 案1ヒーロー：右下に「描く・つくる」（12/2 パターン2） */
+.dk{display:flex;flex-direction:column;gap:14px}
+.dk__g{display:flex;align-items:center;gap:14px}
+.dk__h{flex:none;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:16px;color:var(--ink);background:var(--accent);margin:0}
+.dk ul{list-style:none;display:flex;gap:12px;margin:0;padding:0}
+.dk li{display:grid;grid-template-columns:64px auto;grid-template-rows:auto auto;column-gap:10px;align-items:center;background:rgba(255,255,255,.94);border-radius:14px;padding:6px 14px 6px 6px;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+.dk img{grid-row:1/3;width:64px;height:64px;object-fit:cover;border-radius:10px}
+.dk b{font-family:"Zen Maru Gothic",sans-serif;font-size:16px;color:var(--ink);align-self:end;line-height:1.3}
+.dk small{font-size:12px;color:#666;align-self:start;line-height:1.5;white-space:nowrap}
+/* 1：見出しの下に2段 */
+.dk1 .he__on{top:104px}
+.dk1 .dk{margin:28px 0 28px}
+/* 2：画面の右下に白いパネル */
+.dk-panel{position:absolute;z-index:3;right:48px;bottom:112px;display:flex;flex-direction:column;align-items:flex-end;gap:20px}
+@media (max-width:767px){
+ .hero.sc.he.dk1,.hero.sc.he.dk2{height:auto;min-height:100svh;padding-bottom:72px}
+ .dk1 .he__on,.dk2 .he__on{position:relative;top:auto;bottom:auto;left:auto;right:auto;padding:calc(56svh) 16px 0}
+ .dk-panel{position:relative;right:auto;bottom:auto;padding:20px 16px 0;align-items:stretch}
+ .dk__g{flex-direction:column;align-items:flex-start;gap:8px}
+ .dk__h{width:auto;height:auto;padding:2px 14px;border-radius:999px;font-size:13px}
+ .dk ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%}
+ .dk li{grid-template-columns:1fr;grid-template-rows:auto;padding:4px 4px 8px;text-align:center;row-gap:2px}
+ .dk img{grid-row:auto;width:100%;height:auto;aspect-ratio:1}
+ .dk b{font-size:13px}.dk small{font-size:10px;white-space:normal}
+ .dk__cta{width:100%}
+ .dk1 .dk{margin:20px 0}
+}
+.hero.he .he__sub{font-size:28px;letter-spacing:.1em}
+@media (max-width:767px){.hero.he .he__sub{font-size:17px;letter-spacing:.06em}}
+@media (min-width:768px) and (max-width:1365px),(min-width:768px) and (max-height:760px){
+ .dk2 .dk-panel{right:32px;bottom:96px;gap:14px}
+ .dk2 .dk{gap:10px}.dk2 .dk ul{gap:8px}.dk2 .dk__g{gap:10px}
+ .dk2 .dk__h{width:46px;height:46px;font-size:14px}
+ .dk2 .dk li{grid-template-columns:44px auto;padding:4px 12px 4px 4px;column-gap:8px}
+ .dk2 .dk img{width:44px;height:44px;border-radius:8px}
+ .dk2 .dk b{font-size:14px;grid-row:1/3;align-self:center}.dk2 .dk small{display:none}
+}
+/* v55 飛沫・素材を丸い写真に */
+.hero.he .he__catch--img img.he__splash{position:absolute;z-index:-1;left:-10%;top:-30%;width:120%;max-width:none;height:auto;filter:none;pointer-events:none}
+.hero.he .he__catch--img{position:relative}
+.dk li{display:flex;flex-direction:column;align-items:center;gap:6px;background:none;box-shadow:none;border-radius:0;padding:0;width:84px}
+.dk img{width:76px;height:76px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.28)}
+.dk b{font-size:15px;color:#fff;align-self:auto;text-shadow:0 1px 3px rgba(0,0,0,.6),0 0 10px rgba(0,0,0,.4)}
+.dk ul{gap:14px}
+@media (min-width:768px) and (max-width:1365px),(min-width:768px) and (max-height:760px){
+ .dk2 .dk li{width:66px;padding:0;display:flex}
+ .dk2 .dk img{width:58px;height:58px;border-radius:50%}
+ .dk2 .dk b{font-size:13px}
+}
+@media (max-width:767px){
+ .hero.he .he__catch--img img.he__splash{width:120%}
+ .dk li{width:auto;padding:0}
+ .dk img{width:100%;max-width:68px;height:auto;aspect-ratio:1}
+ .dk b{font-size:13px}
+}
+/* v56 PCは飛沫なし・素材を大きく */
+@media (min-width:768px){
+ .hero.he .he__catch--img img.he__splash{display:none}
+ .dk{gap:18px}.dk__g{gap:18px}.dk ul{gap:18px}
+ .dk__h{width:68px;height:68px;font-size:18px}
+ .dk li{width:108px;gap:8px}
+ .dk img{width:104px;height:104px;border-width:4px}
+ .dk b{font-size:17px}
+}
+@media (min-width:768px) and (max-width:1365px),(min-width:768px) and (max-height:760px){
+ .dk2 .dk-panel{bottom:88px}
+ .dk2 .dk{gap:10px}.dk2 .dk ul{gap:12px}.dk2 .dk__g{gap:12px}
+ .dk2 .dk__h{width:54px;height:54px;font-size:15px}
+ .dk2 .dk li{width:84px;gap:4px}
+ .dk2 .dk img{width:78px;height:78px;border-width:3px}
+ .dk2 .dk b{font-size:14px}
+}
+/* v58 PCは左上の黒いもやをなくす */
+@media (min-width:768px){.hero.he::after{display:none}.hero.he .he__on::before{display:none}}
+/* v59 PC：素材の丸が見出しの下で横に流れる（スマホは今のまま） */
+.he__on .flw,.he__on .he__cta2{display:none}
+@media (min-width:768px){
+ .dk2 .dk-panel{display:none}
+ .hero.he.dk2 .he__on{left:80px;top:112px}
+ .hero.he.dk2 .he__catch--img{margin-left:-58px}
+ .hero.he.dk2 .he__sub{margin-left:-.5em;letter-spacing:.06em;margin-top:20px!important}
+ .he__on .he__cta2{display:inline-flex;position:relative;margin-top:32px;width:auto}
+ .he__on .flw{display:block;position:relative;width:min(640px,46vw);margin:32px 0 0 -24px;overflow:hidden;--s:112px;--gap:24px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent);mask-image:linear-gradient(90deg,transparent,#000 7%,#000 93%,transparent)}
+ .flw__track{display:flex;width:max-content;margin:0;padding:8px 0;list-style:none;animation:flw 45s linear infinite}
+ .flw:hover .flw__track{animation-play-state:paused}
+ .flw li{flex:none;display:flex;flex-direction:column;align-items:center;gap:8px;margin-right:var(--gap)}
+ .flw img{width:var(--s);height:var(--s);border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 4px 14px rgba(0,0,0,.28)}
+ .flw b{font-family:"Zen Maru Gothic",sans-serif;font-size:17px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6),0 0 10px rgba(0,0,0,.4)}
+}
+@media (min-width:768px) and (max-height:760px),(min-width:768px) and (max-width:1100px){
+ .hero.he.dk2 .he__on{top:92px}
+ .hero.he.dk2 .he__catch--img img{width:min(560px,44vw)}
+ .hero.he.dk2 .he__sub{font-size:22px;margin-top:12px!important}
+ .he__on .flw{margin-top:18px;--s:84px;--gap:18px}
+ .flw b{font-size:14px}.flw li{gap:4px}
+ .he__on .he__cta2{margin-top:18px}
+}
+@keyframes flw{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.flw__track{animation:none}}
+/* v60 PC：見出しの影をごく薄い茶色に（暗く見えないように） */
+@media (min-width:768px){.hero.he .he__catch--img img:not(.he__splash){filter:drop-shadow(0 1px 2px rgba(90,60,30,.35)) drop-shadow(0 0 10px rgba(90,60,30,.18))}}
+/* v61 PC：左半分にあたたかい茶色のグラデーション */
+@media (min-width:768px){.hero.he.dk2::after{display:block;background:linear-gradient(90deg,rgba(70,45,20,.55) 0%,rgba(70,45,20,.38) 28%,rgba(70,45,20,0) 56%)}}
+/* v62 スマホ：見出しを上げて、素材の一覧が最初の画面に入るように */
+@media (max-width:767px){
+ .dk1 .he__on,.dk2 .he__on{padding-top:calc(30svh)}
+ .dk-panel{padding-top:14px}
+ .dk{gap:10px}
+}
+/* v63 スマホ：素材は1列で指で横にずらす（C案）。ラベルなし・白い縁を細く・見出しを少し下げる */
+@media (max-width:767px){
+ .dk1 .he__on,.dk2 .he__on{padding-top:40svh}
+ .dk2 .dk-panel .dk{display:none}
+ .dk2 .dk-panel{padding-top:0}
+ .he__on .flw{display:block;margin:16px -16px 0;padding:0 16px;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 80%,transparent);mask-image:linear-gradient(90deg,#000 80%,transparent)}
+ .he__on .flw::-webkit-scrollbar{display:none}
+ .he__on .flw__track{display:flex;width:max-content;margin:0;padding:4px 16px 4px 0;list-style:none;animation:none}
+ .he__on .flw li{flex:none;display:flex;flex-direction:column;align-items:center;gap:4px;margin-right:14px}
+ .he__on .flw li[aria-hidden]{display:none}
+ .he__on .flw img{width:96px;height:96px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.3)}
+ .he__on .flw b{font-family:"Zen Maru Gothic",sans-serif;font-size:13px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+}
+/* v65 スマホ：素材の丸もゆっくり自動で横に流れる */
+@media (max-width:767px){
+ .he__on .flw{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 88%,transparent)}
+ .he__on .flw li[aria-hidden]{display:flex}
+ .he__on .flw__track{padding-right:0;animation:flw 50s linear infinite}
+}
+@media (max-width:767px) and (prefers-reduced-motion:reduce){.he__on .flw__track{animation:none}.he__on .flw{overflow-x:auto}}
+/* v67 スマホ「2つのクラス」：大きな写真に文字を重ねる（B案）。PCは今のまま */
+.class__ov{display:contents}
+@media (max-width:767px){
+ .classes__list{grid-template-columns:1fr!important;gap:20px!important}
+ .classes__list .class{position:relative;border-radius:20px;overflow:hidden}
+ .classes__list .class .pl{aspect-ratio:4/5;border:0;border-radius:20px;margin:0}
+ .class__ov{display:block;position:absolute;left:0;right:0;bottom:0;padding:88px 72px 20px 20px;background:linear-gradient(rgba(20,12,4,0),rgba(20,12,4,.72));color:#fff}
+ .class__ov h3{color:#fff;font-size:26px;margin:6px 0 4px}
+ .class__ov p:not(.tag){color:#fff;font-size:14px;margin:0;display:block}
+ .class__ov .go{position:absolute;right:16px;bottom:18px;font-size:0;gap:0}
+ .class__ov .go svg{width:44px;height:44px;color:#fff;--arrow-fg:var(--green-dk)}
+ .class__ov .go::after{content:"";position:absolute;inset:-200px -16px -18px -400px}
+}
+/* v68 PC：見出しを気持ち小さく。素材の丸は画面の横幅いっぱいに流す */
+@media (min-width:768px){
+ .hero.he.dk2 .he__catch--img img:not(.he__splash){width:min(600px,46vw)}
+ .hero.he.dk2 .he__catch--img{margin-left:-51px}
+ .he__on .flw{width:100vw;margin-left:-80px;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+ .flw__track{animation-duration:70s}
+}
+@media (min-width:768px) and (max-height:760px),(min-width:768px) and (max-width:1100px){
+ .hero.he.dk2 .he__catch--img img:not(.he__splash){width:min(500px,40vw)}
+ .hero.he.dk2 .he__catch--img{margin-left:-43px}
+}
+/* v71 メニュー：体験レッスンをいちばん下に白いボタンで（案1だけにある .nav__cta） */
+.nav .nav__cta{margin-top:24px}
+.nav .nav__cta a{display:inline-block;padding:12px 40px;border-radius:999px;background:#fff;color:#2A8459;border:2px solid #2A8459;box-shadow:4px 4px 0 #4BB085}
+.nav .nav__cta a:hover{text-decoration:none;transform:translate(2px,2px);box-shadow:2px 2px 0 #4BB085}
+/* v72 PC：かすれ文字に替えたので、見出しの左端を『・素材・ボタンと同じ80pxにそろえ直す */
+@media (min-width:768px){.hero.he.dk2 .he__catch--img{margin-left:-68px}}
+@media (min-width:768px) and (max-height:760px),(min-width:768px) and (max-width:1100px){.hero.he.dk2 .he__catch--img{margin-left:-57px}}
+/* v73 案2：ヒーローに画材の丸（6つを1列で並べる） */
+.mrow{display:flex;gap:16px;margin:24px 0 0;padding:0;list-style:none}
+.mrow li{display:flex;flex-direction:column;align-items:center;gap:6px;width:72px}
+.mrow img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 0 2px #DDF2E6,0 3px 8px rgba(0,0,0,.12)}
+.mrow b{font-family:"Zen Maru Gothic",sans-serif;font-size:14px;font-weight:700;color:#2A8459;white-space:nowrap}
+@media (max-width:767px){
+ .mrow{gap:8px;justify-content:space-between;margin-top:20px}
+ .mrow li{width:auto;flex:1;gap:4px}
+ .mrow img{width:100%;max-width:56px;height:auto;aspect-ratio:1;border-width:2px}
+ .mrow b{font-size:12px}
+}
+.splash .hero__copy>.mrow{opacity:0;translate:0 18px}
+/* v73 案2も制作実績11点：PCは7列×2段、タブレットは9点で3列 */
+@media (min-width:1024px){
+ .tworks .tworks__grid{grid-template-columns:repeat(7,1fr)!important}
+ .tworks .tworks__grid li:nth-child(2){grid-column:auto!important;grid-row:auto!important}
+}
+@media (min-width:768px) and (max-width:1023px){.tworks__grid li:nth-child(n+10){display:none}}
+/* v74 案2スマホ：上の写真の2枚目を子どもが作っている写真に */
+.frame img[src*="ph-kids-bottle"]{object-position:50% 0%}
+/* v75 「教室の日」カレンダー（料金と時間の下）。丸は黄色 */
+.ical{margin-top:48px}
+.ical__h{font-family:"Zen Maru Gothic",sans-serif;font-size:24px;font-weight:700;text-align:center}
+.ical__en{font-family:Quicksand,sans-serif;font-weight:700;color:#2A8459;font-size:13px;letter-spacing:.15em;text-align:center;margin-top:4px}
+.ical__next{display:table;margin:20px auto 0;background:#fff;border:2px solid #2A8459;border-radius:999px;padding:10px 28px;font-weight:700;font-size:16px;color:#2A8459}
+.ical__next[hidden]{display:none}
+.ical__next b{font-size:20px;margin-left:6px}
+.ical__months{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.ical__mo{background:#fff;border-radius:24px;padding:24px 28px 28px}
+.ical__ttl{display:flex;justify-content:center;align-items:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:20px;margin-bottom:12px}
+.ical__ttl small{font-family:Quicksand,sans-serif;font-size:14px;color:#999;margin-left:8px}
+.ical__nav{display:none}
+.ical__grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;row-gap:8px}
+.ical__grid b{font-size:12px;color:#888;font-weight:500;padding:6px 0}
+.ical__grid b:first-child{color:#D9776B}.ical__grid b:nth-child(7){color:#5B8FD0}
+.ical__grid span{height:44px;display:flex;align-items:center;justify-content:center;font-family:Quicksand,sans-serif;font-weight:700;font-size:17px;color:#555}
+.ical__grid i{display:inline-flex;width:42px;height:42px;align-items:center;justify-content:center;border-radius:50%;font-style:normal}
+.ical__grid .on i{background:#F7D24F;color:#3a3a3a;box-shadow:0 0 0 3px #fff,0 0 0 5px #FCEBB0}
+.ical__grid .past{color:#ccc}.ical__grid .past.on i{background:#FBEBB3;color:#aaa;box-shadow:none}
+.ical__leg{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 28px;margin:20px 0 0;padding:0;list-style:none;font-size:14px}
+.ical__leg li{display:inline-flex;align-items:center;gap:8px}
+.ical__leg i{width:18px;height:18px;border-radius:50%;background:#F7D24F}
+@media (max-width:767px){
+ .ical{margin-top:32px}.ical__h{font-size:20px}
+ .ical__next{font-size:14px;padding:8px 20px}.ical__next b{font-size:17px}
+ .ical__months{grid-template-columns:1fr;margin-top:16px}
+ .ical__mo{padding:16px 12px 20px}
+ .ical__mo.is-next,.ical.show-next .ical__mo:not(.is-next){display:none}
+ .ical.show-next .ical__mo.is-next{display:block}
+ .ical__ttl{justify-content:space-between;font-size:18px;padding:0 8px}
+ .ical__nav{display:inline-flex;width:40px;height:40px;border-radius:50%;border:0;background:#DDF2E6;color:#2A8459;align-items:center;justify-content:center;font-size:18px;cursor:pointer}
+ .ical__nav:disabled{opacity:.35;cursor:default}
+ .ical__grid span{height:40px;font-size:15px}.ical__grid i{width:36px;height:36px}
+ .ical__leg{gap:8px 16px;font-size:13px}
+}
+/* v78 見学を外して3項目に */
+@media (min-width:768px){.price__info{grid-template-columns:repeat(3,minmax(0,1fr))!important}}
+@media (max-width:767px){.price__info{grid-template-columns:1fr!important}.price__info div+div{border-left:0}}
+/* v84 写真は枠の中で動かさない（スクロールでぷるぷるするため） */
+.pl img{height:100%}
+/* v84 スマホのInstagramは1枚目を画面の真ん中に */
+@media (max-width:767px){
+  .ig-embeds{padding:0 10% var(--s-1);scroll-padding:0 10%}
+  .ig-embeds>*{flex-basis:100%;scroll-snap-align:center}
+}
+/* v85 案2：画材の丸をゆっくり横に流す（案1のPCと同じ動き） */
+.mrow{display:block;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.mrow__track{display:flex;width:max-content;margin:0;padding:4px 0 2px;list-style:none;animation:flw 30s linear infinite}
+.mrow li{flex:none;width:72px;margin-right:20px}
+@media (max-width:767px){
+ .mrow li{flex:none;width:64px;margin-right:16px}
+ .mrow img{width:56px;max-width:none;height:56px}
+}
+@media (prefers-reduced-motion:reduce){.mrow__track{animation:none}}
+/* v85 カードの写真は出てくるときも拡大しない（うにゅっと動くため） */
+.class.rv .pl img,.class.rv.on .pl img{scale:1}
+/* v86 案2 PC：「＼壁画アーティストに習う／」が右にはみ出して見えるので、見出し・説明文と同じ幅にそろえる */
+@media (min-width:768px){
+ .hero:not(.sc) .hero__catch span:first-child{font-size:27px;letter-spacing:.06em}
+ .hero:not(.sc) .hero__copy{width:400px}
+}
+/* v88 案1 PC：トップ写真のマスクの子が写らないように、拡大して下（手元と作品）に寄せる */
+/* v91 AI写真に替えたので外した: @media (min-width:768px){.hero.he .he__ph{object-position:50% 100%;scale:1.35;transform-origin:60% 100%}} */
+/* 講師カード PC：名前を左、紹介文を右（2026-12-05 B案） */
+@media(min-width:1024px){.teacher__card>div{display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:start;width:100%} .teacher__card h3{margin:0} .teacher__card p{max-width:none}}
+/* コラム（2026-12-08） */
+.col-body{max-width:760px;margin:0 auto;line-height:2}
+.col-body h2{margin:56px 0 16px;padding:4px 0 4px 16px;border-left:6px solid var(--green,#4BB085);font-size:22px;line-height:1.5}
+.col-body h3{margin:32px 0 8px;font-size:18px}
+.col-body p,.col-body ul,.col-body ol{margin:0 0 16px}
+.col-body ul,.col-body ol{padding-left:1.5em}
+.col-body li{margin-bottom:8px}
+.col-body .tbd{background:#FFF3BF;color:inherit;padding:0 2px}
+.col-body .ph{display:flex;align-items:center;justify-content:center;min-height:160px;margin:8px 0;border:2px dashed #c9d8cf;border-radius:16px;background:#f4f8f5;color:#7a8a80;font-size:14px;text-align:center}
+.col-tbl{overflow-x:auto;margin:0 0 24px}
+.col-tbl table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden}
+.col-tbl th,.col-tbl td{padding:12px 16px;border-bottom:1px solid #e3ece6;text-align:left;vertical-align:top}
+.col-tbl th{white-space:nowrap;background:#F6FBF8;color:var(--green-dk,#2A8459)}
+.col-map iframe{width:100%;height:320px;border:0;border-radius:16px}
+.col-cta{margin:40px 0;text-align:center}
+.col-back{margin-top:48px;text-align:center}
+.col-list{display:grid;gap:24px;max-width:880px;margin:0 auto;padding:0;list-style:none}
+.col-list a{display:block;padding:32px;background:#fff;border-radius:24px;color:inherit;text-decoration:none}
+.col-list h2{margin:0 0 8px;font-size:20px;line-height:1.5}
+.col-list p{margin:0 0 16px;font-size:15px;color:#555}
+.col-list .go{display:inline-flex;align-items:center;gap:8px;color:var(--green-dk,#2A8459);font-weight:700}
+.col-list .go svg{width:24px;height:24px;color:var(--green-dk,#2A8459)}
+@media(max-width:767px){.col-body h2{font-size:19px;margin-top:40px}.col-list a{padding:24px}}
+/* v92 案1 スマホ：PCと同じAI写真を上に置き、下は暗い茶色へなじませる（縦長に作り直した写真は画角が不自然だったのでやめた） */
+@media(max-width:767px){.hero.sc.he{background:#3b3029}.hero.he .he__ph{height:58%;object-position:52% 50%;-webkit-mask-image:linear-gradient(#000 75%,transparent);mask-image:linear-gradient(#000 75%,transparent)}}
+/* v93 案1：見出し下の文の『』を外したので、左のつめをなくす */
+.hero.he.dk2 .he__sub{margin-left:0}
+/* v96 案1：文字・丸のまわりの黒いぼかしを弱く（細い影だけ残す）。かわりに左の暗さを少しだけ足して読みやすさを保つ */
+.hero.he .he__sub{text-shadow:0 1px 2px rgba(20,12,4,.45)}
+.hero.he .he__catch--img img:not(.he__splash){filter:drop-shadow(0 1px 2px rgba(20,12,4,.3))!important}
+.hero.he .flw b,.hero.he .dk b{text-shadow:0 1px 2px rgba(0,0,0,.7),0 0 4px rgba(0,0,0,.35)}
+.hero.he .flw img{box-shadow:0 2px 6px rgba(0,0,0,.16)}
+/* v97 案1：画材の丸の白いふちを細く（4px→2px） */
+.hero.he .flw img{border-width:2px}
+/* v98 案1 PC：文字のかたまりが上寄りだったので、ヘッダーの下〜下の波の上のあいだで上下中央に */
+@media (min-width:768px){.hero.he.dk2 .he__on{top:80px!important;bottom:96px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}}
+/* v101 子どもページ「育てたい力」：スマホで見出しが1〜2文字ずつ折れて縦読みのようになるので、見出しを上・文を下に並べる */
+@media(max-width:767px){.powers--plain article{flex-direction:column;align-items:flex-start;gap:8px;padding:24px}.powers--plain h3{white-space:nowrap}}
+/* v102 ボタンをシンプルな細線の四角に（AIっぽさを消す） */
+.btn--green,.btn--white,.hd__cta,.insta__btn{background:#fff!important;color:var(--ink)!important;border:0!important;border-radius:0!important;box-shadow:inset 0 0 0 1.5px var(--ink)!important;transform:none!important;letter-spacing:.12em}
+.btn--green:hover,.btn--white:hover,.hd__cta:hover,.insta__btn:hover{background:var(--ink)!important;color:#fff!important}
+.btn svg{display:none}.insta__btn svg{color:currentColor!important}
+/* 案1だけ（全ページ）：2026-12-21 */
+/* 体験申し込みのボタンは普通の書体（丸ゴシックにしない） */
+.hd__cta,.spbar,.btn,a[href$="trial/"]{font-family:"Noto Sans JP",sans-serif!important}
+/* 子ども・大人ページの料金欄：トップと同じ見せ方 */
+.sp-price{background:#fff}
+.sp-price__head{text-align:center;margin:0 auto 48px}
+.sp-price__head h2{font-family:"Zen Maru Gothic",sans-serif;font-size:32px;font-weight:700;letter-spacing:.04em;color:#22352B;margin:0}
+.sp-price__head h2::after{content:"";display:block;width:32px;height:2px;background:var(--btn);margin:16px auto 0}
+.sp-price__list{max-width:880px;margin:0 auto;border-top:1px solid #C9D6CF}
+.sp-price__list>article{display:grid;grid-template-columns:110px 1fr auto auto;align-items:center;column-gap:32px;padding:28px 8px;border-bottom:1px solid #C9D6CF}
+.sp-price__list>article>*{margin:0}
+.sp-price__tag{font-size:12px;font-weight:700;letter-spacing:.08em;color:#22352B}
+.sp-price__list h3{font-size:20px;font-weight:700;color:#22352B;white-space:nowrap}
+.sp-price__time{font-size:16px;color:#4B5E54;white-space:nowrap}
+.sp-price__yen{display:flex;align-items:baseline;gap:4px;justify-content:flex-end;color:#22352B;white-space:nowrap}
+.sp-price__yen small{font-size:14px;font-weight:700}
+.sp-price__yen b{font-size:32px;font-weight:700;font-family:"Noto Sans JP",sans-serif}
+.sp-price__info{max-width:880px;margin:32px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 0;padding:0}
+.sp-price__info>div{display:flex;gap:12px;padding:0 16px;font-weight:700;color:#22352B}
+.sp-price__info dt,.sp-price__info dd{margin:0}
+.sp-price__place{max-width:880px;margin:24px auto 0;text-align:center;font-size:14px;line-height:1.8;color:#4B5E54}
+.sp-price__place b{color:#22352B;margin-right:12px}
+.sp-price .price__note{max-width:880px;margin:16px auto 0;text-align:center;font-size:14px;color:#4B5E54}
+.sp-only{display:none}
+@media(max-width:767px){
+.sp-price__list>article{grid-template-columns:1fr auto;row-gap:6px;padding:24px 4px}
+.sp-price__tag{grid-column:1/3}
+.sp-price__list h3{grid-column:1}
+.sp-price__yen{grid-column:2;grid-row:2/4}
+.sp-price__yen b{font-size:26px}
+.sp-price__time{grid-column:1;font-size:14px;white-space:normal}
+.sp-price__info{display:block;padding:0 8px}
+.sp-price__info>div{display:block;padding:0;margin-bottom:16px}
+.sp-price__info dt{font-size:14px;color:#4B5E54}
+.sp-price__place,.sp-price .price__note{text-align:left;padding:0 8px}
+.pc-only{display:none}.sp-only{display:block}
+}
+.cream:has(.sp-price),.sp-price{background:#fff!important}
+/* スマホ下の固定「体験申し込み」：丸い白ボタン＋影をやめ、ヒーローと同じ緑の四角いボタンに */
+.spbar{color:#fff!important;padding:0 16px!important}
+.spbar::before{inset:12px 16px!important;background:var(--btn)!important;border-radius:4px!important;box-shadow:none!important;transform:none!important}
+.spbar:active::before{transform:none!important;box-shadow:none!important}
+.spbar svg{display:none!important}
+/* よくある質問：トップと同じ線で区切る形に。質問の文字も普通の書体に（2026-12-21） */
+.band--faq .head::before,.band--faq .head::after{display:none!important}
+.band--faq .head>p{display:none!important}
+.band--faq .head{text-align:center!important;border:0!important;padding:0!important;margin:0 auto 48px!important;max-width:none!important}
+.band--faq .head h2{font-size:32px!important;color:#22352B!important}
+.band--faq .head h2::after{content:""!important;display:block!important;width:32px;height:2px;background:var(--btn);margin:16px auto 0}
+.faq{max-width:880px;margin:0 auto}
+.faq details{background:transparent!important;border:0!important;border-bottom:1px solid #B9D3C4!important;border-radius:0!important;margin:0!important;box-shadow:none!important}
+.faq details:first-child{border-top:1px solid #B9D3C4!important}
+.faq summary{font-family:"Noto Sans JP",sans-serif!important;font-weight:700;color:#22352B!important;padding:24px 64px 24px 32px!important;gap:24px;border:0!important;background:transparent!important}
+.faq details>p{border:0!important;padding:0 32px 24px!important;gap:24px;background:transparent!important}
+
+.faq summary i,.faq details>p i{font-family:"Noto Sans JP",sans-serif!important;background:none!important;border-radius:0!important;width:auto!important;height:auto!important;color:var(--btn)!important;font-style:normal;font-weight:700}
+@media(max-width:767px){.faq summary{padding:20px 48px 20px 8px!important;gap:16px}.faq details>p{padding:0 8px 20px!important;gap:16px}}
+.faq summary,.faq details>p{text-wrap:wrap!important;align-items:flex-start!important}.faq summary i,.faq details>p i{line-height:inherit}
+/* PCのグローバルメニュー（1200px以上はハンバーガーを出さない） */
+.gnav{display:none}
+@media(min-width:1200px){
+.hd__r{display:flex;align-items:center;gap:32px;pointer-events:auto}
+.gnav{display:flex;gap:28px;list-style:none;margin:0;padding:0}
+.gnav a{font-family:"Noto Sans JP",sans-serif;font-size:15px;font-weight:700;color:#22352B;letter-spacing:.04em;white-space:nowrap}
+.gnav a:hover{text-decoration:underline;text-underline-offset:6px}
+.hd__menu{display:none!important}
+}
+/* ヘッダーの体験ボタン：緑の四角（全ページそろえる） */
+.hd__cta{background:var(--btn)!important;color:#fff!important;border-radius:4px!important;box-shadow:none!important;border:0!important}

@@ -1,0 +1,92 @@
+/* 森型（PCだけ）2026-12-21 オーナー指示で公開。D6＋ボタン明るい黄色、ヘッダー体験は白 */
+
+@media(min-width:1200px){
+.hero.sc.he.dk2{background:#F4F1EA!important;height:900px!important;overflow:hidden}
+.hero.he.dk2::before,.hero.he.dk2::after{display:none!important}
+.hero.he.dk2 .he__ph{left:auto!important;right:0!important;top:150px!important;width:76%!important;height:750px!important;object-fit:cover;object-position:60% 50%;-webkit-mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDgwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+PHBhdGggZD0iTTAsMTQyIEwxNCwxNTcgTDI4LDE1MiBMNDIsMTU4IEw1NiwxNjQgTDcwLDE1NyBMODQsMTU3IEw5OCwxNDkgTDExMiwxNTMgTDEyNiwxNTYgTDE0MCwxNTggTDE1NCwxNTkgTDE2OCwxNTAgTDE4MiwxNDIgTDE5NiwxNDMgTDIxMCwxNTEgTDIyNCwxMzUgTDIzOCwxMzYgTDI1MiwxNDEgTDI2NiwxMjAgTDI4MCwxMjcgTDI5NCwxMjkgTDMwOCwxMTIgTDMyMiwxMTQgTDMzNiwxMTcgTDM1MCw5OSBMMzY0LDEwMyBMMzc4LDEwNCBMMzkyLDEwMCBMNDA2LDk1IEw0MjAsODggTDQzNCw5MiBMNDQ4LDg5IEw0NjIsOTEgTDQ3Niw4OSBMNDkwLDk4IEw1MDQsOTcgTDUxOCw5MCBMNTMyLDk2IEw1NDYsOTIgTDU2MCw5NyBMNTc0LDk2IEw1ODgsMTAzIEw2MDIsMTAwIEw2MTYsMTAyIEw2MzAsMTA4IEw2NDQsMTAzIEw2NTgsMTEyIEw2NzIsOTkgTDY4NiwxMDkgTDcwMCwxMDIgTDcxNCwxMDEgTDcyOCwxMDMgTDc0Miw5OSBMNzU2LDk1IEw3NzAsODQgTDc4NCw4MyBMNzk4LDkwIEw4MTIsODMgTDgyNiw4MiBMODQwLDgzIEw4NTQsNzQgTDg2OCw1OCBMODgyLDU5IEw4OTYsNjAgTDkxMCw1MCBMOTI0LDYwIEw5MzgsNTcgTDk1Miw1MyBMOTY2LDQ0IEw5ODAsNDggTDk5NCwzNCBMMTAwOCwzNyBMMTAyMiwzOSBMMTAzNiw0NCBMMTA1MCwzOSBMMTA2NCwzNCBMMTA3OCwzOCBMMTA5MiwzOSBMMTEwNiw0MCBMMTEyMCwzOSBMMTEzNCw0NSBMMTE0OCw0NyBMMTE2Miw1NSBMMTE3Niw1NiBMMTE5MCw1MiBMMTIwMCw4MDAgTDAsODAwIEwzMiw3OTQgTDQ3LDc3OCBMNDYsNzYyIEwzNSw3NDYgTDQ1LDczMCBMNDAsNzE0IEw0Miw2OTggTDU3LDY4MiBMNTMsNjY2IEw1NSw2NTAgTDc2LDYzNCBMNzgsNjE4IEw3Nyw2MDIgTDc4LDU4NiBMNzAsNTcwIEw3OSw1NTQgTDc4LDUzOCBMNjksNTIyIEw4MSw1MDYgTDgwLDQ5MCBMNzQsNDc0IEw2Nyw0NTggTDU5LDQ0MiBMNjIsNDI2IEw0OSw0MTAgTDM5LDM5NCBMNDgsMzc4IEwzNSwzNjIgTDQ1LDM0NiBMNDYsMzMwIEw0MCwzMTQgTDM4LDI5OCBMNTIsMjgyIEwzOSwyNjYgTDYwLDI1MCBMNjIsMjM0IEw2NCwyMTggTDczLDIwMiBMNzUsMTg2IEw3MiwxNzAgWiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg==") 0 0/100% 100% no-repeat;mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjAwIDgwMCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ibm9uZSI+PHBhdGggZD0iTTAsMTQyIEwxNCwxNTcgTDI4LDE1MiBMNDIsMTU4IEw1NiwxNjQgTDcwLDE1NyBMODQsMTU3IEw5OCwxNDkgTDExMiwxNTMgTDEyNiwxNTYgTDE0MCwxNTggTDE1NCwxNTkgTDE2OCwxNTAgTDE4MiwxNDIgTDE5NiwxNDMgTDIxMCwxNTEgTDIyNCwxMzUgTDIzOCwxMzYgTDI1MiwxNDEgTDI2NiwxMjAgTDI4MCwxMjcgTDI5NCwxMjkgTDMwOCwxMTIgTDMyMiwxMTQgTDMzNiwxMTcgTDM1MCw5OSBMMzY0LDEwMyBMMzc4LDEwNCBMMzkyLDEwMCBMNDA2LDk1IEw0MjAsODggTDQzNCw5MiBMNDQ4LDg5IEw0NjIsOTEgTDQ3Niw4OSBMNDkwLDk4IEw1MDQsOTcgTDUxOCw5MCBMNTMyLDk2IEw1NDYsOTIgTDU2MCw5NyBMNTc0LDk2IEw1ODgsMTAzIEw2MDIsMTAwIEw2MTYsMTAyIEw2MzAsMTA4IEw2NDQsMTAzIEw2NTgsMTEyIEw2NzIsOTkgTDY4NiwxMDkgTDcwMCwxMDIgTDcxNCwxMDEgTDcyOCwxMDMgTDc0Miw5OSBMNzU2LDk1IEw3NzAsODQgTDc4NCw4MyBMNzk4LDkwIEw4MTIsODMgTDgyNiw4MiBMODQwLDgzIEw4NTQsNzQgTDg2OCw1OCBMODgyLDU5IEw4OTYsNjAgTDkxMCw1MCBMOTI0LDYwIEw5MzgsNTcgTDk1Miw1MyBMOTY2LDQ0IEw5ODAsNDggTDk5NCwzNCBMMTAwOCwzNyBMMTAyMiwzOSBMMTAzNiw0NCBMMTA1MCwzOSBMMTA2NCwzNCBMMTA3OCwzOCBMMTA5MiwzOSBMMTEwNiw0MCBMMTEyMCwzOSBMMTEzNCw0NSBMMTE0OCw0NyBMMTE2Miw1NSBMMTE3Niw1NiBMMTE5MCw1MiBMMTIwMCw4MDAgTDAsODAwIEwzMiw3OTQgTDQ3LDc3OCBMNDYsNzYyIEwzNSw3NDYgTDQ1LDczMCBMNDAsNzE0IEw0Miw2OTggTDU3LDY4MiBMNTMsNjY2IEw1NSw2NTAgTDc2LDYzNCBMNzgsNjE4IEw3Nyw2MDIgTDc4LDU4NiBMNzAsNTcwIEw3OSw1NTQgTDc4LDUzOCBMNjksNTIyIEw4MSw1MDYgTDgwLDQ5MCBMNzQsNDc0IEw2Nyw0NTggTDU5LDQ0MiBMNjIsNDI2IEw0OSw0MTAgTDM5LDM5NCBMNDgsMzc4IEwzNSwzNjIgTDQ1LDM0NiBMNDYsMzMwIEw0MCwzMTQgTDM4LDI5OCBMNTIsMjgyIEwzOSwyNjYgTDYwLDI1MCBMNjIsMjM0IEw2NCwyMTggTDczLDIwMiBMNzUsMTg2IEw3MiwxNzAgWiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg==") 0 0/100% 100% no-repeat}
+.k8-tate{position:absolute;z-index:3;right:72px;top:190px;display:flex;flex-direction:row-reverse;gap:14px;align-items:flex-start}
+.k8-tate span{writing-mode:vertical-rl;background:#22352B;color:#fff;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:40px;letter-spacing:.14em;padding:18px 10px;border-radius:6px;line-height:1}
+.k8-tate span:nth-child(2){margin-top:56px}.k8-tate span:nth-child(3){margin-top:112px}
+.hero.he.dk2 .he__on{left:72px!important;top:180px!important;color:var(--ink)!important;width:360px}
+.hero.he.dk2 .he__catch--img{display:none!important}
+.hero.he.dk2 .he__sub{color:var(--ink)!important;font-size:30px!important;line-height:1.4;text-shadow:none!important;margin:0!important}
+.hero.he.dk2 .he__sub small{font-size:16px;margin-bottom:8px;letter-spacing:.12em}
+.hero.he.dk2 .he__facts{color:var(--ink)!important;text-shadow:none!important;font-size:15px!important;margin:16px 0 24px!important;flex-direction:column;gap:6px}
+.hero.he.dk2 .he__facts li{border:0!important;padding:0!important}
+.hero.he.dk2 .he__go{flex-direction:column;align-items:flex-start;gap:10px}
+.hero.he.dk2 .he__go a{min-width:220px;border-radius:999px!important;border:1px solid #C9D6CF;box-shadow:none!important}
+.k8-cards{position:absolute;z-index:3;left:56px;bottom:-24px;display:flex;gap:0}
+.k8-cards figure{margin:0;background:#fff;padding:10px;border-radius:8px}
+.k8-cards img{display:block;width:230px;height:170px;object-fit:cover;border-radius:4px}
+.k8-cards figure:nth-child(1){transform:rotate(-5deg)}
+.k8-cards figure:nth-child(2){transform:rotate(4deg) translate(-16px,-30px)}
+}
+@media(min-width:1200px){.hero.he .he__on::before{display:none!important}}
+@media(min-width:1200px){
+.hero.he.dk2 .he__ph{width:70%!important;top:140px!important;height:760px!important}
+.k8-tate{top:96px!important;right:48px!important}
+.k8-tate span{font-size:30px!important;padding:14px 8px!important}
+.k8-tate span:nth-child(2){margin-top:36px!important}.k8-tate span:nth-child(3){margin-top:72px!important}
+.hero.he.dk2 .he__on{top:200px!important}
+.hero.he.dk2 .he__sub{font-size:28px!important}
+}
+/* D3 うすい緑地（サイトの色）。縦帯は白、左上は教室名を大きく */
+@media(min-width:1200px){
+.hero.sc.he.dk2{background:#E2F3E9!important}
+.k8-tate span{background:#fff!important;color:var(--btn)!important;font-size:36px!important;padding:16px 10px!important}
+.hero.he.dk2 .he__on{top:170px!important;width:480px!important}
+.hero.he.dk2 .he__sub{font-size:44px!important;line-height:1.35}
+.hero.he.dk2 .he__sub small{font-size:20px!important;margin-bottom:12px!important}
+.hero.he.dk2 .he__facts{font-size:18px!important;margin:24px 0 32px!important;flex-direction:row!important;gap:0!important}
+.hero.he.dk2 .he__facts li+li::before{content:"｜";margin:0 8px;opacity:.5}
+.hero.he.dk2 .he__go{flex-direction:row!important}
+.hero.he.dk2 .he__go a{min-width:200px;min-height:56px!important;font-size:18px!important;border-radius:4px!important;border:0!important}
+.hero.he.dk2 .he__ph{width:64%!important}
+.k8-cards{left:72px!important;bottom:-40px!important}
+.k8-cards img{width:200px!important;height:150px!important}
+}
+@media(min-width:1200px){.hero.he.dk2 .he__on{width:560px!important}.hero.he.dk2 .he__sub{font-size:40px!important;white-space:nowrap;letter-spacing:.06em!important}.hero.he.dk2 .he__ph{width:58%!important}}
+@media(min-width:1200px){.hd{height:112px!important}.logo{gap:12px}.logo__mark{width:auto!important;height:96px!important;margin-top:16px}.logo__txt b{font-size:32px!important}.logo__txt small{font-size:13px!important}}
+@media(min-width:1200px){.hero.he.dk2 .he__facts{display:none!important}.hero.he.dk2 .he__sub{margin-bottom:32px!important}}
+@media(min-width:1200px){.k8-tate{top:300px!important;right:64px!important}}
+@media(min-width:1200px){
+.hd{align-items:flex-start!important;padding-top:20px!important}
+.hd .logo{flex-direction:column!important;align-items:center!important;gap:8px!important;margin-left:24px;padding:0!important;background:none!important}
+.hd .logo__mark{height:150px!important;margin:0!important}
+.hd .logo__txt{align-items:center;text-align:center}
+.hd .logo__txt b{font-size:48px!important;line-height:1!important}
+.hd .logo__txt small{font-size:17px!important;letter-spacing:.12em!important;margin-top:6px}
+.hd__r{margin-top:8px}
+.hero.he.dk2 .he__on{top:420px!important;left:64px!important;width:300px!important;height:auto!important;display:flex!important;flex-direction:column;align-items:center}
+.hero.he.dk2 .he__sub{font-size:0!important;margin:0 0 20px!important;text-align:center}
+.hero.he.dk2 .he__sub small{font-size:18px!important;display:block;letter-spacing:.14em}
+.hero.he.dk2 .he__go{flex-direction:column!important;align-items:center;gap:12px!important;position:static!important}
+.hero.he.dk2 .he__go a{min-width:240px!important;min-height:56px!important;font-size:18px!important}
+.hero.he.dk2 .he__ph{width:74%!important;top:120px!important;height:780px!important}
+.k8-tate{top:330px!important;right:56px!important}
+.k8-cards{display:flex!important;left:360px!important;bottom:-36px!important}
+.k8-cards img{width:220px!important;height:160px!important}
+}
+@media(min-width:1200px){.k8-tate{top:430px!important}.hero.he.dk2 .he__on{top:370px!important}}
+/* D6 うす緑の地＋ロゴの後ろに白い丸／ロゴは鳥だけ、文字は下に組む */
+@media(min-width:1200px){
+.hero.sc.he.dk2::before{display:block!important;content:"";position:absolute;left:-120px;top:-90px;width:640px;height:720px;background:#fff;border-radius:46% 54% 60% 40%/50% 42% 58% 50%;transform:rotate(-10deg);z-index:0;opacity:1!important}
+.hd .logo__txt{display:none!important}
+.hd .logo__mark{height:170px!important;margin:4px 0 0 32px!important}
+.hero.he.dk2 .he__on{top:236px!important;left:48px!important;width:340px!important}
+.hero.he.dk2 .he__sub{font-size:34px!important;line-height:1.35!important;letter-spacing:.12em!important;color:var(--ink)!important;font-weight:700;margin:0 0 32px!important;white-space:normal!important}
+.hero.he.dk2 .he__sub small{font-size:17px!important;letter-spacing:.16em!important;margin:0 0 10px!important;color:var(--btn)}
+}
+@media(min-width:1200px){.hero.he.dk2 .he__go a{background:var(--btn)!important;color:#fff!important;border:0!important}.hero.he.dk2 .he__go a svg{color:#fff;fill:#fff}}
+@media(min-width:1200px){
+.hero.he.dk2 .he__go a{background:#F7D24F!important;color:#22352B!important;font-size:19px!important;font-weight:700!important}
+.hero.he.dk2 .he__go a *{color:#22352B!important;fill:#22352B!important}
+.hd__cta{background:#fff!important;color:#22352B!important}
+.hero.he.dk2 .he__ph,.k8-tate,.k8-cards{z-index:1}
+.hero.he.dk2 .he__on{z-index:3}
+.hd.is-sc{background:#fff;height:80px!important;padding-top:0!important;align-items:center!important}
+.hd.is-sc .logo__mark{height:56px!important;margin:0 0 0 24px!important}
+.hd.is-sc .logo__txt{display:flex!important}
+.hd.is-sc .hd__r{margin-top:0}
+}
+@media(max-width:1199px){.k8-tate,.k8-cards{display:none!important}.he__sub .pc-br{display:none}}

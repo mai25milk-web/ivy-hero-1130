@@ -1,0 +1,9 @@
+/* 写真いっぱいを白で囲う（PCだけ）2026-12-21 */
+@media(min-width:1200px){
+.hero.he{background:#fff!important}
+.hero.he::before{display:none!important}
+.hero.he .he__ph{inset:88px 24px 24px 24px!important;width:auto!important;height:auto!important;border-radius:16px;-webkit-mask-image:none!important;mask-image:none!important}
+.hero.he.dk2::after{inset:88px 24px 24px 24px!important;border-radius:16px;background:linear-gradient(90deg,rgba(70,45,20,.5) 0%,rgba(70,45,20,.3) 30%,rgba(70,45,20,0) 55%)!important}
+.hero.he .he__on::before{display:none!important}
+.hero.he .he__on{left:104px!important;top:112px!important}
+}
