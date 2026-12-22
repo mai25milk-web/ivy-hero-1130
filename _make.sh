@@ -90,6 +90,8 @@ perl -i -pe 's{class="he__ph" src="assets/img/ph-top-ai\.webp"([^>]*)width="1536
 perl -i -pe 's{<span class="bubble">みんなで描くの、楽しい！</span><img src="assets/img/ph-top-ai\.webp"}{<span class="bubble">友だちと一緒に！</span><img src="assets/img/ph-top-new.webp"}' a/index.html
 # 子どもページの作品「花火」「絵の具を散らした木」が横倒し→左に90度回した写真に（2026-12-22 オーナー）
 perl -i -pe 's{ph-fireworks\.webp"([^>]*)width="800" height="1067"}{ph-fireworks-r.jpg"$1width="900" height="675"}; s{ph-tree\.webp"([^>]*)width="800" height="1067"}{ph-tree-r.jpg"$1width="900" height="675"}' a/kids/index.html
+# 案1（森型・白で囲う型にも）：ボタンにかざしたときの動き・スクロールでふわっと出す（2026-12-22）
+cat _motion.css >> a/assets/css/palette.css; cat _motion.js >> a/assets/js/hd.js
 ruby -Eutf-8 _mori_waku.rb
 # 案1だけのCSS（森型・白で囲う型には入れない）
 cat _a_only.css >> a/assets/css/top-i.css
