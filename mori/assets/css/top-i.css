@@ -367,3 +367,5 @@ html body .hd.is-sc .logo__txt small{font-size:12px!important;margin-top:2px}
 html body .hd.is-sc{background:#fff!important;box-shadow:0 1px 0 rgba(34,53,43,.08)}
 /* v161 スクロール後の白いヘッダーで「体験申し込みはこちら」が白いボタンのため、ボタンに見えなかった→下のページと同じ緑に */
 html body .hd.is-sc .hd__cta{background:var(--btn,#2A8459)!important;color:#fff!important}
+/* v162 スマホの縦の帯もPCと同じ「子どもも、大人も、思いのままに。」に（オーナーA案 2026-12-22）。3本が写真の中に収まる大きさに */
+@media(max-width:767px){html body .sp-tate{top:180px!important;right:10px!important;gap:5px!important}html body .sp-tate span{font-size:17px!important;padding:8px 5px!important;letter-spacing:.1em!important}html body .sp-tate span:nth-child(2){margin-top:10px!important}html body .sp-tate span:nth-child(3){margin-top:20px!important}}

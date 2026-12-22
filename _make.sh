@@ -92,6 +92,8 @@ perl -i -pe 's{<span class="bubble">みんなで描くの、楽しい！</span><
 perl -i -pe 's{ph-fireworks\.webp"([^>]*)width="800" height="1067"}{ph-fireworks-r.jpg"$1width="900" height="675"}; s{ph-tree\.webp"([^>]*)width="800" height="1067"}{ph-tree-r.jpg"$1width="900" height="675"}' a/kids/index.html
 # 案1（森型・白で囲う型にも）：ボタンにかざしたときの動き・スクロールでふわっと出す（2026-12-22）
 cat _motion.css >> a/assets/css/palette.css; cat _motion.js >> a/assets/js/hd.js
+# 案1（森型・白で囲う型にも）：アクセス欄の電話番号を消す（2026-12-22 オーナー「消していい」）
+perl -i -pe 's{<div><dt>電話</dt><dd>090-1705-1198</dd></div>}{}' a/index.html
 ruby -Eutf-8 _mori_waku.rb
 # 案1だけのCSS（森型・白で囲う型には入れない）
 cat _a_only.css >> a/assets/css/top-i.css
