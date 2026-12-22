@@ -733,19 +733,19 @@ html body .hero.he .he__go a::after{content:none!important;display:none!importan
 @media(max-width:767px){html body .hero.he .he__go a{height:52px!important;font-size:16px!important}}
 html body .hero.he .he__go a{justify-content:center!important;text-align:center!important;padding-left:0!important;padding-right:0!important}
 /* v159 動き（2026-12-22 オーナー「ボタンにかざしても反応がない。全体的にモーションをつけて」。速さは村山さんのサイト mura-living と同じ＝オーナー「自然でよかった」） */
+/* v160 transform を使うと元の位置合わせ（translateX(-50%)など）を消してスマホで横にはみ出したので、translate / scale で動かす */
 /* ヒーローの子ども・大人ボタン：かざすと緑に塗られて少し浮く */
-html body .hero.he .he__go a{transition:background-color .3s,color .3s,transform .3s,box-shadow .3s!important}
+html body .hero.he .he__go a{transition:background-color .3s,color .3s,translate .3s,box-shadow .3s!important}
 @media(hover:hover){
-html body .hero.he .he__go a:hover{background:#22352B!important;color:#fff!important;transform:translateY(-3px)!important;box-shadow:inset 0 0 0 1.5px #22352B,0 8px 18px rgba(34,53,43,.22)!important}
-.go{transition:color .3s}.go:hover{opacity:.75}
-.card,.teacher__card,.price__box{transition:transform .35s,box-shadow .35s}
-.card:hover{transform:translateY(-4px);box-shadow:0 10px 24px rgba(34,53,43,.12)}
-.card__ph,.pl img,.tworks__grid img,.hello__photos img{transition:transform 1s cubic-bezier(.2,.7,.2,1)!important}
-.card:hover .card__ph,.tworks__grid li:hover img,.hello__photos figure:hover img{transform:scale(1.05)!important}
+html body .hero.he .he__go a:hover{background:#22352B!important;color:#fff!important;translate:0 -3px;box-shadow:inset 0 0 0 1.5px #22352B,0 8px 18px rgba(34,53,43,.22)!important}
+.go:hover{opacity:.75}
+.card{transition:translate .35s,box-shadow .35s,opacity 1s}
+.card:hover{translate:0 -4px;box-shadow:0 10px 24px rgba(34,53,43,.12)}
+.card__ph,.tworks__grid img,.hello__photos img{transition:scale 1s cubic-bezier(.2,.7,.2,1)}
+.card:hover .card__ph,.tworks__grid li:hover img,.hello__photos figure:hover img{scale:1.05}
 .tworks__grid li,.hello__photos figure{overflow:hidden}
-.btn,.hd__cta,.insta__btn,.nav__cta a{transition:background-color .3s,color .3s,transform .3s,box-shadow .3s!important}
 }
 /* スクロールで下からふわっと出す（最初の画面＝ヒーローには付けない） */
-.js-mo .mo{opacity:0;transform:translateY(30px);transition:opacity 1s ease,transform 1.1s cubic-bezier(.2,.7,.2,1)}
-.js-mo .mo.is-in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.js-mo .mo{opacity:1;transform:none;transition:none}}
+.js-mo .mo{opacity:0;translate:0 30px;transition:opacity 1s ease,translate 1.1s cubic-bezier(.2,.7,.2,1)}
+.js-mo .mo.is-in{opacity:1;translate:none}
+@media(prefers-reduced-motion:reduce){.js-mo .mo{opacity:1;translate:none;transition:none}}
