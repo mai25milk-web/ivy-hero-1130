@@ -352,3 +352,5 @@ html body .sp-tate{top:250px!important}html body .sp-tate span{font-size:17px!im
 @media(min-width:1600px){html body .hero.he.dk2 .k8-tate span{font-size:46px!important;padding:18px 11px!important}}
 /* v154 クラスボタンを「教室の特徴を見る」と同じ白・細線・四角に（黄色をやめる） */
 html body .hero.he.dk2 .he__go a,html body .hero.he .he__go a{background:#fff!important;color:#22352B!important;border:0!important;border-radius:0!important;box-shadow:inset 0 0 0 1.5px #22352B!important;justify-content:center!important;text-align:center!important;padding-left:0!important;padding-right:0!important}
+/* v155 森型PCの写真の範囲を広げる（オーナー指示：上88px・幅73%）*/
+@media(min-width:1200px){html body .hero.he.dk2 .he__ph{top:88px!important;height:calc(100% - 88px)!important;width:73%!important;object-position:20% 35%!important}}
