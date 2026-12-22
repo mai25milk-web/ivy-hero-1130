@@ -732,6 +732,10 @@ html body .hero.he .he__go a{background:#fff!important;color:#22352B!important;b
 html body .hero.he .he__go a::after{content:none!important;display:none!important}
 @media(max-width:767px){html body .hero.he .he__go a{height:52px!important;font-size:16px!important}}
 html body .hero.he .he__go a{justify-content:center!important;text-align:center!important;padding-left:0!important;padding-right:0!important}
+/* v161 子ども・大人・体験ページ：スクロール後のヘッダーが透明で本文と重なっていた→白に（納品前の検品 2026-12-22） */
+html body .hd.is-scrolled{background:#fff!important;box-shadow:0 1px 0 rgba(34,53,43,.08)}
+/* v161 子ども・大人ページ：一番上でもヘッダーが写真に重なり、メニューの文字が読みにくかった→下のページはヘッダーをいつも白に */
+html body:has(.sub-hero) .hd{background:#fff!important}
 /* v159 動き（2026-12-22 オーナー「ボタンにかざしても反応がない。全体的にモーションをつけて」。速さは村山さんのサイト mura-living と同じ＝オーナー「自然でよかった」） */
 /* v160 transform を使うと元の位置合わせ（translateX(-50%)など）を消してスマホで横にはみ出したので、translate / scale で動かす */
 /* ヒーローの子ども・大人ボタン：かざすと緑に塗られて少し浮く */
